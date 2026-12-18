@@ -41,3 +41,6 @@ include = ["src", "tests"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--import-mode=importlib"
+# Put the analyzer's packages first on sys.path: python-sat installs a `models.py` script into the environment's
+# bin/, which on Linux and macOS would otherwise shadow the `models` package.
+pythonpath = ["../hybridlpl/analyzer"]

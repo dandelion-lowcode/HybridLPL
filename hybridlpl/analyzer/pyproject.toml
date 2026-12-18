@@ -53,3 +53,6 @@ exclude = ["out/**", "generated-products/**"]
 testpaths = ["tests"]
 norecursedirs = ["families"]
 addopts = "--import-mode=importlib"
+# Put this project's packages first on sys.path: python-sat installs a `models.py` script into the environment's
+# bin/, which on Linux and macOS would otherwise shadow the `models` package.
+pythonpath = ["."]
