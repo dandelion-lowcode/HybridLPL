@@ -1,0 +1,641 @@
+{
+ "classifiers": [
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EInt"
+     ],
+     "iD": false,
+     "lowerBound": 1,
+     "name": "threshold",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Activity"
+     ],
+     "lowerBound": 1,
+     "name": "activity",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Variable"
+     ],
+     "lowerBound": 1,
+     "name": "varRef",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Guard"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EString"
+     ],
+     "iD": true,
+     "lowerBound": 1,
+     "name": "name",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Activity"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EString"
+     ],
+     "iD": true,
+     "lowerBound": 1,
+     "name": "name",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Variable"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Activity"
+     ],
+     "lowerBound": 1,
+     "name": "source",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Activity"
+     ],
+     "lowerBound": 1,
+     "name": "target",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "FlowEdge"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Activity"
+     ],
+     "lowerBound": 0,
+     "name": "activities",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "FlowEdge"
+     ],
+     "lowerBound": 0,
+     "name": "flows",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Guard"
+     ],
+     "lowerBound": 0,
+     "name": "guards",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Variable"
+     ],
+     "lowerBound": 0,
+     "name": "variables",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Workflow"
+  }
+ ],
+ "constraints": [
+  {
+   "@": "UniqueNameConstraint",
+   "attribute": [
+    "EAttribute",
+    "Activity.name"
+   ],
+   "context": {
+    "@": "GlobalSelector",
+    "kind": "GLOBAL",
+    "steps": []
+   }
+  },
+  {
+   "@": "UniqueNameConstraint",
+   "attribute": [
+    "EAttribute",
+    "Variable.name"
+   ],
+   "context": {
+    "@": "GlobalSelector",
+    "kind": "GLOBAL",
+    "steps": []
+   }
+  }
+ ],
+ "graphical": {
+  "mappings": [],
+  "tools": []
+ },
+ "integration": {
+  "attachments": [
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "Workflow.guards"
+    ],
+    "entryProduction": [
+     "Production",
+     "Guard"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "Workflow"
+    ]
+   },
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "Workflow.variables"
+    ],
+    "entryProduction": [
+     "Production",
+     "Variable"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "Workflow"
+    ]
+   }
+  ],
+  "presentations": [],
+  "scopes": [
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "Activity.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Guard"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Guard.activity"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "Activity"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "STRING"
+      ]
+     }
+    ]
+   },
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "Variable.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Guard"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Guard.varRef"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "Variable"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "ID"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "textual": {
+  "productions": [
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "guard"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Guard.activity"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "Activity"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "STRING"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "->"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Guard.varRef"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "Variable"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "ID"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": ">"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "Guard.threshold"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "INT"
+        ]
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": ";"
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Guard",
+    "semanticType": [
+     "EClass",
+     "Guard"
+    ]
+   },
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "var"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "Variable.name"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "ID"
+        ],
+        [
+         "TerminalDefinition",
+         "STRING"
+        ]
+       ]
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Variable",
+    "semanticType": [
+     "EClass",
+     "Variable"
+    ]
+   }
+  ],
+  "terminals": [
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "BOOLEAN",
+    "pattern": "/(true|false)/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "ID",
+    "pattern": "/[_a-zA-Z][\\w_]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "INT",
+    "pattern": "/[0-9]+/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "STRING",
+    "pattern": "/\"(\\\\.|[^\"\\\\])*\"/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "SL_COMMENT",
+    "pattern": "/\\/\\/[^\\n\\r]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "WS",
+    "pattern": "/\\s+/"
+   }
+  ]
+ }
+}

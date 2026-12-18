@@ -1,0 +1,1247 @@
+{
+  "family_id": "project_workloads",
+  "uvl_path": "feature-models/project_workloads.uvl",
+  "flamapy_count": 36,
+  "independent_count": 36,
+  "compatible_count": 19,
+  "coverage_fail_count": 12,
+  "addressability_only_fail_count": 5,
+  "incompatible_count": 17,
+  "undetermined_count": 0,
+  "unsupported_count": 0,
+  "records": [
+    {
+      "config_id": "cfg_000_e613b3",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_001_e9d9ed",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_002_023dfd",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_003_8d1cdd",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks",
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_004_0a149f",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_005_00f1d2",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_006_0bc6c0",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_007_83c160",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_008_026a20",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_009_363c1f",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_010_8e29ac",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Person'",
+        "No single valid construction operation initializes all required features of 'Person'",
+        "Required attribute 'Person.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Person.name' lacks a representation",
+        "No display representation for required class 'Task'",
+        "No single valid construction operation initializes all required features of 'Task'",
+        "Required attribute 'Task.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Task.name' lacks a representation",
+        "No construction mechanism for target Person.name",
+        "No construction mechanism for target Task.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_011_4c8d1b",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": false,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_012_d21e71",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_013_65bfee",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_014_5446f7",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "GENERATED_INVALID_OVERRIDE",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_015_f9854a",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_016_2ef324",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_017_4c25af",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_018_228080",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_019_d5b261",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Effort'",
+        "No single valid construction operation initializes all required features of 'Effort'",
+        "Required attribute 'Effort.months' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Effort.months' lacks a representation",
+        "Required reference 'Effort.task' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.task' lacks a representation",
+        "Required reference 'Effort.person' lacks an initialization mechanism",
+        "Required non-hidden reference 'Effort.person' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_020_75edd1",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_021_5eeb1f",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_022_291049",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_023_401f48",
+      "config": {
+        "GraphicalEfforts": false,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_024_2cd232",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED_GRAPHICAL_ONLY",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_025_b60fc8",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_026_1515fb",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_027_5c6b84",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Effort.person' accepts 'ID' which cannot express ['STRING']",
+        "Site 'Effort.task' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_028_b89946",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_029_9f52b9",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": false,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_030_7b2639",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED_GRAPHICAL_ONLY",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_031_fec15a",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": false,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_032_3bf1e1",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_033_10e1e7",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": false,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_034_47b0a9",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": false
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_035_4f272e",
+      "config": {
+        "GraphicalEfforts": true,
+        "GraphicalPeopleTasks": true,
+        "IdentifierNames": true,
+        "ProjectWorkloads": true,
+        "QuotedReferences": true,
+        "TextualEfforts": true,
+        "TextualPeopleTasks": true
+      },
+      "active_modules": [
+        "mod_graphical_people_tasks",
+        "mod_graphical_efforts",
+        "mod_textual_people_tasks",
+        "mod_textual_efforts",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    }
+  ]
+}

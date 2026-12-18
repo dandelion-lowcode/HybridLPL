@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="autopl" nsURI="http://Automata/PL/Transitions/Output" nsPrefix="autopl">
+  <eAnnotations source="features">
+    <details key="file" value="Automata.xml"/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EClass" name="Alphabet"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Automaton">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outputAlphabet" lowerBound="1"
+        eType="#//Alphabet" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="output" lowerBound="1"
+        eType="#//OutputElement"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="OutputElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="symbol" lowerBound="1"
+        eType="#//Symbol"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="prev" eType="#//OutputElement"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Symbol"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Transition">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="output" lowerBound="1"
+        eType="#//Symbol"/>
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="family" nsURI="https://hlpl.org/ecore/family/1.0" nsPrefix="fam" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="ApplicabilityPolicy">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="WHEN_TARGET_PRESENT"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="REQUIRE_TARGET" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="AbstractContribution" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//AbstractContribution" name="ClassifierContribution">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="classifiers" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1" upperBound="-1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="targetNamespace" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//AbstractContribution" name="ExtendClass">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sourceCarrier" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="features" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EStructuralFeature" lowerBound="1" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Refinement" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="policy" eType="#//ApplicabilityPolicy" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//Refinement" name="RestrictLexicalDomain">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="domain" lowerBound="1">
+      <eType href="constraints.ecore#//LexicalDomain" xsi:type="ecore:EEnum"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//Refinement" name="SetReferenceTerminal">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="target" lowerBound="1">
+      <eType href="textual.ecore#//ReferenceSite" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="terminal" lowerBound="1">
+      <eType href="textual.ecore#//TerminalDefinition" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LanguageModule">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="abstractContributions" eType="#//AbstractContribution" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="graphicalFragments" upperBound="-1" containment="true">
+      <eType href="graphical.ecore#//GraphicalFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="textualFragments" upperBound="-1" containment="true">
+      <eType href="textual.ecore#//GrammarFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="integrationFragments" upperBound="-1" containment="true">
+      <eType href="integration.ecore#//IntegrationFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="constraints" upperBound="-1" containment="true">
+      <eType href="constraints.ecore#//SemanticConstraint" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="intentions" upperBound="-1" containment="true">
+      <eType href="constraints.ecore#//DesignIntention" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="refinements" eType="#//Refinement" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="requires" eType="#//LanguageModule" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ModuleActivation">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="module" eType="#//LanguageModule" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="condition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LanguageFamily">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="featureModel" lowerBound="1">
+      <eType href="variability.ecore#//FeatureModel" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="expressionPool" lowerBound="1" containment="true">
+      <eType href="variability.ecore#//ExpressionPool" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="baseModule" eType="#//LanguageModule" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="modules" eType="#//LanguageModule" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="activations" eType="#//ModuleActivation" upperBound="-1" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

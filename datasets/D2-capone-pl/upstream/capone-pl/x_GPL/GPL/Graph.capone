@@ -1,0 +1,6 @@
+top Module Graph {
+	metamodel 'Graph.ecore'
+	rules 'BFTraversal.henshin' {
+		init, start, next
+	}
+}

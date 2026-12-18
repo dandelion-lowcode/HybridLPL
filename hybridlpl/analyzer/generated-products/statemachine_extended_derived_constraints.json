@@ -1,0 +1,192 @@
+{
+  "family_id": "statemachine_extended",
+  "derivation_method": "direct_symbolic_z3",
+  "active_obligations_count": 9,
+  "has_compatible": true,
+  "has_incompatible": true,
+  "has_unsupported": false,
+  "has_undetermined": false,
+  "derived_constraints": [
+    {
+      "uvl_constraint": "GraphicalTransitions | TextualTransitions",
+      "excluded_cube": "!GraphicalTransitions & !TextualTransitions",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "!TextualTransitions | IdentifierNames | QuotedReferences",
+      "excluded_cube": "!IdentifierNames & !QuotedReferences & TextualTransitions",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GraphicalStates | TextualStates",
+      "excluded_cube": "!GraphicalStates & !TextualStates",
+      "kind": "symbolic_prime_implicant"
+    }
+  ],
+  "obligations_provenance": [
+    {
+      "id": "cov_display_State_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalStates, TextualStates, GraphicalStateAnchors)",
+      "provenance": {
+        "originating_elements": [
+          "State"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'State' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_State_base",
+      "category": "construction_adequacy",
+      "formula": "Or(GraphicalStates, TextualStates)",
+      "provenance": {
+        "originating_elements": [
+          "State"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'State' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_State_name_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalStates, TextualStates, GraphicalStateAnchors)",
+      "provenance": {
+        "originating_elements": [
+          "State.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'State.name' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "cov_display_Transition_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalTransitions, TextualTransitions)",
+      "provenance": {
+        "originating_elements": [
+          "Transition"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Transition' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Transition_base",
+      "category": "construction_adequacy",
+      "formula": "Or(TextualTransitions,\n   And(GraphicalTransitions,\n       Or(GraphicalStates, GraphicalStateAnchors)))",
+      "provenance": {
+        "originating_elements": [
+          "Transition"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Transition' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "addr_construct_Transition_source_name",
+      "category": "addressability",
+      "formula": "Or(TextualStates,\n   Not(TextualTransitions),\n   And(GraphicalStates, IdentifierNames),\n   And(TextualStates, IdentifierNames),\n   And(GraphicalStates, Not(IdentifierNames)),\n   And(TextualStates, Not(IdentifierNames)))",
+      "provenance": {
+        "originating_elements": [
+          "State.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True,\n        True,\n        And(TextualTransitions, True, TextualTransitions)),\n    TextualTransitions)"
+        ],
+        "property": "target_constructibility",
+        "explanation": "Target 'State.name' must have at least one construction mechanism"
+      }
+    },
+    {
+      "id": "addr_site_Transition_source",
+      "category": "addressability",
+      "formula": "Or(Not(TextualTransitions),\n   And(Or(Not(Or(And(GraphicalStates, Not(IdentifierNames)),\n                 And(TextualStates, Not(IdentifierNames)))),\n          And(TextualTransitions, QuotedReferences)),\n       Or(And(TextualTransitions, QuotedReferences),\n          And(TextualTransitions, Not(QuotedReferences)),\n          Not(Or(TextualStates,\n                 And(GraphicalStates, IdentifierNames),\n                 And(TextualStates, IdentifierNames))))))",
+      "provenance": {
+        "originating_elements": [
+          "Transition.source",
+          "State.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True,\n    TextualTransitions,\n    And(TextualTransitions, True, TextualTransitions))"
+        ],
+        "property": "per_site_lexical_addressability",
+        "explanation": "Reference site 'Transition.source' must lexically accept all admissible names of 'State.name'"
+      }
+    },
+    {
+      "id": "addr_construct_Transition_target_name",
+      "category": "addressability",
+      "formula": "Or(TextualStates,\n   Not(TextualTransitions),\n   And(GraphicalStates, IdentifierNames),\n   And(TextualStates, IdentifierNames),\n   And(GraphicalStates, Not(IdentifierNames)),\n   And(TextualStates, Not(IdentifierNames)))",
+      "provenance": {
+        "originating_elements": [
+          "State.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True,\n        True,\n        And(TextualTransitions, True, TextualTransitions)),\n    TextualTransitions)"
+        ],
+        "property": "target_constructibility",
+        "explanation": "Target 'State.name' must have at least one construction mechanism"
+      }
+    },
+    {
+      "id": "addr_site_Transition_target",
+      "category": "addressability",
+      "formula": "Or(Not(TextualTransitions),\n   And(Or(Not(Or(And(GraphicalStates, Not(IdentifierNames)),\n                 And(TextualStates, Not(IdentifierNames)))),\n          And(TextualTransitions, QuotedReferences)),\n       Or(And(TextualTransitions, QuotedReferences),\n          And(TextualTransitions, Not(QuotedReferences)),\n          Not(Or(TextualStates,\n                 And(GraphicalStates, IdentifierNames),\n                 And(TextualStates, IdentifierNames))))))",
+      "provenance": {
+        "originating_elements": [
+          "Transition.target",
+          "State.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True,\n    TextualTransitions,\n    And(TextualTransitions, True, TextualTransitions))"
+        ],
+        "property": "per_site_lexical_addressability",
+        "explanation": "Reference site 'Transition.target' must lexically accept all admissible names of 'State.name'"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+features
+    GuardedWorkflows
+        optional
+            GraphicalActivities
+            GraphicalVars
+            TextualVars
+            GuardText
+            IdentifierNames
+            QuotedReferences
+
+constraints
+    GuardText => GraphicalActivities
+    QuotedReferences => GuardText

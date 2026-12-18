@@ -1,0 +1,7 @@
+Module Read {
+	metamodel 'modules/Arcs/Read/Read.ecore'
+	extends.optional Arcs
+	rules 'modules/Arcs/Read/ReadSim.henshin' {
+		Read_enable extends PetriNets.enable
+	}
+}

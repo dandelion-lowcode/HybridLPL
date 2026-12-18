@@ -1,0 +1,4 @@
+Module NoOutgoingTrans {
+	extends.optional Final
+	metamodel 'modules/Memory/States/Final/NoOutgoingTrans/NoOutgoingTrans.ecore'
+}

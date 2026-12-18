@@ -1,0 +1,14 @@
+{
+  "id": "cfg_030_3825f5",
+  "family_id": "guarded_workflows",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalActivities": true,
+    "GraphicalVars": true,
+    "GuardText": true,
+    "GuardedWorkflows": true,
+    "IdentifierNames": true,
+    "QuotedReferences": true,
+    "TextualVars": false
+  }
+}

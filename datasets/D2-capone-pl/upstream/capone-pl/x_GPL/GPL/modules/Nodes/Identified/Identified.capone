@@ -1,0 +1,8 @@
+Module Identified {
+	extends.optional Nodes
+	metamodel 'modules/Nodes/Identified/Identified_Graph.ecore'
+	rules 'modules/Nodes/Identified/Identified_BFTraversal.henshin' {
+		Identified_Start extends Graph.start,
+		Identified_next extends Graph.next
+	}
+}

@@ -1,0 +1,51 @@
+family statemachine_labels
+metamodel "base.ecore"
+features "family.uvl"
+initialize State
+initialize Transition
+address Transition.source at every site
+address Transition.target at every site
+
+module mod_graphical_states {
+  node state_node for State in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create state_node { .name from input STRING }
+  edit state_node.name from input STRING
+  delete state_node
+}
+
+module mod_graphical_transitions {
+  edge transition_edge for Transition in StateMachine.transitions {
+    .source -> .target
+  }
+  create transition_edge {
+    .source -> .target
+  }
+  delete transition_edge
+}
+
+module mod_textual_states {
+  grammar "mod_textual_states.langium"
+}
+
+module mod_textual_transitions {
+  grammar "mod_textual_transitions.langium"
+}
+
+module mod_identifier_names {
+  lexical State.name is ID
+}
+
+module mod_quoted_references {
+  replace terminal Transition.source with STRING
+  replace terminal Transition.target with STRING
+}
+activate mod_graphical_states when GraphicalStates
+activate mod_graphical_transitions when GraphicalTransitions
+activate mod_textual_states when TextualStates
+activate mod_textual_transitions when TextualTransitions
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences

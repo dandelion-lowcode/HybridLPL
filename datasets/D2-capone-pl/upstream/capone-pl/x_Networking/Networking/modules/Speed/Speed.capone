@@ -1,0 +1,7 @@
+Module Speed {
+	metamodel 'modules/Speed/Speed.ecore'
+	extends.or RichLink
+	rules 'modules/Speed/Speed.henshin' {
+		move extends RichLink.Richlink_move
+	}
+}

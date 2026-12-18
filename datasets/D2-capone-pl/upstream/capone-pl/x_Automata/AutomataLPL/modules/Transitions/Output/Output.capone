@@ -1,0 +1,7 @@
+Module Output {
+	extends.optional Transitions
+	metamodel 'modules/Transitions/Output/Output.ecore'
+	rules 'modules/Transitions/Output/Output.henshin' {
+		output_move extends Automata.move
+	}
+}

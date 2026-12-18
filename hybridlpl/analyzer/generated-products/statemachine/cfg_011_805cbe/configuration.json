@@ -1,0 +1,14 @@
+{
+  "id": "cfg_011_805cbe",
+  "family_id": "statemachine",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStates": false,
+    "GraphicalTransitions": false,
+    "IdentifierNames": true,
+    "QuotedReferences": true,
+    "StateMachine": true,
+    "TextualStates": true,
+    "TextualTransitions": true
+  }
+}

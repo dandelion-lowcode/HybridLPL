@@ -1,0 +1,35 @@
+PASS supported: 0 problem(s), expected 0
+PASS two rules for one class: 1 problem(s), expected 1
+PASS two sites for one reference: 1 problem(s), expected 1
+PASS no textual model: 0 problem(s), expected 0
+RUNTIME_BOUNDARY_OK
+PASS statemachine_hier/complementary: create states
+PASS statemachine_hier/overlapping: object creation
+PASS statemachine_hier/overlapping: object creation (second state, edge)
+PASS statemachine_hier/overlapping: attribute modification
+PASS statemachine_hier/overlapping: object creation
+PASS statemachine_hier/overlapping: attribute modification
+PASS statemachine_hier/overlapping: reference modification
+UNSUPPORTED_BY_DESIGN statemachine_hier/overlapping: reference modification
+PASS statemachine_hier/overlapping: object deletion (referenced object rejected)
+PASS statemachine_hier/overlapping: object deletion
+PASS statemachine_hier/overlapping: object deletion
+PASS statemachine_hier/overlapping: invalid edit: duplicate key
+PASS statemachine_hier/overlapping: invalid edit: syntax error
+PASS statemachine_hier/overlapping: invalid edit: unresolved reference
+PASS statemachine_hier/overlapping: recovery after invalid text
+PASS statemachine_hier/overlapping: reference to an object declared in the same edit
+PASS statemachine_hier/overlapping: invalid edit: lexical value
+PASS statemachine_labels/overlapping: object creation with optional attribute
+PASS statemachine_labels/overlapping: attribute modification (not represented by the edited notation)
+PASS statemachine_labels/overlapping: editing one document line leaves other objects untouched
+PASS statemachine_labels/overlapping: represented optional attribute deleted
+PASS statemachine_guarded/hybrid_guard: object creation (guarded transition)
+PASS statemachine_guarded/hybrid_guard: attribute modification
+PASS statemachine_guarded/hybrid_guard: object deletion (referenced state, textual)
+PASS statemachine_no_unique/ambiguity: unresolved reference
+PASS statemachine_no_unique/ambiguity: uniquely resolved reference
+PASS statemachine_no_unique/ambiguity: ambiguous reference
+PASS statemachine_no_unique/ambiguity: names with spaces, quotes and escapes
+RESULT_COUNTS {"PASS":27,"UNSUPPORTED_BY_DESIGN":1}
+E2E_V12_ALL_PASSED

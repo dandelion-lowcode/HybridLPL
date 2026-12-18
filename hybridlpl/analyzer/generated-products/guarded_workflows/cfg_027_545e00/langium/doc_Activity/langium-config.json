@@ -1,0 +1,13 @@
+{
+  "projectName": "hlpl_doc_Activity",
+  "languages": [
+    {
+      "id": "doc_Activity",
+      "grammar": "doc_Activity.langium",
+      "fileExtensions": [
+        ".doc_Activity"
+      ]
+    }
+  ],
+  "out": "generated"
+}

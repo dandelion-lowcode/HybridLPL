@@ -1,0 +1,30 @@
+% Macros used only by the print version; each has a counterpart in macros/web.tex.
+
+% Paper styling (as in paper/article.tex).
+\renewcommand{\code}[1]{\textsf{\small #1}}
+\newcommand{\outc}[1]{\text{\normalfont\sffamily\bfseries #1}}% analysis outcomes C, I, D, U
+\newlist{romanlist}{enumerate}{1}
+\setlist[romanlist]{label=\textup{(\roman*)},wide=0pt,topsep=2pt,itemsep=1pt,parsep=0pt}
+% Named obligations of the symbolic analysis: \obltag{Name}{label} tags a line of
+% the align* display, \obl{label}{Name} refers to it (prints the small-caps name).
+\newcommand{\obltag}[2]{\tag{\textsc{#1}}\label{#2}}
+\newcommand{\obl}[2]{\ref{#1}}
+\setlist[itemize]{topsep=2pt,itemsep=1pt}
+\setlength{\emergencystretch}{2em}
+
+% Dummy macros that make sense only for the web version (leanblueprint template).
+\newcommand{\lean}[1]{}
+\newcommand{\discussion}[1]{}
+\newcommand{\leanok}{}
+\newcommand{\mathlibok}{}
+\newcommand{\notready}{}
+% Arguments of \uses and \proves must be real labels: invisible refs make
+% LaTeX warn about undefined labels without printing anything.
+\ExplSyntaxOn
+\NewDocumentCommand{\uses}{m}
+ {\clist_map_inline:nn{#1}{\vphantom{\ref{##1}}}%
+  \ignorespaces}
+\NewDocumentCommand{\proves}{m}
+ {\clist_map_inline:nn{#1}{\vphantom{\ref{##1}}}%
+  \ignorespaces}
+\ExplSyntaxOff

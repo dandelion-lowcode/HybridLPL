@@ -1,0 +1,1225 @@
+{
+ "key": "constructed/project_workloads",
+ "source": "constructed",
+ "sid": "D6",
+ "label": "project_workloads",
+ "display": "project_workloads",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 6,
+ "classes": 4,
+ "symbolic_seconds": 0.06,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": false,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.05,
+ "clauses": {
+  "total": 3,
+  "by_origin": {
+   "constructed": 3
+  },
+  "items": {
+   "constructed": [
+    "GraphicalPeopleTasks | TextualPeopleTasks",
+    "GraphicalEfforts | TextualEfforts",
+    "!TextualEfforts | IdentifierNames | QuotedReferences"
+   ]
+  }
+ },
+ "valid_configurations": 36,
+ "evaluated_configurations": 36,
+ "module_sets": 36,
+ "ill_formed": 0,
+ "well_formed": 36,
+ "exact": 36,
+ "exact_outside_reasons": {},
+ "outcomes": {
+  "INCOMPATIBLE": 17,
+  "COMPATIBLE": 19
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 17,
+  "COMPATIBLE": 19
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage+initialization": 11,
+  "coverage+initialization+addressability": 1,
+  "addressability": 5,
+  "none": 19
+ },
+ "addressability_kinds": {
+  "lexical": 6
+ },
+ "addressability_kinds_undetermined": {},
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "modules": [
+    "Base",
+    "mod_textual_efforts"
+   ],
+   "findings": [
+    "site 'Effort.person#2': site 'Effort.person#2' accepts 'ID' but 'Person.name' admits 'STRING'",
+    "site 'Effort.task#1': site 'Effort.task#1' accepts 'ID' but 'Task.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 19,
+  "distinct_compatible": 19,
+  "domain": {
+   "source_configurations": 36,
+   "module_sets": 36,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 2,
+   "modular": 16,
+   "separate": 30,
+   "reduction": 0.4667
+  },
+  "notation": {
+   "modular": 43,
+   "separate": 558,
+   "reduction": 0.9229
+  },
+  "total": {
+   "modular_units": 59,
+   "overhead": 16,
+   "overhead_breakdown": {
+    "VO1": 6,
+    "VO2": 2,
+    "VO3": 6,
+    "VO4": 0,
+    "VO5": 2,
+    "VO6": 0
+   },
+   "modular_intentions": 8,
+   "modular": 83,
+   "separate_units": 848,
+   "separate_intentions": 152,
+   "separate": 1000,
+   "reduction": 0.917
+  },
+  "all_valid": {
+   "modular": 83,
+   "separate": 1680
+  },
+  "shared": {
+   "units_shared": 59,
+   "units_authored": 59,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 19,
+   "generated": 19,
+   "within_runtime_limits": 19,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [
+   "Base",
+   "mod_graphical_efforts",
+   "mod_graphical_people_tasks",
+   "mod_identifier_names",
+   "mod_quoted_references",
+   "mod_textual_efforts",
+   "mod_textual_people_tasks"
+  ],
+  "categories_modular": {
+   "AS1": 4,
+   "AS2": 3,
+   "AS3": 5,
+   "AS4": 4,
+   "GR1": 2,
+   "GR2": 1,
+   "GR3": 3,
+   "GR4": 8,
+   "GR5": 5,
+   "TX1": 3,
+   "TX2": 3,
+   "TX3": 2,
+   "TX4": 0,
+   "TX5": 6,
+   "TX6": 5,
+   "IN1": 3,
+   "IN2": 2,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 76,
+   "AS2": 57,
+   "AS3": 95,
+   "AS4": 62,
+   "GR1": 32,
+   "GR2": 10,
+   "GR3": 42,
+   "GR4": 116,
+   "GR5": 62,
+   "TX1": 37,
+   "TX2": 37,
+   "TX3": 30,
+   "TX4": 0,
+   "TX5": 82,
+   "TX6": 43,
+   "IN1": 37,
+   "IN2": 30,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "dbedfab1ad754186c832f95f28f5e6fead9226ba5535aaca764c23f85f86fd3b": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "db258316a1ff88fe5ec9a36d9a9b022e6411f0d83b1aaf3ea0b53a5291ab6b95": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "418bf27adddc41ca511080e6ed403ca7c26054b0b510dc14bb6cee5781ec2ea6": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "2cdf7fca7b110aed820c29694829d90ca95f2fce7be52e3dc3814be55a21d3ad": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "3ee905087e330d2aad21e5a9b2da69d6a2abbf98ce1a88098d42fac3efd18391": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "bb817dc52e04ce9a38a272daf035cdd2254d3535ca6b83edacfb68680e0485fa": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "1dcfe0cd259ffee4be024788abcd1a586001d72927fe4df1e8fc0863d379ad6a": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "9266506b6d86a94a584c0251b444fac6bccc83e1724fe060ef8286943e6a38d4": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "ff2f6666981c417a480cfc67471cb7605873bcfdc6024427b2a854c66470e0c2": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "8c4b4aac972075b39b25859c6ae3875b612d244f4c1ab3e1cd5054d9a29f0b94": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "0d71b615b0b08f473131c10fa4ee2049118388204508329b6a816be58c0a29a7": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "cb42a599874c9807f95e4015263f37ca299022feca268eef8930b61f6fc62a7d": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "d0e0029b8cca4fd1ca619b24dc50aa1e5235680b91d7dc18111d6feac8bc73cc": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "fb7ef0a63bfd8cd36779c164c5440cc80f42e6221d4d8f56ac486433a0586292": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "a4c143e3ef91c467a74c5603694fbd55ba0ca3f2d200b9f247622c0a2fda8a2f": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "feb49d3cfd2128ce30008aaf692c76f79af0f62610f9f60f24efee6edc754d5c": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "c53afafd51f9b903de63a20098be3194e729f688731437ec00f725e8fb83e7b0": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "6658304b0eaac4fb3931be98d00b85c3404492e33cb154de8daa3fc9fb91a865": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "2f59cefb427a3f1af03d575b3e2b7fcc0381060c91834247f5bd2af34f560ab9": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "dbedfab1ad754186c832f95f28f5e6fead9226ba5535aaca764c23f85f86fd3b"
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "db258316a1ff88fe5ec9a36d9a9b022e6411f0d83b1aaf3ea0b53a5291ab6b95"
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "418bf27adddc41ca511080e6ed403ca7c26054b0b510dc14bb6cee5781ec2ea6"
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "2cdf7fca7b110aed820c29694829d90ca95f2fce7be52e3dc3814be55a21d3ad"
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "3ee905087e330d2aad21e5a9b2da69d6a2abbf98ce1a88098d42fac3efd18391"
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "bb817dc52e04ce9a38a272daf035cdd2254d3535ca6b83edacfb68680e0485fa"
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "1dcfe0cd259ffee4be024788abcd1a586001d72927fe4df1e8fc0863d379ad6a"
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "9266506b6d86a94a584c0251b444fac6bccc83e1724fe060ef8286943e6a38d4"
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "ff2f6666981c417a480cfc67471cb7605873bcfdc6024427b2a854c66470e0c2"
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "8c4b4aac972075b39b25859c6ae3875b612d244f4c1ab3e1cd5054d9a29f0b94"
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "0d71b615b0b08f473131c10fa4ee2049118388204508329b6a816be58c0a29a7"
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "cb42a599874c9807f95e4015263f37ca299022feca268eef8930b61f6fc62a7d"
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "d0e0029b8cca4fd1ca619b24dc50aa1e5235680b91d7dc18111d6feac8bc73cc"
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "fb7ef0a63bfd8cd36779c164c5440cc80f42e6221d4d8f56ac486433a0586292"
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a4c143e3ef91c467a74c5603694fbd55ba0ca3f2d200b9f247622c0a2fda8a2f"
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "feb49d3cfd2128ce30008aaf692c76f79af0f62610f9f60f24efee6edc754d5c"
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "c53afafd51f9b903de63a20098be3194e729f688731437ec00f725e8fb83e7b0"
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "6658304b0eaac4fb3931be98d00b85c3404492e33cb154de8daa3fc9fb91a865"
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "mod_graphical_efforts",
+    "mod_graphical_people_tasks",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_efforts",
+    "mod_textual_people_tasks"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalEfforts",
+    "GraphicalPeopleTasks",
+    "IdentifierNames",
+    "ProjectWorkloads",
+    "QuotedReferences",
+    "TextualEfforts",
+    "TextualPeopleTasks"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "2f59cefb427a3f1af03d575b3e2b7fcc0381060c91834247f5bd2af34f560ab9"
+  }
+ ],
+ "seconds": 2.9
+}

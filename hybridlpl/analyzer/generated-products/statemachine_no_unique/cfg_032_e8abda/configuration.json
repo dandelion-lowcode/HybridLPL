@@ -1,0 +1,14 @@
+{
+  "id": "cfg_032_e8abda",
+  "family_id": "statemachine_no_unique",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStates": true,
+    "GraphicalTransitions": true,
+    "IdentifierNames": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "TextualStates": true,
+    "TextualTransitions": false
+  }
+}

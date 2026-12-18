@@ -1,0 +1,9 @@
+Module Weighted {
+	metamodel 'modules/Arcs/Weighted/Weighted.ecore'
+	extends.alternative Arcs
+	rules 'modules/Arcs/Weighted/WeightedSim.henshin' {
+		Weighted_enable extends PetriNets.enable,
+		Weighted_in_arc extends PetriNets.marking_remove,
+		Weighted_out_arc extends PetriNets.marking_add
+	}
+}

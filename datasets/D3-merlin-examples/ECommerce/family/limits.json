@@ -1,0 +1,52 @@
+[
+ {
+  "class": "Product",
+  "feature": "price",
+  "kind": "no_input_domain"
+ },
+ {
+  "class": "Product",
+  "feature": "categories",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Catalog",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Category",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Category",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Category",
+  "feature": "description",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Image2D",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Image2D",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Image3D",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Image3D",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ }
+]

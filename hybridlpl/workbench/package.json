@@ -1,0 +1,43 @@
+{
+  "name": "hybridlpl-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun runtime/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test runtime/tests",
+    "browser": "bun runtime/run_e2e_editors.ts && bun runtime/run_e2e_identifier_names.ts && bun runtime/run_e2e_palette.ts sm_example cfg_9fcaec6d cfg_f47e4943",
+    "figure10": "cd ../analyzer && uv run python -m scripts.workbench_family_export sm_example --generate cfg_9fcaec6d cfg_f47e4943 && cd ../workbench && bun runtime/capture_figure10.ts",
+    "offline": "bun runtime/offline/build.ts"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.33",
+    "@astryxdesign/theme-neutral": "0.7.33",
+    "@stylexjs/stylex": "^0.19.0",
+    "@xyflow/react": "^13.1.0",
+    "ecore": "^0.12.0",
+    "elkjs": "^0.12.2",
+    "inversify": "^6.0.2",
+    "langium": "^3.3.0",
+    "monaco-editor": "^0.52.2",
+    "monaco-languageclient": "^9.1.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "reflect-metadata": "^0.2.2",
+    "sprotty": "^1.2.0",
+    "vscode-languageserver": "^9.0.1",
+    "vscode-ws-jsonrpc": "^3.4.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/ws": "^8.5.13",
+    "langium-cli": "^3.3.0",
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}

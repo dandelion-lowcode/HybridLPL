@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="constraints" nsURI="https://hlpl.org/ecore/constraints/1.0" nsPrefix="cst" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="LexicalDomain">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ID"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="STRING" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="INT" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="BOOLEAN" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="VisibilityKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="PUBLIC"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="INTERNAL" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="DERIVED" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TRANSIENT" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ScopeKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="GLOBAL"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SAME_CONTAINER" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="OWNER" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="AddressabilityMode">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EVERY_ACTIVE_SITE"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SOME_ACTIVE_SITE_ALL_TARGETS" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EVERY_TARGET_SOME_SITE" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="ConstructionMode">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EVERY_ENABLED"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="AT_LEAST_ONE" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ScopeExpression" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//ScopeKind" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="steps" eType="#//NavigationStep" upperBound="-1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//ScopeExpression" name="GlobalSelector"/>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//ScopeExpression" name="OwnerSelector"/>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//ScopeExpression" name="EnclosingClassSelector">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="enclosingClass" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="NavigationStep">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reference" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SemanticConstraint" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//SemanticConstraint" name="LexicalDomainConstraint">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="domain" eType="#//LexicalDomain" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//SemanticConstraint" name="UniqueNameConstraint">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="context" eType="#//ScopeExpression" lowerBound="1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//SemanticConstraint" name="PresenceConstraint">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="owner" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attributes" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="DesignIntention" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//DesignIntention" name="RepresentationRequirement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="element" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//ENamedElement" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="required" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//DesignIntention" name="ConstructionRequirement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="domainClass" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="mode" eType="#//ConstructionMode"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//DesignIntention" name="AddressabilityRequirement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reference" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="intendedScope" eType="#//ScopeExpression" lowerBound="1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="mode" eType="#//AddressabilityMode" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="requireSite" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//DesignIntention" name="VisibilityOverride">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="element" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//ENamedElement" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="visibility" eType="#//VisibilityKind" lowerBound="1"/>
+  </eClassifiers>
+</ecore:EPackage>

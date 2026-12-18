@@ -1,0 +1,128 @@
+// Lark grammar for the .hlpl hybrid language product-line authoring DSL (V7; no root since step 3:
+// models are forests, keys are Ecore iD attributes, scopes are global).
+// Clash-free syntax (2026-12-11): a domain feature is never a bare word. Inside node, edge, refedge,
+// and create blocks it is written relative to the block's class (`.name`), elsewhere qualified
+// (`State.name`, `Guarded.guard`); classes start uppercase and keywords are lowercase, so no domain name
+// can read as a keyword. Edge endpoints are `.source -> .target`; intentions read as sentences
+// (`initialize C by every operation`, `address C.f at every site`).
+
+start: top_item*
+
+?top_item: family_decl
+         | metamodel_decl
+         | features_decl
+         | import_module_decl
+         | module_decl
+         | activate_decl
+         | constraint_or_intent
+
+family_decl: "family" ID
+metamodel_decl: "metamodel" STRING
+features_decl: "features" STRING
+import_module_decl: "import" "module" STRING
+
+module_decl: "module" ID "{" module_item* "}"
+activate_decl: "activate" ID "when" bool_expr
+
+?module_item: import_classifiers_stmt
+            | extend_stmt
+            | node_stmt
+            | edge_stmt
+            | refedge_stmt
+            | connect_stmt
+            | disconnect_stmt
+            | create_stmt
+            | edit_stmt
+            | delete_stmt
+            | grammar_stmt
+            | attach_stmt
+            | scope_stmt
+            | restrict_stmt
+            | replace_terminal_stmt
+            | constraint_or_intent
+
+import_classifiers_stmt: "import" "classifiers" id_list "from" STRING
+extend_stmt: "extend" ID "from" qual_feat ("," qual_feat)*   // carrier features: Carrier.f, Carrier.g
+
+node_stmt: "node" ID "for" ID "in" qual_feat "{" node_prop* "}"
+?node_prop: "shape" ID        -> node_shape
+          | "label" REL_FEAT  -> node_label
+          | "endpoint"        -> node_endpoint
+
+edge_stmt: "edge" ID "for" ID "in" qual_feat "{" edge_prop* "}"
+?edge_prop: REL_FEAT "->" REL_FEAT -> edge_ends   // .sourceRef -> .targetRef
+          | "label" REL_FEAT  -> edge_label
+          | "arrow" ID        -> edge_arrow
+
+// reference-based edge: each stored target of the non-containment reference Owner.ref is drawn as
+// an edge from the owner's node (source node mapping) to the target's node (target node mapping)
+refedge_stmt: "refedge" ID "for" qual_feat "{" refedge_prop* "}"
+?refedge_prop: ID "->" ID     -> refedge_ends   // source node mapping -> target node mapping
+             | "label" REL_FEAT -> refedge_label
+
+connect_stmt: "connect" ID        // tool: add a target to the owner's reference by drawing an edge
+disconnect_stmt: "disconnect" ID  // tool: remove a target
+
+create_stmt: "create" ID ("{" init_item* "}")?
+?init_item: REL_FEAT "from" "input" LEX_DOM -> init_input
+          | REL_FEAT "->" REL_FEAT         -> init_ends    // the drawn edge's start and end endpoints
+          | REL_FEAT "from" EDGE_END       -> init_end     // one endpoint only: .f from start | .f from end
+          | REL_FEAT "=" value_tok         -> init_const
+EDGE_END: "start" | "end"
+?value_tok: STRING | INT | ID
+
+edit_stmt: "edit" qual_feat ("from" "input" LEX_DOM)?
+delete_stmt: "delete" ID
+
+grammar_stmt: "grammar" STRING
+// Explicit document attachment (otherwise inferred from the containments that can hold the entry
+// production's class: none -> top level, one -> that containment, several -> ambiguous, write it)
+attach_stmt: "attach" ID "to" qual_feat          -> attach_owner
+           | "attach" ID "at" "top" "level"      -> attach_top
+
+// Explicit global scope binding (otherwise implicit for a target class with an attribute `name`)
+scope_stmt: "scope" qual_feat ("," qual_feat)* "named" "by" qual_feat   // scope P.a, P.b named by C.attr
+
+restrict_stmt: "restrict" qual_feat "to" LEX_DOM                     -> restrict_attr
+
+replace_terminal_stmt: "replace" "terminal" qual_feat "with" LEX_DOM
+
+?constraint_or_intent: "lexical" qual_feat "is" LEX_DOM                                      -> lexical_stmt
+                     | "internal" ID REL_FEAT?                                         -> internal_stmt
+                     | "represent" rep_item ("," rep_item)*                             -> represent_stmt
+                     | "initialize" ID ("," ID)* init_mode?                             -> require_stmt
+                     | "address" qual_feat ("," qual_feat)* addr_mode? req_site?        -> addr_req_stmt
+
+rep_item: ID REL_FEAT?
+init_mode: "by" "at" "least" "one" "operation"   -> mode_at_least_one
+         | "by" "every" "operation"              -> mode_every_operation
+addr_mode: "at" "every" "site"                   -> mode_every_site
+         | "at" "some" "site"                    -> mode_some_site
+         | "at" "some" "site" "per" "target"     -> mode_target_wise
+req_site: "," "with" "at" "least" "one" "site"
+LEX_DOM: "ID" | "STRING" | "INT" | "BOOLEAN"
+
+id_list: ID ("," ID)*
+qual_feat: ID REL_FEAT
+
+// Propositional Boolean expressions (precedence: iff < implies < or < and < not < atom)
+?bool_expr: iff_expr
+?iff_expr: implies_expr ("<=>" implies_expr)*
+?implies_expr: or_expr ("=>" or_expr)*
+?or_expr: and_expr ("|" and_expr)*
+?and_expr: not_expr ("&" not_expr)*
+?not_expr: "!" not_expr               -> bool_not
+         | bool_atom
+?bool_atom: "(" bool_expr ")"
+          | BOOL_CONST                -> bool_const
+          | ID                        -> bool_var
+
+BOOL_CONST.2: /(true|false)\b/  // keywords win over ID (whole words only)
+ID: /[A-Za-z_][A-Za-z0-9_]*/
+REL_FEAT: /\.[A-Za-z_][A-Za-z0-9_]*/   // a feature relative to the block's class, or the feature part of Class.feature
+INT: /[0-9]+/
+STRING: /"(\\.|[^"\\])*"/
+
+COMMENT: /\/\/[^\n]*/ | /#[^\n]*/
+%ignore COMMENT
+%ignore /\s+/

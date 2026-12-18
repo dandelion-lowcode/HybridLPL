@@ -1,0 +1,7 @@
+Module Initial {
+	extends.optional States
+	metamodel 'modules/Memory/States/Initial/Initial.ecore'
+	rules 'modules/Memory/States/Initial/Initial.henshin' {
+		init_initial extends Automata.init 
+	}
+}

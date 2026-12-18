@@ -1,0 +1,15 @@
+% Macros and theorem environments shared by the print and web versions.
+% \code and \outc duplicate the macros of paper/article.tex.
+
+\newcommand{\code}[1]{\textsf{#1}}
+\newcommand{\hatL}{\widehat{L}}
+\newcommand{\filt}{\mathsf{filter}_c}
+
+% Numbering follows the paper: the five results keep their numbers, helper
+% lemmas are lettered (Lemma A, B, ...), and definitions are numbered separately.
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem*{witness}{Witness Lemma}% realizability; the paper states it in the text (witness models)
+\newtheorem{auxlemma}{Lemma}
+\renewcommand{\theauxlemma}{\Alph{auxlemma}}

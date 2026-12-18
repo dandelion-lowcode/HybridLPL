@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="integration" nsURI="https://hlpl.org/ecore/integration/1.0" nsPrefix="itg" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="AttachmentKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="TOP_LEVEL"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="OWNER" value="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="PlacementKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SIDE_PANEL"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="EMBEDDED" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="SEPARATE" value="2"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Attachment">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="ownerType" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="containment" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="entryProduction" lowerBound="1">
+      <eType href="textual.ecore#//Production" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//AttachmentKind" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ScopeBinding">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="site" lowerBound="1">
+      <eType href="textual.ecore#//ReferenceSite" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attachment" eType="#//Attachment"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scopeExpr" lowerBound="1" containment="true">
+      <eType href="constraints.ecore#//ScopeExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="namingAttribute" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="PresentationBinding">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attachment" eType="#//Attachment" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mapping" lowerBound="1">
+      <eType href="graphical.ecore#//GraphicalMapping" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="placement" eType="#//PlacementKind" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="IntegrationFragment">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attachments" eType="#//Attachment" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="scopes" eType="#//ScopeBinding" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="presentations" eType="#//PresentationBinding" upperBound="-1" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

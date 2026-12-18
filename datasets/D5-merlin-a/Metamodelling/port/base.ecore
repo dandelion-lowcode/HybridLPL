@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="metamodelling" nsURI="http://metamodelling/amml" nsPrefix="metamodelling">
+  <eClassifiers xsi:type="ecore:EClass" name="ModellingSystem">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="models" ordered="false" upperBound="-1" eType="#//Model" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ClassifiedElement" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" iD="true" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="conformsTo" ordered="false" upperBound="-1" eType="#//ClassifiedElement" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="instances" ordered="false" upperBound="-1" eType="#//ClassifiedElement" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Model" eSuperTypes="#//ClassifiedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="clabjects" upperBound="-1" eType="#//Clabject" containment="true" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="assocs" upperBound="-1" eType="#//Association" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Clabject" eSuperTypes="#//ClassifiedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parents" ordered="false" upperBound="-1" eType="#//Clabject" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attributes" upperBound="-1" eType="#//Attribute" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Attribute" eSuperTypes="#//ClassifiedElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="type" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Association" eSuperTypes="#//ClassifiedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="roles" lowerBound="2" upperBound="2" eType="#//Role" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Role" eSuperTypes="#//ClassifiedElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="playedBy" eType="#//Clabject" />
+  </eClassifiers>
+</ecore:EPackage>

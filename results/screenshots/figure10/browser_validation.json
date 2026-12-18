@@ -1,0 +1,153 @@
+{
+  "engineering_popup": "(TextualTransitions ∧ UnrestrictedNames) ⇒ QuotedReferences",
+  "engineering_callouts": {
+    "1": [
+      0.20636,
+      0.89807
+    ],
+    "2": [
+      0.23091,
+      0.3805
+    ],
+    "3": [
+      0.99091,
+      0.37379
+    ],
+    "4": [
+      0.97858,
+      0.85837
+    ]
+  },
+  "counterexample": {
+    "site": "Transition.source#1",
+    "naming_value": "v 0",
+    "validation": {
+      "valid": true,
+      "admissibility_result": true,
+      "addressability_violated": true,
+      "within_size_bound": true,
+      "object_count": 3,
+      "containment_role_count": 2,
+      "theoretical_size_bound": 4,
+      "exact_fragment": true,
+      "checks": {
+        "language_matches_product_digest": true,
+        "package_matches_language": true,
+        "nonempty_model": true,
+        "distinct_identities": true,
+        "concrete_declared_classes": true,
+        "attribute_typing": true,
+        "mandatory_values_present": true,
+        "key_uniqueness": true,
+        "presence_invariants": true,
+        "reference_typing_and_mandatory": true,
+        "containment_typing": true,
+        "containment_multiplicities": true,
+        "every_contained_object_has_one_parent": true,
+        "top_level_objects_have_no_parent": true,
+        "containment_acyclic": true,
+        "schema_realizable": true,
+        "within_size_bound": true,
+        "size_matches_construction": true,
+        "site_exists": true,
+        "site_reachable_from_attachment": true,
+        "single_global_binding": true,
+        "terminal_declared": true,
+        "context_owns_reference": true,
+        "target_is_intended_target": true,
+        "addressability_violated": true,
+        "violation_matches_claim": true
+      }
+    }
+  },
+  "repair_selected": [
+    "StateMachine",
+    "Domain",
+    "UnrestrictedNames",
+    "Guards",
+    "Notation",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Textual",
+    "TextualTransitions",
+    "QuotedReferences"
+  ],
+  "engineering_viewport": {
+    "width": 1100,
+    "height": 466
+  },
+  "editor_callouts": {
+    "5": [
+      0.17909,
+      0.41333
+    ],
+    "6": [
+      0.58008,
+      0.62381
+    ],
+    "7": [
+      0.98,
+      0.50476
+    ]
+  },
+  "editor_text": "transition \"Warming up\" -> \"Running\"\n    [\"temp > 20\"];\ntransition \"Running\" -> \"Warming up\"\n    [\"temp < 18\"];\n",
+  "editor_prompts": [
+    "New State name:",
+    "New State name:",
+    "Transition.guard:"
+  ],
+  "editor_objects": [
+    {
+      "id": "state_1",
+      "className": "State",
+      "origin": "graphical",
+      "containmentFeature": "states",
+      "attrs": {
+        "name": "Warming up"
+      },
+      "refs": {}
+    },
+    {
+      "id": "state_2",
+      "className": "State",
+      "origin": "graphical",
+      "containmentFeature": "states",
+      "attrs": {
+        "name": "Running"
+      },
+      "refs": {}
+    },
+    {
+      "id": "transition_3",
+      "className": "Transition",
+      "origin": "graphical",
+      "containmentFeature": "transitions",
+      "attrs": {
+        "guard": "temp > 20"
+      },
+      "refs": {
+        "source": "state_1",
+        "target": "state_2"
+      }
+    },
+    {
+      "id": "transition_t4",
+      "className": "Transition",
+      "origin": "textual",
+      "containmentFeature": "transitions",
+      "attrs": {
+        "guard": "temp < 18"
+      },
+      "refs": {
+        "source": "state_2",
+        "target": "state_1"
+      }
+    }
+  ],
+  "editor_viewport": {
+    "width": 1100,
+    "height": 210
+  },
+  "page_errors": []
+}

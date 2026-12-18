@@ -1,0 +1,207 @@
+[
+ {
+  "class": "Attribute",
+  "feature": "type",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Operation",
+  "feature": "type",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "RoleGroup",
+  "feature": "lower",
+  "kind": "no_input_domain"
+ },
+ {
+  "class": "RoleGroup",
+  "feature": "upper",
+  "kind": "no_input_domain"
+ },
+ {
+  "class": "RoleGroup",
+  "feature": "elements",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "IntraRelationshipConstraint",
+  "feature": "relation",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Cyclic",
+  "feature": "relation",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Total",
+  "feature": "relation",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Irreflexive",
+  "feature": "relation",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Model",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Parameter",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Type",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Fulfillment",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Fulfillment",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Inheritance",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Inheritance",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "NaturalInheritance",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "NaturalInheritance",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CompartmentInheritance",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "CompartmentInheritance",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "InterRelationshipConstraint",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "RelationshipImplication",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Relationship",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Place",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Place",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Place",
+  "feature": "lower",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Place",
+  "feature": "upper",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Place",
+  "feature": "part",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "IntraRelationshipConstraint",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Cyclic",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Total",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Irreflexive",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "RelationshipConstraint",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Constraint",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "AntiRigidType",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "RoleConstraint",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "RoleEquivalence",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "RoleImplication",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "RoleInheritance",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "RoleInheritance",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "RoleProhibition",
+  "feature": null,
+  "kind": "top_level_object"
+ }
+]

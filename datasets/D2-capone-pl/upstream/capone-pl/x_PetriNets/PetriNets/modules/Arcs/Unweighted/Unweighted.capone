@@ -1,0 +1,9 @@
+Module Unweighted {
+	metamodel 'modules/Arcs/Unweighted/Unweighted.ecore'
+	extends.alternative Arcs
+	rules 'modules/Arcs/Unweighted/UnweightedSim.henshin' {
+		Unweighted_enable extends PetriNets.enable,
+		Unweighted_in_arc extends PetriNets.marking_remove,
+		Unweighted_out_arc extends PetriNets.marking_add
+	}
+}

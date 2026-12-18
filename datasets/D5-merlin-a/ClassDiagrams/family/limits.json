@@ -1,0 +1,12 @@
+[
+ {
+  "class": "Association",
+  "feature": "roles",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "ClassDiagram",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ }
+]

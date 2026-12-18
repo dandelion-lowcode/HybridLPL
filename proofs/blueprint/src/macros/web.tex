@@ -1,0 +1,13 @@
+% Macros used only by the web version; each has a counterpart in macros/print.tex.
+
+\newcommand{\outc}[1]{\boldsymbol{\mathsf{#1}}}% analysis outcomes C, I, D, U
+% Named obligations: plasTeX cannot resolve labels inside align*, so the web
+% version prints the obligation name instead of a reference.
+\newcommand{\obltag}[2]{\tag{#1}}% MathJax typesets tags in text mode
+\newcommand{\obl}[2]{\textsc{#2}}
+% Environment names used by the dependency graph.
+\newcommand{\definitionname}{Definition}
+\newcommand{\witnessname}{Witness Lemma}
+\newcommand{\lemmaname}{Lemma}
+\newcommand{\auxlemmaname}{Lemma}
+\newenvironment{romanlist}{\begin{enumerate}[(i)]}{\end{enumerate}}

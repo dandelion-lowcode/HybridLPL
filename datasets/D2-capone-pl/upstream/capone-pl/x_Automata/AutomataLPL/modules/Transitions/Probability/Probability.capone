@@ -1,0 +1,7 @@
+Module Probability {
+	extends.optional Transitions
+	metamodel 'modules/Transitions/Probability/Probability.ecore'
+	rules 'modules/Transitions/Probability/Probability.henshin' {
+		probability_move extends Automata.move
+	}
+}

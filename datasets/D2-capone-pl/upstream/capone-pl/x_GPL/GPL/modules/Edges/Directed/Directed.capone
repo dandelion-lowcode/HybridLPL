@@ -1,0 +1,7 @@
+Module Directed {
+	metamodel 'modules/Edges/Directed/Directed_Graph.ecore'
+	extends.alternative Edges
+	rules 'modules/Edges/Directed/Directed_BFTraversal.henshin' {
+		Directed_next extends Graph.next
+	}
+}

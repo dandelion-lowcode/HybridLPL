@@ -1,0 +1,57 @@
+family guarded_workflows
+metamodel "base.ecore"
+features "family.uvl"
+initialize Activity
+initialize Variable
+initialize Guard
+address Guard.varRef at every site
+
+module mod_graphical_activities {
+  node activity_node for Activity in Workflow.activities {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create activity_node { .name from input STRING }
+  edit activity_node.name from input STRING
+  delete activity_node
+  edge flow_edge for FlowEdge in Workflow.flows {
+    .source -> .target
+  }
+  create flow_edge {
+    .source -> .target
+  }
+  delete flow_edge
+}
+
+module mod_graphical_vars {
+  node variable_node for Variable in Workflow.variables {
+    shape ellipse
+    label .name
+  }
+  create variable_node { .name from input STRING }
+  edit variable_node.name from input STRING
+  delete variable_node
+}
+
+module mod_textual_vars {
+  grammar "mod_textual_vars.langium"
+}
+
+module mod_guard_text {
+  grammar "mod_guard_text.langium"
+}
+
+module mod_identifier_names {
+  lexical Variable.name is ID
+}
+
+module mod_quoted_references {
+  replace terminal Guard.varRef with STRING
+}
+activate mod_graphical_activities when GraphicalActivities
+activate mod_graphical_vars when GraphicalVars
+activate mod_textual_vars when TextualVars
+activate mod_guard_text when GuardText
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences

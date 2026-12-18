@@ -1,0 +1,16 @@
+{
+  "outcome": "INCOMPATIBLE",
+  "unsupported": [],
+  "outside_abstraction": [],
+  "relaxed_multiplicities": [],
+  "structural": [],
+  "coverage": [],
+  "initialization": [],
+  "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+  ],
+  "undetermined": [],
+  "exact_fragment": true,
+  "exact_fragment_failure_reasons": []
+}

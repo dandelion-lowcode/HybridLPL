@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<var:FeatureModel xmlns:xmi="http://www.omg.org/XMI" xmlns:var="https://hlpl.org/ecore/variability/1.0" id="fm_StateMachine" name="StateMachine" uvlPath="datasets/D6-constructed/statemachine_guarded/family.uvl" xmi:version="2.0">
+  <features id="feat_Domain" name="Domain"/>
+  <features id="feat_Graphical" name="Graphical"/>
+  <features id="feat_GraphicalGuards" name="GraphicalGuards"/>
+  <features id="feat_GraphicalStates" name="GraphicalStates"/>
+  <features id="feat_GraphicalTransitions" name="GraphicalTransitions"/>
+  <features id="feat_Guards" name="Guards"/>
+  <features id="feat_IdentifierNames" name="IdentifierNames"/>
+  <features id="feat_Notation" name="Notation"/>
+  <features id="feat_QuotedReferences" name="QuotedReferences"/>
+  <features id="feat_StateMachine" name="StateMachine" isRoot="true"/>
+  <features id="feat_Textual" name="Textual"/>
+  <features id="feat_TextualStates" name="TextualStates"/>
+  <features id="feat_TextualTransitions" name="TextualTransitions"/>
+  <groups id="grp_0" parent="//@features.9" children="//@features.0"/>
+  <groups id="grp_1" kind="OPTIONAL" parent="//@features.0" children="//@features.6"/>
+  <groups id="grp_2" kind="OPTIONAL" parent="//@features.0" children="//@features.5"/>
+  <groups id="grp_3" parent="//@features.9" children="//@features.7"/>
+  <groups id="grp_4" parent="//@features.7" children="//@features.1"/>
+  <groups id="grp_5" kind="OPTIONAL" parent="//@features.1" children="//@features.3"/>
+  <groups id="grp_6" kind="OPTIONAL" parent="//@features.3" children="//@features.4"/>
+  <groups id="grp_7" kind="OPTIONAL" parent="//@features.4" children="//@features.2"/>
+  <groups id="grp_8" parent="//@features.7" children="//@features.10"/>
+  <groups id="grp_9" kind="OPTIONAL" parent="//@features.10" children="//@features.11"/>
+  <groups id="grp_10" kind="OPTIONAL" parent="//@features.10" children="//@features.12"/>
+  <groups id="grp_11" kind="OPTIONAL" parent="//@features.12" children="//@features.8"/>
+</var:FeatureModel>

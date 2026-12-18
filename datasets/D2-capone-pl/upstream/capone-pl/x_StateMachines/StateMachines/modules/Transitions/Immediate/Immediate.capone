@@ -1,0 +1,8 @@
+Module Immediate {
+	metamodel 'modules/Transitions/Immediate/Immediate.ecore'
+	extends.alternative Transitions
+	rules 'modules/Transitions/Immediate/Immediate.henshin' {
+		step extends StateMachines.step,
+		step_immediate extends StateMachines.step_autonomous
+	}
+}

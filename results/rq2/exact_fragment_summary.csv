@@ -1,0 +1,10 @@
+family,valid,exact,outside,outside_reasons
+sm_example,92,80,12,"{""structural failure"": 12}"
+statemachine_extended,84,84,0,{}
+statemachine_no_unique,36,36,0,{}
+statemachine_nested,46,46,0,{}
+statemachine_guarded,96,84,12,"{""structural failure"": 12}"
+project_workloads,36,36,0,{}
+guarded_workflows,32,32,0,{}
+guarded_workflows_modular,48,28,20,"{""structural failure"": 20}"
+TOTAL,470,426,44,"{""structural failure"": 44}"

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="autopl_Input" nsURI="http://Automata/PL/Input" nsPrefix="autopl_Input">
+  <eClassifiers xsi:type="ecore:EClass" name="InputElement">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" iD="true" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="symbol" lowerBound="1" eType="ecore:EClass base.ecore#//Symbol" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="next" eType="#//InputElement" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="AutomatonExt_10">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inputAlphabet" lowerBound="1" eType="ecore:EClass base.ecore#//Alphabet" containment="true" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="input" lowerBound="1" eType="#//InputElement" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TransitionExt_10">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="input" lowerBound="1" eType="ecore:EClass base.ecore#//Symbol" />
+  </eClassifiers>
+</ecore:EPackage>

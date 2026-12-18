@@ -1,0 +1,242 @@
+{
+  "id": "drv_project_workloads_cfg_2cd23289",
+  "outcome": "COMPATIBLE",
+  "runnable": true,
+  "ecore_nsuri": "https://hlpl.org/products/project_workloads/cfg_2cd23289/1.0",
+  "session_class": "Project",
+  "classes": [
+    {
+      "name": "Project",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "people",
+          "target": "Person",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "tasks",
+          "target": "Task",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "efforts",
+          "target": "Effort",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "Person",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Task",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Effort",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "months",
+          "type": "Int",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": 0
+        }
+      ],
+      "references": [
+        {
+          "name": "task",
+          "target": "Task",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        },
+        {
+          "name": "person",
+          "target": "Person",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    }
+  ],
+  "graphical": {
+    "mappings": [
+      {
+        "id": "person_node",
+        "kind": "NodeMapping",
+        "domain_class": "Person",
+        "containment": "people",
+        "style": "ELLIPSE",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      },
+      {
+        "id": "task_node",
+        "kind": "NodeMapping",
+        "domain_class": "Task",
+        "containment": "tasks",
+        "style": "RECTANGLE",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      },
+      {
+        "id": "effort_edge",
+        "kind": "EdgeMapping",
+        "domain_class": "Effort",
+        "containment": "efforts",
+        "style": "DIRECTED_EDGE",
+        "labels": [
+          "months"
+        ],
+        "source_feature": "task",
+        "target_feature": "person"
+      }
+    ],
+    "tools": [
+      {
+        "id": "create_person_node",
+        "kind": "CreateNode",
+        "mapping": "person_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "STRING",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_person_node_name",
+        "kind": "EditAttribute",
+        "mapping": "person_node",
+        "attribute": "name",
+        "input_domain": "STRING"
+      },
+      {
+        "id": "del_person_node",
+        "kind": "DeleteTool",
+        "mapping": "person_node"
+      },
+      {
+        "id": "create_task_node",
+        "kind": "CreateNode",
+        "mapping": "task_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "STRING",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_task_node_name",
+        "kind": "EditAttribute",
+        "mapping": "task_node",
+        "attribute": "name",
+        "input_domain": "STRING"
+      },
+      {
+        "id": "del_task_node",
+        "kind": "DeleteTool",
+        "mapping": "task_node"
+      },
+      {
+        "id": "create_effort_edge",
+        "kind": "CreateEdge",
+        "mapping": "effort_edge",
+        "initializations": [
+          {
+            "feature": "task",
+            "source_kind": "ENDPOINT_SOURCE",
+            "input_domain": null,
+            "constant": null
+          },
+          {
+            "feature": "person",
+            "source_kind": "ENDPOINT_TARGET",
+            "input_domain": null,
+            "constant": null
+          },
+          {
+            "feature": "months",
+            "source_kind": "INPUT",
+            "input_domain": "INT",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "del_effort_edge",
+        "kind": "DeleteTool",
+        "mapping": "effort_edge"
+      }
+    ]
+  },
+  "textual": {
+    "rules": [],
+    "terminals": []
+  },
+  "integration": {
+    "document_types": [],
+    "scopes": [],
+    "constraints": [
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "Person"
+      },
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "Task"
+      }
+    ]
+  },
+  "document_types": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cfg_dbeeda7d",
+  "family_id": "statemachine_guarded",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "Domain": true,
+    "Graphical": true,
+    "GraphicalGuards": false,
+    "GraphicalStates": true,
+    "GraphicalTransitions": true,
+    "Guards": false,
+    "IdentifierNames": false,
+    "Notation": true,
+    "QuotedReferences": true,
+    "StateMachine": true,
+    "Textual": true,
+    "TextualStates": true,
+    "TextualTransitions": true
+  }
+}

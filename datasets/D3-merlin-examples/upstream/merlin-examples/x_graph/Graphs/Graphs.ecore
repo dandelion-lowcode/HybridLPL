@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="graphs" nsURI="http://Graphs/PL" nsPrefix="gpl">
+  <eAnnotations source="features">
+    <details key="file" value="model.xml"/>
+  </eAnnotations>
+  <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
+    <details key="invocationDelegates" value="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot"/>
+    <details key="settingDelegates" value="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot"/>
+    <details key="validationDelegates" value="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot"/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EClass" name="Graph">
+    <eAnnotations source="presence">
+      <details key="constraint" value="isAcyclic"/>
+      <details key="condition" value="Acyclic"/>
+    </eAnnotations>
+    <eAnnotations source="presence">
+      <details key="constraint" value="isClique"/>
+      <details key="condition" value="Clique"/>
+    </eAnnotations>
+    <eAnnotations source="presence">
+      <details key="constraint" value="isTree"/>
+      <details key="condition" value="Tree"/>
+    </eAnnotations>
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
+      <details key="constraints" value="isAcyclic isClique isTree"/>
+    </eAnnotations>
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
+      <details key="isAcyclic" value="Node.allInstances()->forAll( n | n.outputs()->closure(x|x.outputs())->excludes(n))"/>
+      <details key="isClique" value="Node.allInstances()->forAll( n | &#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;Node.allInstances()->forAll ( m | &#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;n&lt;>m implies m.outputs()->includes(n))&#xA;&#x9;&#x9;)"/>
+      <details key="isTree" value="Node.allInstances()->forAll( n | n.outputs()->closure(x|x.outputs())->excludes(n)) and -- acyclic&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;  Node.allInstances()->one( n | n.inputs()->isEmpty() ) and -- there is one root&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;  Node.allInstances()->forAll( n | n.inputs()->size() &lt;= 1) "/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="nodes" ordered="false"
+        upperBound="-1" eType="#//Node" containment="true">
+      <eAnnotations source="http://www.eclipse.org/OCL/Collection">
+        <details key="nullFree" value="false"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="edges" ordered="false"
+        upperBound="-1" eType="#//Edge" containment="true">
+      <eAnnotations source="http://www.eclipse.org/OCL/Collection">
+        <details key="nullFree" value="false"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Node">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
+      <details key="constraints" value="always"/>
+    </eAnnotations>
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
+      <details key="always" value="true"/>
+    </eAnnotations>
+    <eOperations name="outputs" ordered="false" upperBound="-1" eType="#//Node">
+      <eAnnotations source="http://www.eclipse.org/OCL/Collection">
+        <details key="nullFree" value="false"/>
+      </eAnnotations>
+    </eOperations>
+    <eOperations name="inputs" ordered="false" upperBound="-1" eType="#//Node">
+      <eAnnotations source="http://www.eclipse.org/OCL/Collection">
+        <details key="nullFree" value="false"/>
+      </eAnnotations>
+    </eOperations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString">
+      <eAnnotations source="presence">
+        <details key="condition" value="Identified"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribs" upperBound="-1"
+        eType="#//Attribute" containment="true">
+      <eAnnotations source="presence">
+        <details key="condition" value="NAttributed"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CompositeNode" eSuperTypes="#//Node">
+    <eAnnotations source="presence">
+      <details key="condition" value="Hierarchy"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subGraph" eType="#//Graph"
+        containment="true">
+      <eAnnotations source="presence">
+        <details key="condition" value="Hierarchy"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Edge">
+    <eAnnotations source="presence">
+      <details key="condition" value="(not MultiGraph) and Directed"/>
+      <details key="constraint" value="isMultiGraphDirected"/>
+    </eAnnotations>
+    <eAnnotations source="presence">
+      <details key="condition" value="(not MultiGraph) and Undirected"/>
+      <details key="constraint" value="isMultiGraphUndirected"/>
+    </eAnnotations>
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore">
+      <details key="constraints" value="isMultiGraphDirected isMultiGraphUndirected"/>
+    </eAnnotations>
+    <eAnnotations source="http://www.eclipse.org/emf/2002/Ecore/OCL/Pivot">
+      <details key="isMultiGraphDirected" value="&#xA;&#x9;&#x9;    Edge.allInstances()->one( e | e.src = self.src and e.tar = self.tar )"/>
+      <details key="isMultiGraphUndirected" value="&#xA;&#x9;&#x9;&#x9;Edge.allInstances()->one( e | e.ends = self.ends )"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribs" upperBound="-1"
+        eType="#//Attribute" containment="true">
+      <eAnnotations source="presence">
+        <details key="condition" value="EAttributed"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="src" lowerBound="1" eType="#//Node">
+      <eAnnotations source="presence">
+        <details key="condition" value="Directed"/>
+      </eAnnotations>
+      <eAnnotations source="modifier">
+        <details key="condition" value="Hyperedges"/>
+        <details key="max" value="*"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tar" lowerBound="1" eType="#//Node">
+      <eAnnotations source="presence">
+        <details key="condition" value="Directed"/>
+      </eAnnotations>
+      <eAnnotations source="modifier">
+        <details key="condition" value="Hyperedges"/>
+        <details key="max" value="*"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="ends" ordered="false" lowerBound="2"
+        upperBound="2" eType="#//Node">
+      <eAnnotations source="presence">
+        <details key="condition" value="Undirected"/>
+      </eAnnotations>
+      <eAnnotations source="modifier">
+        <details key="condition" value="Hyperedges"/>
+        <details key="max" value="*"/>
+      </eAnnotations>
+      <eAnnotations source="http://www.eclipse.org/OCL/Collection">
+        <details key="nullFree" value="false"/>
+      </eAnnotations>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Attribute">
+    <eAnnotations source="presence">
+      <details key="condition" value="EAttributed or NAttributed"/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+</ecore:EPackage>

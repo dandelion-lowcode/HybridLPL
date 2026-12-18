@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="GPL_m_StronglyConnected" nsURI="https://gpl.org/m_StronglyConnected" nsPrefix="gpl_m_StronglyConnected">
+  <eClassifiers xsi:type="ecore:EClass" name="FinishTimeWorkSpace" eSuperTypes="ext_m_c4.ecore#//WorkSpace">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FinishCounter" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="WorkSpaceTranspose" eSuperTypes="ext_m_c4.ecore#//WorkSpace">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="SCCCounter" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="VertexExt_StronglyConnected">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="finishTime" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="strongComponentNumber" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+</ecore:EPackage>

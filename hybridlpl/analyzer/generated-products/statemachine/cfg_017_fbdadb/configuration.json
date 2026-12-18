@@ -1,0 +1,14 @@
+{
+  "id": "cfg_017_fbdadb",
+  "family_id": "statemachine",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStates": true,
+    "GraphicalTransitions": false,
+    "IdentifierNames": false,
+    "QuotedReferences": true,
+    "StateMachine": true,
+    "TextualStates": true,
+    "TextualTransitions": true
+  }
+}

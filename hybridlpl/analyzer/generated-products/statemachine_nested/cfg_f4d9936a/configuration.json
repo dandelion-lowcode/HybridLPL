@@ -1,0 +1,20 @@
+{
+  "id": "cfg_f4d9936a",
+  "family_id": "statemachine_nested",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "BareReferences": false,
+    "Domain": true,
+    "Graphical": false,
+    "GraphicalStates": false,
+    "GraphicalTransitions": false,
+    "IdentifierNames": false,
+    "Notation": true,
+    "QuotedReferences": true,
+    "References": true,
+    "StateMachine": true,
+    "Textual": true,
+    "TextualStates": true,
+    "TextualTransitions": true
+  }
+}

@@ -1,0 +1,12 @@
+[
+ {
+  "class": "ModellingSystem",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "ModellingSystem",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ }
+]

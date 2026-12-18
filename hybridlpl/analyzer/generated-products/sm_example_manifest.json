@@ -1,0 +1,3156 @@
+{
+  "family_id": "sm_example",
+  "uvl_path": "examples/sm_example/family.uvl",
+  "flamapy_count": 92,
+  "independent_count": 92,
+  "compatible_count": 34,
+  "coverage_fail_count": 28,
+  "addressability_only_fail_count": 10,
+  "incompatible_count": 58,
+  "no_product_count": 12,
+  "undetermined_count": 0,
+  "unsupported_count": 0,
+  "feature_kinds": {
+    "StateMachine": [
+      {
+        "kind": "abstract_syntax",
+        "modules": [
+          {
+            "module": "Base",
+            "condition": "always active"
+          },
+          {
+            "module": "Base",
+            "condition": "always active"
+          }
+        ]
+      },
+      {
+        "kind": "design_intention",
+        "modules": [
+          {
+            "module": "Base",
+            "condition": "always active"
+          },
+          {
+            "module": "Base",
+            "condition": "always active"
+          }
+        ]
+      }
+    ],
+    "Guards": [
+      {
+        "kind": "abstract_syntax",
+        "modules": [
+          {
+            "module": "mod_domain_guards",
+            "condition": "Guards"
+          }
+        ]
+      },
+      {
+        "kind": "textual_syntax",
+        "modules": [
+          {
+            "module": "mod_textual_guarded_transitions",
+            "condition": "TextualTransitions & Guards"
+          }
+        ]
+      },
+      {
+        "kind": "integration",
+        "modules": [
+          {
+            "module": "mod_textual_guarded_transitions",
+            "condition": "TextualTransitions & Guards"
+          }
+        ]
+      },
+      {
+        "kind": "design_intention",
+        "modules": [
+          {
+            "module": "mod_domain_guards",
+            "condition": "Guards"
+          }
+        ]
+      }
+    ],
+    "Graphical": [
+      {
+        "kind": "graphical_syntax",
+        "modules": [
+          {
+            "module": "mod_graphical_states",
+            "condition": "Graphical"
+          }
+        ]
+      }
+    ],
+    "GraphicalTransitions": [
+      {
+        "kind": "graphical_syntax",
+        "modules": [
+          {
+            "module": "mod_graphical_transitions",
+            "condition": "GraphicalTransitions"
+          },
+          {
+            "module": "mod_edge_tool",
+            "condition": "GraphicalTransitions & !GuardInput"
+          }
+        ]
+      }
+    ],
+    "GuardInput": [
+      {
+        "kind": "graphical_syntax",
+        "modules": [
+          {
+            "module": "mod_guarded_edge_tool",
+            "condition": "GuardInput"
+          }
+        ]
+      }
+    ],
+    "TextualStates": [
+      {
+        "kind": "textual_syntax",
+        "modules": [
+          {
+            "module": "mod_textual_states",
+            "condition": "TextualStates"
+          }
+        ]
+      },
+      {
+        "kind": "integration",
+        "modules": [
+          {
+            "module": "mod_textual_states",
+            "condition": "TextualStates"
+          }
+        ]
+      }
+    ],
+    "TextualTransitions": [
+      {
+        "kind": "textual_syntax",
+        "modules": [
+          {
+            "module": "mod_textual_transitions",
+            "condition": "TextualTransitions & !Guards"
+          },
+          {
+            "module": "mod_textual_guarded_transitions",
+            "condition": "TextualTransitions & Guards"
+          }
+        ]
+      },
+      {
+        "kind": "integration",
+        "modules": [
+          {
+            "module": "mod_textual_transitions",
+            "condition": "TextualTransitions & !Guards"
+          },
+          {
+            "module": "mod_textual_guarded_transitions",
+            "condition": "TextualTransitions & Guards"
+          }
+        ]
+      }
+    ],
+    "IdentifierNames": [
+      {
+        "kind": "refinement",
+        "modules": [
+          {
+            "module": "mod_identifier_names",
+            "condition": "IdentifierNames"
+          }
+        ]
+      }
+    ],
+    "QuotedReferences": [
+      {
+        "kind": "refinement",
+        "modules": [
+          {
+            "module": "mod_quoted_references",
+            "condition": "QuotedReferences"
+          }
+        ]
+      }
+    ]
+  },
+  "records": [
+    {
+      "config_id": "cfg_8e2c24a8",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_d89690a9",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_e9bbf643",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_da2b1edb",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_c7a1ad48",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_22114a3a",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_6a620aca",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_5523a6ce",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_bb9a6574",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_215e422e",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_be28346b",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_6d26c31e",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_260cad69",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_54eb906a",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_9b7f52a0",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_0788e545",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_edf487f5",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_6b1164cc",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_7d27bd76",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'State.name' lacks concrete representation",
+        "No display/textual representation for required class 'State'",
+        "No valid construction operation initializes all required features of 'State'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_3eb1113a",
+      "config": {
+        "Domain": true,
+        "Graphical": false,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_71bef351",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_78952060",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_78fc5b9b",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_bc4b6d04",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_293c8ab7",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_6aeffa39",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_e558d21a",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_a545bba8",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_24df7ed4",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_7e727e4d",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_f4a6dd77",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_e2a01188",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_df6dc39b",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_3d4fe744",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_a248c4fd",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_6db74952",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_9e50344f",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_a5594086",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_1b81a46d",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_46a0d3d4",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_a4e86f6c",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'"
+      ],
+      "initialization_issues": [
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "No display/textual representation for required class 'Transition'",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_dd5ddab5",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_ac392b00",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_2310e090",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": false,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_8093772e",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_bfda6915",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_057123dd",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_0612f4cb",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_f47e4943",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED"
+    },
+    {
+      "config_id": "cfg_be0b26f1",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_6fdccf61",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_d5f658cf",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_c82f0f24",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_0978920e",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_e0d5b5aa",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_bb7161a5",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_4d9bcfad",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_562db297",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_cff197ea",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_cc368a52",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_56cf8937",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_faf94da8",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_b3b3f7c3",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_818a7a22",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_a32cd4bf",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation",
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']",
+        "No valid construction operation initializes all required features of 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_be92e2c2",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_1f059e94",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_b0f91ce8",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": false,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['guard']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_c418860b",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_134d6695",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_287daef7",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_028f46b9",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'",
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_78bc6cb8",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_49ff3b70",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_e46c854c",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_e6393501",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_bd86c02d",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_082bf575",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_82994974",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_7171fc76",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": false,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_927c4a90",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_52415414",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_05bb839e",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_129de8cd",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+        "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_9fcaec6d",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED"
+    },
+    {
+      "config_id": "cfg_c6967345",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": false,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": true
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_3a9ed869",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": false,
+        "TextualStates": false,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_359b6c4c",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_d847bae2",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": false,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [
+        "Required feature 'Transition.guard' lacks concrete representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE"
+    },
+    {
+      "config_id": "cfg_c7fb210a",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_26737c3c",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": false,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    },
+    {
+      "config_id": "cfg_bb6bf86c",
+      "config": {
+        "Domain": true,
+        "Graphical": true,
+        "GraphicalTransitions": true,
+        "GuardInput": true,
+        "Guards": true,
+        "IdentifierNames": true,
+        "Notation": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "Textual": true,
+        "TextualStates": true,
+        "TextualTransitions": true,
+        "UnrestrictedNames": false
+      },
+      "active_modules": [],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "initialization_issues": [],
+      "addressability_issues": [],
+      "undetermined_issues": [],
+      "unsupported_issues": [],
+      "reasons": [],
+      "generation_status": "COMPATIBLE_NOT_GENERATED"
+    }
+  ]
+}

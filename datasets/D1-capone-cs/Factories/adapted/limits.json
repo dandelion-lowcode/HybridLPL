@@ -1,0 +1,4 @@
+[
+  {"class": "Link", "feature": "to", "kind": "adaptation",
+   "note": "element-based edge with the container as source (ADAPTED.md, Deviations): the anchor node's creation tool leaves the mandatory reference `to` unset"}
+]

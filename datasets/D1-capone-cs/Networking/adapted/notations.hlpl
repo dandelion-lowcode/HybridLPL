@@ -1,0 +1,230 @@
+// Capone-CS Networking, phase 2: hand-adapted notations (DATASET D11; provenance and mapping: ADAPTED.md).
+// Graphical: the published Capone-CS Sirius diagrams (sources/odesign/, EPL-2.0). Textual: ours (no public
+// textual notation), in the style of the Capone-CS StateMachines adaptation of the Langium statemachine
+// example (keyword-led blocks closed by 'end' for nodes, one-line arrows for messages and links).
+
+// ---- design intentions that always apply (rules I1-I3) ----
+represent Node
+represent Message
+address Message.from at every site
+address Message.to at every site
+address Message.at at every site
+initialize Node by at least one operation
+initialize Message by at least one operation
+
+// ---- graphical: Networking.odesign (diagram NetworkingDiagram of Network) ----
+module gra_Base {
+  // containerMappings NodeContainer (feature:nodes; flat container; computed label 'NetworkNode: <index>');
+  // the added key `name` is an editable label
+  node NodeContainer for Node in Network.nodes {
+    shape rectangle
+    label .name
+    endpoint
+  }
+  // tool 'Node Creation' (CreateInstance Node in `nodes`)
+  create NodeContainer { .name from input STRING }
+  edit NodeContainer.name from input STRING
+  delete NodeContainer
+  // subNodeMappings Message of NodeContainer (square; candidates: the network's messages whose `at` is the
+  // node; computed label 'Message: <index>'): a node of the diagram; the nesting shows `at`
+  node Message for Message in Network.messages {
+    shape rectangle
+  }
+  // tool MessageCreation (CreateInstance Message in the network's `messages`; at := container,
+  // from := container): the DSL cannot initialize references from the container
+  create Message
+  delete Message
+  // nesting of Message in the NodeContainer of its `at` (no tool changes it)
+  refedge MessageAt for Message.at {
+    Message -> NodeContainer
+  }
+  // edgeMappings EdgeMessageFrom (relation-based: Message -> NodeContainer, target finder self.from when
+  // from <> at; constant label 'from'); tool CreateEdgeMessageFrom (from := target)
+  refedge EdgeMessageFrom for Message.from {
+    Message -> NodeContainer
+  }
+  connect EdgeMessageFrom
+  disconnect EdgeMessageFrom
+  // edgeMappings EdgeMessageTo (relation-based: Message -> NodeContainer, target finder self.to; constant
+  // label 'to'); tool CreateEdgeMessageTo (to := target)
+  refedge EdgeMessageTo for Message.to {
+    Message -> NodeContainer
+  }
+  connect EdgeMessageTo
+  disconnect EdgeMessageTo
+}
+
+// ---- graphical: modules/RichLink/RichLink.odesign ----
+module gra_RichLink {
+  // edgeMappings RichLink (element-based, feature:links, NodeContainer -> NodeContainer, source finder
+  // self.from, target finder self.to; no label)
+  edge RichLink for Link in Network.links {
+    .from -> .to
+  }
+  // tool LinkedToCreation (CreateInstance Link in the network's `links`; from, to)
+  create RichLink { .from -> .to }
+  delete RichLink
+}
+
+// ---- graphical: modules/CommFailures/CommFailures.odesign (RichLink label 'Prob: ' + self.lossProb) ----
+module gra_CommFailures {
+  edge RichLink_CommFailures for Link in Network.links {
+    .from -> .to
+    label .lossProb
+  }
+}
+
+// ---- graphical: modules/Speed/Speed.odesign (RichLink dash-dot, label 'Speed: ' + self.speed) ----
+// in the published products, CommFailures' label overrides it (only the dash-dot line remains)
+module gra_Speed {
+  edge RichLink_Speed for Link in Network.links {
+    .from -> .to
+    label .speed
+  }
+}
+
+// ---- graphical: modules/SimpleLink/SimpleLink.odesign ----
+module gra_SimpleLink {
+  // edgeMappings LinkedTo (relation-based: NodeContainer -> NodeContainer, target finder self.linkedTo);
+  // tool LinkedToCreation 'Create Link to Node' (linkedTo += target)
+  refedge LinkedTo for Node.linkedTo {
+    NodeContainer -> NodeContainer
+  }
+  connect LinkedTo
+  disconnect LinkedTo
+}
+
+// ---- graphical: modules/Ack/Ack.odesign (Message: conditional style, blue when isAck = false) ----
+// in the published products, NodeFailures' Message style replaces it (the conditional style is dropped)
+module gra_Ack {
+  node Message_Ack for Message in Network.messages {
+    shape rectangle
+    label .isAck
+  }
+}
+
+// ---- graphical: modules/TimeStamped/TimeStamped.odesign (Message label 'TimeStamp: ' + self.timeStamp) ----
+// in the published products, appended to the Message label
+module gra_TimeStamped {
+  node Message_TimeStamped for Message in Network.messages {
+    shape rectangle
+    label .timeStamp
+  }
+}
+
+// modules/NodeFailures/NodeFailures.odesign labels the Message sub-node with 'Broken: ' + self.broken, an
+// attribute of Node, not of Message (the published products keep it): not expressible (a label must be an
+// attribute of the mapped class); Node.broken is not shown graphically (ADAPTED.md)
+
+// ---- textual: ours ----
+module txt_Base {
+  grammar "txt_Base.langium"
+}
+
+module txt_NodeFailures {
+  grammar "txt_NodeFailures.langium"
+}
+
+module txt_SimpleLink {
+  grammar "txt_SimpleLink.langium"
+}
+
+module txt_Ack {
+  grammar "txt_Ack.langium"
+}
+
+module txt_TimeStamped {
+  grammar "txt_TimeStamped.langium"
+}
+
+module txt_RichLink {
+  grammar "txt_RichLink.langium"
+}
+
+module txt_CommFailures {
+  grammar "txt_CommFailures.langium"
+}
+
+module txt_Speed {
+  grammar "txt_Speed.langium"
+}
+
+// ---- lexical notation modules ----
+module ids_Base {
+  lexical Node.name is ID
+}
+
+module quo_Base {
+  replace terminal Message.from with STRING
+  replace terminal Message.to with STRING
+  replace terminal Message.at with STRING
+}
+
+module quo_Ack {
+  replace terminal Message_Ack.from with STRING
+  replace terminal Message_Ack.to with STRING
+  replace terminal Message_Ack.at with STRING
+}
+
+module quo_TimeStamped {
+  replace terminal Message_TimeStamped.from with STRING
+  replace terminal Message_TimeStamped.to with STRING
+  replace terminal Message_TimeStamped.at with STRING
+}
+
+module quo_SimpleLink {
+  replace terminal Node_SimpleLink.linkedTo with STRING
+}
+
+module quo_RichLink {
+  replace terminal Link.from with STRING
+  replace terminal Link.to with STRING
+}
+
+module quo_CommFailures {
+  replace terminal Link_CommFailures.from with STRING
+  replace terminal Link_CommFailures.to with STRING
+}
+
+module quo_Speed {
+  replace terminal Link_Speed.from with STRING
+  replace terminal Link_Speed.to with STRING
+}
+
+// ---- design intentions of domain modules (rules I1-I3) ----
+module int_RichLink {
+  represent Link
+  address Link.from at every site
+  address Link.to at every site
+  initialize Link by at least one operation
+}
+
+module int_SimpleLink {
+  address Node.linkedTo at every site
+}
+
+activate gra_Base when GraphicalCore
+activate gra_RichLink when GraphicalCore & RichLink
+activate gra_CommFailures when GraphicalCore & CommFailures
+activate gra_Speed when GraphicalCore & Speed & !CommFailures
+activate gra_SimpleLink when GraphicalCore & SimpleLink
+activate gra_Ack when GraphicalCore & Ack & !NodeFailures
+activate gra_TimeStamped when GraphicalCore & TimeStamped
+activate txt_Base when TextualCore
+activate txt_NodeFailures when TextualCore & NodeFailures
+activate txt_SimpleLink when TextualCore & SimpleLink
+activate txt_Ack when TextualCore & Ack
+activate txt_TimeStamped when TextualCore & TimeStamped
+activate txt_RichLink when TextualCore & RichLink
+activate txt_CommFailures when TextualCore & CommFailures
+activate txt_Speed when TextualCore & Speed
+activate ids_Base when IdentifierNames
+activate quo_Base when QuotedReferences
+activate quo_Ack when QuotedReferences & Ack
+activate quo_TimeStamped when QuotedReferences & TimeStamped
+activate quo_SimpleLink when QuotedReferences & SimpleLink
+activate quo_RichLink when QuotedReferences & RichLink
+activate quo_CommFailures when QuotedReferences & CommFailures
+activate quo_Speed when QuotedReferences & Speed
+activate int_RichLink when RichLink
+activate int_SimpleLink when SimpleLink

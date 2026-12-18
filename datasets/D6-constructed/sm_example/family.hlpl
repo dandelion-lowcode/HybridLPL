@@ -1,0 +1,86 @@
+// Running example (Figure 1 of the paper): the two-feature guard family (Guards, GuardInput) in compact
+// form, copied from fixtures/guard_families/compact/. Mutually exclusive modules reuse names (the guarded
+// production is also `Transition`; `create transition_edge` appears in two exclusive modules); identity
+// is resolved per configuration (Lean: declarationGroups per product). No root: models are forests;
+// State.name is an Ecore iD key. Attachments are inferred; the scopes are written out as in the figure
+// (they equal the implicit ones).
+family statemachine
+metamodel "base.ecore"
+features "family.uvl"
+represent State, State.name, Transition
+initialize State by at least one operation
+initialize Transition by every operation
+address Transition.source, Transition.target at every site
+
+module mod_domain_guards {
+  import classifiers Guarded from "ext_mod_domain_guards.ecore"
+  extend Transition from Guarded.guard
+  represent Transition.guard
+}
+
+module mod_graphical_states {
+  node state_node for State in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create state_node { .name from input STRING }
+  edit state_node.name from input STRING
+  delete state_node
+}
+
+module mod_graphical_transitions {
+  edge transition_edge for Transition in StateMachine.transitions {
+    .source -> .target
+  }
+  delete transition_edge
+}
+
+module mod_edge_tool {
+  create transition_edge {
+    .source -> .target
+  }
+}
+
+module mod_guarded_edge_tool {
+  create transition_edge {
+    .source -> .target
+    .guard from input STRING
+  }
+}
+
+module mod_textual_states {
+  grammar "mod_textual_states.langium"
+}
+
+module mod_textual_transitions {
+  grammar "mod_textual_transitions.langium"
+  scope Transition.source named by State.name
+  scope Transition.target named by State.name
+}
+
+module mod_textual_guarded_transitions {
+  grammar "mod_textual_guarded_transitions_compact.langium"
+  scope Transition.source named by State.name
+  scope Transition.target named by State.name
+}
+
+module mod_identifier_names {
+  restrict State.name to ID
+}
+
+module mod_quoted_references {
+  replace terminal Transition.source with STRING
+  replace terminal Transition.target with STRING
+}
+
+activate mod_domain_guards when Guards
+activate mod_graphical_states when Graphical
+activate mod_graphical_transitions when GraphicalTransitions
+activate mod_edge_tool when GraphicalTransitions & !GuardInput
+activate mod_guarded_edge_tool when GuardInput
+activate mod_textual_states when TextualStates
+activate mod_textual_transitions when TextualTransitions & !Guards
+activate mod_textual_guarded_transitions when TextualTransitions & Guards
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences

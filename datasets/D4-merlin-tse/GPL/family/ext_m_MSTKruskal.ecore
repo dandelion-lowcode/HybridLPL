@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="GPL_m_MSTKruskal" nsURI="https://gpl.org/m_MSTKruskal" nsPrefix="gpl_m_MSTKruskal">
+  <eClassifiers xsi:type="ecore:EClass" name="VertexExt_MSTKruskal">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="representative" eType="ecore:EClass ext_m_c2.ecore#//Vertex" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="members" ordered="false" upperBound="-1" eType="ecore:EClass ext_m_c2.ecore#//Vertex" />
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="autopl_m_Output" nsURI="http://Automata/PL/m_Output" nsPrefix="autopl_m_Output">
+  <eClassifiers xsi:type="ecore:EClass" name="AutomatonExt_Output">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outputAlphabet" lowerBound="1" eType="ecore:EClass base.ecore#//Alphabet" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TransitionExt_Output">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="output" lowerBound="1" eType="ecore:EClass base.ecore#//Symbol" />
+  </eClassifiers>
+</ecore:EPackage>

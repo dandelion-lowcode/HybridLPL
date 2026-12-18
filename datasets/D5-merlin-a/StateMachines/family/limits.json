@@ -1,0 +1,37 @@
+[
+ {
+  "class": "TimedTransition",
+  "feature": "afterTime",
+  "kind": "no_input_domain"
+ },
+ {
+  "class": "StateMachine",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "StateMachine",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "StateMachine",
+  "feature": "currentTime",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "EventTransition",
+  "feature": "beenProcessed",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "TimedTransition",
+  "feature": "beenProcessed",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "ImmediateTransition",
+  "feature": "beenProcessed",
+  "kind": "unlabeled_attribute"
+ }
+]

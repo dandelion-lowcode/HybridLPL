@@ -1,0 +1,8 @@
+Module Input {
+	extends.optional Transitions
+	metamodel 'modules/Transitions/Input/Input.ecore'
+	rules 'modules/Transitions/Input/Input.henshin' {
+		input_move extends Automata.move,
+		input_accept extends Automata.accept
+	}
+}

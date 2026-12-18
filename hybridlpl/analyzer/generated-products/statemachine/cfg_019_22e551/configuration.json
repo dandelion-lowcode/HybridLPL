@@ -1,0 +1,14 @@
+{
+  "id": "cfg_019_22e551",
+  "family_id": "statemachine",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStates": true,
+    "GraphicalTransitions": false,
+    "IdentifierNames": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "TextualStates": false,
+    "TextualTransitions": true
+  }
+}

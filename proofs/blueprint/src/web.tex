@@ -1,0 +1,24 @@
+% Web version of the blueprint (plasTeX with the leanblueprint plugin).
+% Build: plastex -c plastex.cfg web.tex; output in ../web/, Lean names in ../lean_decls.
+\documentclass{article}
+
+\usepackage{amssymb, amsthm, amsmath}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage[dep_graph, thms=definition+lemma+theorem+auxlemma+witness]{blueprint}
+
+\input{macros/common}
+\input{macros/web}
+\newtheorem{remark}{Remark}% used for the Lean form of Lemma 1
+\newcommand{\remarkname}{Remark}
+
+% Lean API docs (doc-gen4, built in ../docbuild), served at docs/ by ../serve.py.
+\dochome{docs}
+
+\title{Proofs for ``Family-Based Compatibility Analysis of Product Lines for Hybrid Modeling Languages''}
+\author{Francisco Martínez-Lasaca\thanks{This document has been produced by an LLM but reviewed by the author.}}
+
+\begin{document}
+\maketitle
+\input{content}
+\end{document}

@@ -1,0 +1,19 @@
+{
+  "id": "cfg_684be20b",
+  "family_id": "statemachine_hier",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "Domain": true,
+    "Graphical": true,
+    "GraphicalStates": true,
+    "GraphicalTransitions": false,
+    "IdentifierNames": true,
+    "Notation": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "Textual": true,
+    "TextualStates": false,
+    "TextualTransitions": true,
+    "UnrestrictedNames": false
+  }
+}

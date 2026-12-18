@@ -1,0 +1,18 @@
+{
+  "family": "statemachine_nested",
+  "configuration_id": "cfg_f65409ab",
+  "product_digest": "87021d7a19a2f9458ac95fcc53146506e1c08515b2da53608c2be2d8e48fd752",
+  "site": "Transition.target#2",
+  "production": "Transition",
+  "reference": "Transition.target",
+  "binding": "sb_mod_textual_transitions_Transition.target#2",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/statemachine_nested/cfg_f65409ab/1.0",
+  "context_path": "2",
+  "target_path": "1",
+  "claimed_kind": "lexical",
+  "constructed_object_count": 3,
+  "constructed_bound": 4
+}

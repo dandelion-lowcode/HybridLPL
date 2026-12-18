@@ -1,0 +1,14 @@
+features
+    StateMachine
+        optional
+            GraphicalStates
+            GraphicalStateAnchors
+            TextualStates
+            GraphicalTransitions
+            TextualTransitions
+            IdentifierNames
+            QuotedReferences
+
+constraints
+    GraphicalTransitions => (GraphicalStates | GraphicalStateAnchors)
+    QuotedReferences => TextualTransitions

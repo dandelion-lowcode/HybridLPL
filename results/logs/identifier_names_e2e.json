@@ -1,0 +1,56 @@
+[
+  {
+    "product": "statemachine_hier/overlapping",
+    "check": "identifier name created",
+    "observed": "{\"name\":\"Idle\"}",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/overlapping",
+    "check": "rename to a non-identifier rejected; model unchanged",
+    "observed": "VALIDATION REJECTED: Value 'Alice Smith' for 'State.name' violates ID lexical domainTEXTUAL VALIDATION REJECTED: Value 'Alice Smith' for 'State.name' violates ID lexical domainIDname[{\"id\":\"state_1\",\"className\":\"State\",\"origin\":\"graphical\",\"containmentFeature\":\"states\",\"attrs\":{\"name\":\"Idle\"},\"refs\":{}}]",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/overlapping",
+    "check": "rename to another identifier accepted, same identity",
+    "observed": "{\"id\":\"state_1\",\"className\":\"State\",\"origin\":\"graphical\",\"containmentFeature\":\"states\",\"attrs\":{\"name\":\"Ready\"},\"refs\":{}}",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/cfg_fc98a9e4",
+    "check": "unrestricted names created and renamed",
+    "observed": "Alice Smith, Bob Jones",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/cfg_fc98a9e4",
+    "check": "quoted references resolve both endpoints (QuotedReferences repair)",
+    "observed": "{\"source\":\"state_1\",\"target\":\"state_2\"}",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/unquoted_mismatch",
+    "check": "unrestricted name accepted graphically",
+    "observed": "Alice Smith, Bob",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/unquoted_mismatch",
+    "check": "source: ID reference cannot address 'Alice Smith'; nothing committed",
+    "observed": "Expecting token of type '->' but found `Smith`.; Expecting token of type ';' but found `->`.; Could not resolve reference to State named 'Alice'.; Could not resolve reference to State named 'Smith'.",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/unquoted_mismatch",
+    "check": "target: ID reference cannot address 'Alice Smith'; nothing committed",
+    "observed": "Expecting token of type ';' but found `Smith`.; Could not resolve reference to State named 'Alice'.",
+    "result": "PASS"
+  },
+  {
+    "product": "statemachine_hier/unquoted_mismatch",
+    "check": "quoted reference is not part of this product's syntax",
+    "observed": "unexpected character: ->\"<- at offset: 11, skipped 1 characters.; unexpected character: ->\"<- at offset: 23, skipped 1 characters.; Expecting token of type '->' but found `Smith`.; Expecting token of type ';' but found `->`.; Could not resolve reference to State named 'Alice'.; Could not resolve reference to State named 'Smith'.",
+    "result": "PASS"
+  }
+]

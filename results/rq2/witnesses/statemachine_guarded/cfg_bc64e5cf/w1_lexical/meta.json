@@ -1,0 +1,18 @@
+{
+  "family": "statemachine_guarded",
+  "configuration_id": "cfg_bc64e5cf",
+  "product_digest": "84a0d170685119a9ea24dec9dc15c7c39ebb03eaaa7f3f056287fa6c2e81a03d",
+  "site": "Transition.target#2",
+  "production": "Transition",
+  "reference": "Transition.target",
+  "binding": "sb_mod_textual_transitions_Transition.target#2",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/statemachine_guarded/cfg_bc64e5cf/1.0",
+  "context_path": "2",
+  "target_path": "1",
+  "claimed_kind": "lexical",
+  "constructed_object_count": 3,
+  "constructed_bound": 4
+}

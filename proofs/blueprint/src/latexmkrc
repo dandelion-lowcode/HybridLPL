@@ -1,0 +1,5 @@
+# Configures latexmk for the print version of the blueprint.
+# pdfLaTeX (not the template's XeLaTeX) to keep the jot.cls fonts of the paper.
+$pdf_mode = 1;
+$pdflatex = 'pdflatex -synctex=1 %O %S';
+@default_files = ('print.tex');

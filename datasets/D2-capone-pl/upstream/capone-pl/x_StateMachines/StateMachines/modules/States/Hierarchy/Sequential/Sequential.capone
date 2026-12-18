@@ -1,0 +1,8 @@
+Module Sequential {
+	metamodel 'modules/States/Hierarchy/Sequential/Sequential.ecore'
+	extends.alternative Hierarchy	
+	rules 'modules/States/Hierarchy/Sequential/Hierarchy_Sequential.henshin' {
+		sequential extends Hierarchy.step_into,
+		sequential extends Hierarchy.step_out
+	}
+}

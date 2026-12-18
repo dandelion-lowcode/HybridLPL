@@ -1,0 +1,14 @@
+{
+ "StateMachine": true,
+ "Domain": true,
+ "IdentifierNames": false,
+ "UnrestrictedNames": true,
+ "Notation": true,
+ "Graphical": true,
+ "GraphicalStates": true,
+ "GraphicalTransitions": false,
+ "Textual": true,
+ "TextualStates": false,
+ "TextualTransitions": true,
+ "QuotedReferences": false
+}

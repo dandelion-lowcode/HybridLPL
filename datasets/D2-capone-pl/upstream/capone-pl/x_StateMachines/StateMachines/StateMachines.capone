@@ -1,0 +1,6 @@
+top Module StateMachines {
+	metamodel 'StateMachines.ecore'
+	rules 'StateMachines.henshin' {
+		step, step_autonomous
+	}
+}

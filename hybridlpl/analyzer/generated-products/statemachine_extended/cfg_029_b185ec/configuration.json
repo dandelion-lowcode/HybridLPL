@@ -1,0 +1,15 @@
+{
+  "id": "cfg_029_b185ec",
+  "family_id": "statemachine_extended",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStateAnchors": false,
+    "GraphicalStates": true,
+    "GraphicalTransitions": true,
+    "IdentifierNames": false,
+    "QuotedReferences": true,
+    "StateMachine": true,
+    "TextualStates": true,
+    "TextualTransitions": true
+  }
+}

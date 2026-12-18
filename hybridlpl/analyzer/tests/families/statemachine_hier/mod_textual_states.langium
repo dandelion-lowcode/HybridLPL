@@ -1,0 +1,6 @@
+grammar statemachine_mod_textual_states
+State returns State: 'state' name=(ID | STRING);
+hidden terminal WS: /\s+/;
+terminal ID: /[_a-zA-Z][\w_]*/;
+terminal STRING: /"(\\.|[^"\\])*"/;
+hidden terminal SL_COMMENT: /\/\/[^\n\r]*/;

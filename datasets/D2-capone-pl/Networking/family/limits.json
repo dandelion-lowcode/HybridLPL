@@ -1,0 +1,37 @@
+[
+ {
+  "class": "Message",
+  "feature": "from",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Message",
+  "feature": "to",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Message",
+  "feature": "at",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Network",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Link",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Link",
+  "feature": "lossProb",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Link",
+  "feature": "speed",
+  "kind": "unlabeled_attribute"
+ }
+]

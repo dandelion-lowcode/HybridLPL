@@ -1,0 +1,8 @@
+Module TimeStamped {	
+	formula TimeStamped implies Speed
+	metamodel 'modules/TimeStamped/TimeStamped.ecore'
+	extends.optional Networking	
+	rules 'modules/TimeStamped/TimeStamped.henshin' {
+		move extends Networking.move
+	}
+}

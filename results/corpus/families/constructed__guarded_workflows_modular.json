@@ -1,0 +1,1297 @@
+{
+ "key": "constructed/guarded_workflows_modular",
+ "source": "constructed",
+ "sid": "D6",
+ "label": "guarded_workflows_modular",
+ "display": "guarded_workflows_modular",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 6,
+ "classes": 5,
+ "symbolic_seconds": 0.06,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": false,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.11,
+ "clauses": {
+  "total": 6,
+  "by_origin": {
+   "constructed": 6
+  },
+  "items": {
+   "constructed": [
+    "TextualVars",
+    "!TextualGuards | Guards",
+    "GraphicalActivities",
+    "!TextualGuards | QuotedReferences",
+    "!Guards | GraphicalGuards | TextualGuards",
+    "!GraphicalGuards | Guards"
+   ]
+  }
+ },
+ "valid_configurations": 48,
+ "evaluated_configurations": 48,
+ "module_sets": 48,
+ "ill_formed": 20,
+ "well_formed": 28,
+ "exact": 28,
+ "exact_outside_reasons": {
+  "structural failure": 20
+ },
+ "outcomes": {
+  "INCOMPATIBLE": 44,
+  "COMPATIBLE": 4
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 44,
+  "COMPATIBLE": 4
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage+initialization": 14,
+  "coverage+initialization+addressability": 5,
+  "none": 4,
+  "addressability": 2,
+  "initialization": 2,
+  "initialization+addressability": 1
+ },
+ "addressability_kinds": {
+  "lexical": 8
+ },
+ "addressability_kinds_undetermined": {},
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards"
+   ],
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_guards"
+   ],
+   "findings": [
+    "site 'Guard.varRef#2': site 'Guard.varRef#2' accepts 'ID' but 'Variable.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {
+  "Attachment 'att_mod_textual_guards_Guard' references inactive owner/containment": 16,
+  "Production 'Guard' assigns inactive attribute 'threshold'": 16,
+  "Production 'Guard' is unreachable from any active Attachment": 16,
+  "Production 'Guard' targets inactive EClass 'Guard'": 16,
+  "ReferenceSite 'Guard.activity#1' targets inactive feature/class": 16,
+  "ReferenceSite 'Guard.varRef#2' targets inactive feature/class": 16,
+  "Graphical mapping 'guard_edge' targets inactive EClass 'Guard'": 12,
+  "Tool 'create_guard_edge' creates into containment with upper=0 or inactive": 12,
+  "Tool 'create_guard_edge' initialization 'activity' does not belong to 'Guard'": 12,
+  "Tool 'create_guard_edge' initialization 'threshold' does not belong to 'Guard'": 12,
+  "Tool 'create_guard_edge' initialization 'varRef' does not belong to 'Guard'": 12
+ },
+ "structural_examples": {
+  "Attachment 'att_mod_textual_guards_Guard' references inactive owner/containment": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "Production 'Guard' assigns inactive attribute 'threshold'": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "Production 'Guard' is unreachable from any active Attachment": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "Production 'Guard' targets inactive EClass 'Guard'": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "ReferenceSite 'Guard.activity#1' targets inactive feature/class": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "ReferenceSite 'Guard.varRef#2' targets inactive feature/class": [
+   "GuardedWorkflowsModular",
+   "TextualGuards"
+  ],
+  "Graphical mapping 'guard_edge' targets inactive EClass 'Guard'": [
+   "GraphicalGuards",
+   "GuardedWorkflowsModular"
+  ],
+  "Tool 'create_guard_edge' creates into containment with upper=0 or inactive": [
+   "GraphicalGuards",
+   "GuardedWorkflowsModular"
+  ],
+  "Tool 'create_guard_edge' initialization 'activity' does not belong to 'Guard'": [
+   "GraphicalGuards",
+   "GuardedWorkflowsModular"
+  ],
+  "Tool 'create_guard_edge' initialization 'threshold' does not belong to 'Guard'": [
+   "GraphicalGuards",
+   "GuardedWorkflowsModular"
+  ],
+  "Tool 'create_guard_edge' initialization 'varRef' does not belong to 'Guard'": [
+   "GraphicalGuards",
+   "GuardedWorkflowsModular"
+  ]
+ },
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 4,
+  "distinct_compatible": 4,
+  "domain": {
+   "source_configurations": 48,
+   "module_sets": 48,
+   "ill_formed_configurations": 20,
+   "ill_formed_messages": {
+    "Attachment 'att_mod_textual_guards_Guard' references inactive owner/containment": 16,
+    "Production 'Guard' assigns inactive attribute 'threshold'": 16,
+    "Production 'Guard' is unreachable from any active Attachment": 16,
+    "Production 'Guard' targets inactive EClass 'Guard'": 16,
+    "ReferenceSite 'Guard.activity#1' targets inactive feature/class": 16,
+    "ReferenceSite 'Guard.varRef#2' targets inactive feature/class": 16,
+    "Graphical mapping 'guard_edge' targets inactive EClass 'Guard'": 12,
+    "Tool 'create_guard_edge' creates into containment with upper=0 or inactive": 12,
+    "Tool 'create_guard_edge' initialization 'activity' does not belong to 'Guard'": 12,
+    "Tool 'create_guard_edge' initialization 'threshold' does not belong to 'Guard'": 12,
+    "Tool 'create_guard_edge' initialization 'varRef' does not belong to 'Guard'": 12
+   },
+   "ill_formed_examples": {
+    "Attachment 'att_mod_textual_guards_Guard' references inactive owner/containment": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "Production 'Guard' assigns inactive attribute 'threshold'": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "Production 'Guard' is unreachable from any active Attachment": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "Production 'Guard' targets inactive EClass 'Guard'": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "ReferenceSite 'Guard.activity#1' targets inactive feature/class": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "ReferenceSite 'Guard.varRef#2' targets inactive feature/class": [
+     "GuardedWorkflowsModular",
+     "TextualGuards"
+    ],
+    "Graphical mapping 'guard_edge' targets inactive EClass 'Guard'": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular"
+    ],
+    "Tool 'create_guard_edge' creates into containment with upper=0 or inactive": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular"
+    ],
+    "Tool 'create_guard_edge' initialization 'activity' does not belong to 'Guard'": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular"
+    ],
+    "Tool 'create_guard_edge' initialization 'threshold' does not belong to 'Guard'": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular"
+    ],
+    "Tool 'create_guard_edge' initialization 'varRef' does not belong to 'Guard'": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular"
+    ]
+   },
+   "distinct_domain_products": 2,
+   "modular": 18,
+   "separate": 31,
+   "reduction": 0.4194
+  },
+  "notation": {
+   "modular": 41,
+   "separate": 110,
+   "reduction": 0.6273
+  },
+  "total": {
+   "modular_units": 59,
+   "overhead": 15,
+   "overhead_breakdown": {
+    "VO1": 6,
+    "VO2": 1,
+    "VO3": 6,
+    "VO4": 0,
+    "VO5": 1,
+    "VO6": 1
+   },
+   "modular_intentions": 8,
+   "modular": 82,
+   "separate_units": 177,
+   "separate_intentions": 28,
+   "separate": 205,
+   "reduction": 0.6
+  },
+  "all_valid": {
+   "modular": 82,
+   "separate": 2064
+  },
+  "shared": {
+   "units_shared": 59,
+   "units_authored": 59,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 4,
+   "generated": 4,
+   "within_runtime_limits": 4,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [
+   "Base",
+   "mod_domain_guards",
+   "mod_graphical_activities",
+   "mod_graphical_guards",
+   "mod_quoted_references",
+   "mod_textual_guards",
+   "mod_textual_vars"
+  ],
+  "categories_modular": {
+   "AS1": 5,
+   "AS2": 3,
+   "AS3": 8,
+   "AS4": 2,
+   "GR1": 2,
+   "GR2": 2,
+   "GR3": 3,
+   "GR4": 7,
+   "GR5": 6,
+   "TX1": 2,
+   "TX2": 2,
+   "TX3": 2,
+   "TX4": 0,
+   "TX5": 5,
+   "TX6": 6,
+   "IN1": 2,
+   "IN2": 2,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 19,
+   "AS2": 11,
+   "AS3": 29,
+   "AS4": 8,
+   "GR1": 6,
+   "GR2": 6,
+   "GR3": 8,
+   "GR4": 24,
+   "GR5": 18,
+   "TX1": 6,
+   "TX2": 6,
+   "TX3": 4,
+   "TX4": 0,
+   "TX5": 12,
+   "TX6": 10,
+   "IN1": 6,
+   "IN2": 4,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "4b1a73dbabbbd19d838b714ca9221b372e21311c0bde449af4fb935b26f142bd": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "c75da6736df52e7d0d414a756de5aa5771fb19f297fc334d6dbb22dc692b4666": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "e2e451b970b0d1edfe136a3e8f4609fd760ad4adf359f51423f31de7f8a2cd6e": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "d74a8382367fc5ef9dec672185377738f80160916628622500fb6950324ebda4": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "mod_domain_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "mod_graphical_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "mod_graphical_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "mod_graphical_guards",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "mod_graphical_guards",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "mod_graphical_activities"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "4b1a73dbabbbd19d838b714ca9221b372e21311c0bde449af4fb935b26f142bd"
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "c75da6736df52e7d0d414a756de5aa5771fb19f297fc334d6dbb22dc692b4666"
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "e2e451b970b0d1edfe136a3e8f4609fd760ad4adf359f51423f31de7f8a2cd6e"
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_activities",
+    "mod_graphical_guards",
+    "mod_quoted_references",
+    "mod_textual_guards",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalGuards",
+    "GuardedWorkflowsModular",
+    "Guards",
+    "QuotedReferences",
+    "TextualGuards",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "d74a8382367fc5ef9dec672185377738f80160916628622500fb6950324ebda4"
+  }
+ ],
+ "seconds": 3.1
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="PetriNetsPL_Unweighted" nsURI="http://petrinets/Unweighted" nsPrefix="petrinets_Unweighted">
+  <eClassifiers xsi:type="ecore:EClass" name="TransitionExt_3">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inPlaces" upperBound="-1" eType="ecore:EClass base.ecore#//Place" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outPlaces" upperBound="-1" eType="ecore:EClass base.ecore#//Place" />
+  </eClassifiers>
+</ecore:EPackage>

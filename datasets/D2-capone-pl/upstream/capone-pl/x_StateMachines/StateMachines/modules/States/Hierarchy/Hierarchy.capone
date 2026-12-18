@@ -1,0 +1,7 @@
+Module Hierarchy {
+	metamodel 'modules/States/Hierarchy/Hierarchy.ecore'
+	extends.optional States
+	rules 'modules/States/Hierarchy/Hierarchy.henshin' {
+		step_into, step_out
+	}
+}

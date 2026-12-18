@@ -1,0 +1,8 @@
+Module ObjectTokens {
+	metamodel 'modules/Tokens/ObjectTokens/ObjectTokens.ecore'
+	extends.alternative Tokens
+	rules 'modules/Tokens/ObjectTokens/ObjectTokensSim.henshin' {
+		ObjectTokens_removing extends PetriNets.removing,
+		ObjectTokens_adding extends PetriNets.adding
+	}
+}

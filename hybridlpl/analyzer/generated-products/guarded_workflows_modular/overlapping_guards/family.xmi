@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<fam:LanguageFamily xmlns:xmi="http://www.omg.org/XMI" xmlns:fam="https://hlpl.org/ecore/family/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:var="https://hlpl.org/ecore/variability/1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:cst="https://hlpl.org/ecore/constraints/1.0" xmlns:gr="https://hlpl.org/ecore/graphical/1.0" xmlns:txt="https://hlpl.org/ecore/textual/1.0" id="fam_guarded_workflows_modular" name="guarded_workflows_modular" baseModule="//@modules.0" xmi:version="2.0">
+  <featureModel href="feature_model.xmi#/" xsi:type="var:FeatureModel"/>
+  <expressionPool id="pool_guarded_workflows_modular">
+    <expressions xsi:type="var:Constant" id="const_1" value="true"/>
+    <expressions xsi:type="var:FeatureRef" id="fref_2">
+      <feature href="feature_model.xmi#//@features.3" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_3">
+      <feature href="feature_model.xmi#//@features.0" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_4">
+      <feature href="feature_model.xmi#//@features.6" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_5">
+      <feature href="feature_model.xmi#//@features.1" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_6">
+      <feature href="feature_model.xmi#//@features.5" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_7">
+      <feature href="feature_model.xmi#//@features.4" xsi:type="var:Feature"/>
+    </expressions>
+  </expressionPool>
+  <modules id="mod_base" name="Base">
+    <abstractContributions xsi:type="fam:ClassifierContribution" id="cc_base_guarded_workflows_modular" targetNamespace="https://hlpl.org/examples/guarded_workflows_modular">
+      <classifiers href="guarded_workflows_modular.ecore#//Workflow" xsi:type="ecore:EClass"/>
+      <classifiers href="guarded_workflows_modular.ecore#//Activity" xsi:type="ecore:EClass"/>
+      <classifiers href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+      <classifiers href="guarded_workflows_modular.ecore#//FlowEdge" xsi:type="ecore:EClass"/>
+    </abstractContributions>
+    <constraints xsi:type="cst:UniqueNameConstraint" id="uniq_Activity_name">
+      <attribute href="guarded_workflows_modular.ecore#//Activity/name" xsi:type="ecore:EAttribute"/>
+      <context xsi:type="cst:GlobalSelector" id="gsel_Activity_name"/>
+    </constraints>
+    <constraints xsi:type="cst:UniqueNameConstraint" id="uniq_Variable_name">
+      <attribute href="guarded_workflows_modular.ecore#//Variable/name" xsi:type="ecore:EAttribute"/>
+      <context xsi:type="cst:GlobalSelector" id="gsel_Variable_name"/>
+    </constraints>
+    <intentions xsi:type="cst:ConstructionRequirement" id="creq_Activity">
+      <domainClass href="guarded_workflows_modular.ecore#//Activity" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:RepresentationRequirement" id="rreq_Activity" required="true">
+      <element href="guarded_workflows_modular.ecore#//Activity" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:ConstructionRequirement" id="creq_Variable">
+      <domainClass href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:RepresentationRequirement" id="rreq_Variable" required="true">
+      <element href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+    </intentions>
+  </modules>
+  <modules id="mod_mod_domain_guards" name="mod_domain_guards">
+    <abstractContributions xsi:type="fam:ClassifierContribution" id="cc_mod_domain_guards_guarded_workflows_modular_mod_domain_guards" targetNamespace="https://hlpl.org/examples/guarded_workflows_modular/mod_domain_guards">
+      <classifiers href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard" xsi:type="ecore:EClass"/>
+    </abstractContributions>
+    <abstractContributions xsi:type="fam:ExtendClass" id="ext_mod_domain_guards_Workflow">
+      <target href="guarded_workflows_modular.ecore#//Workflow" xsi:type="ecore:EClass"/>
+      <sourceCarrier href="guarded_workflows_modular_mod_domain_guards.ecore#//WorkflowExt_0" xsi:type="ecore:EClass"/>
+      <features href="guarded_workflows_modular_mod_domain_guards.ecore#//WorkflowExt_0/guards" xsi:type="ecore:EReference"/>
+    </abstractContributions>
+    <intentions xsi:type="cst:ConstructionRequirement" id="creq_Guard">
+      <domainClass href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:RepresentationRequirement" id="rreq_Guard" required="true">
+      <element href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Guard_activity">
+      <reference href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/activity" xsi:type="ecore:EReference"/>
+      <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Guard_activity"/>
+    </intentions>
+    <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Guard_varRef">
+      <reference href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/varRef" xsi:type="ecore:EReference"/>
+      <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Guard_varRef"/>
+    </intentions>
+  </modules>
+  <modules id="mod_mod_graphical_activities" name="mod_graphical_activities">
+    <graphicalFragments id="gf_mod_graphical_activities" name="mod_graphical_activities">
+      <mappings xsi:type="gr:NodeMapping" id="activity_node" isEndpointEligible="true">
+        <domainClass href="guarded_workflows_modular.ecore#//Activity" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular.ecore#//Workflow/activities" xsi:type="ecore:EReference"/>
+        <labels id="lbl_activity_node_name">
+          <attribute href="guarded_workflows_modular.ecore#//Activity/name" xsi:type="ecore:EAttribute"/>
+        </labels>
+      </mappings>
+      <mappings xsi:type="gr:EdgeMapping" id="flow_edge" style="DIRECTED_EDGE">
+        <domainClass href="guarded_workflows_modular.ecore#//FlowEdge" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular.ecore#//Workflow/flows" xsi:type="ecore:EReference"/>
+        <sourceFeature href="guarded_workflows_modular.ecore#//FlowEdge/source" xsi:type="ecore:EReference"/>
+        <targetFeature href="guarded_workflows_modular.ecore#//FlowEdge/target" xsi:type="ecore:EReference"/>
+      </mappings>
+      <tools xsi:type="gr:CreateNode" id="create_activity_node" mapping="//@modules.2/@graphicalFragments.0/@mappings.0">
+        <initializations id="init_activity_node_name">
+          <feature href="guarded_workflows_modular.ecore#//Activity/name" xsi:type="ecore:EAttribute"/>
+          <inputBinding id="in_activity_node_name" domain="STRING"/>
+        </initializations>
+      </tools>
+      <tools xsi:type="gr:EditAttribute" id="edit_activity_node_name" mapping="//@modules.2/@graphicalFragments.0/@mappings.0">
+        <attribute href="guarded_workflows_modular.ecore#//Activity/name" xsi:type="ecore:EAttribute"/>
+        <inputBinding id="edit_in_activity_node_name" domain="STRING"/>
+      </tools>
+      <tools xsi:type="gr:DeleteTool" id="del_activity_node" mapping="//@modules.2/@graphicalFragments.0/@mappings.0"/>
+      <tools xsi:type="gr:CreateEdge" id="create_flow_edge" mapping="//@modules.2/@graphicalFragments.0/@mappings.1">
+        <initializations id="init_flow_edge_source" sourceKind="ENDPOINT_SOURCE">
+          <feature href="guarded_workflows_modular.ecore#//FlowEdge/source" xsi:type="ecore:EReference"/>
+        </initializations>
+        <initializations id="init_flow_edge_target" sourceKind="ENDPOINT_TARGET">
+          <feature href="guarded_workflows_modular.ecore#//FlowEdge/target" xsi:type="ecore:EReference"/>
+        </initializations>
+      </tools>
+      <tools xsi:type="gr:DeleteTool" id="del_flow_edge" mapping="//@modules.2/@graphicalFragments.0/@mappings.1"/>
+    </graphicalFragments>
+  </modules>
+  <modules id="mod_mod_textual_vars" name="mod_textual_vars">
+    <textualFragments id="tf_mod_textual_vars_mod_textual_vars" name="guarded_workflows_modular_mod_textual_vars" sourceUri="datasets/D6-constructed/guarded_workflows_modular/mod_textual_vars.langium">
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_WS" name="WS" pattern="/\s+/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_SL_COMMENT" name="SL_COMMENT" pattern="/\/\/[^\n\r]*/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_ID" name="ID" pattern="/[_a-zA-Z][\w_]*/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_STRING" name="STRING" pattern="/&quot;(\\.|[^&quot;\\])*&quot;/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_INT" name="INT" pattern="/[0-9]+/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_vars_mod_textual_vars_BOOLEAN" name="BOOLEAN" pattern="/(true|false)/" isPredefined="true"/>
+      <productions id="prod_tf_mod_textual_vars_mod_textual_vars_Variable" name="Variable">
+        <semanticType href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+        <body xsi:type="txt:Sequence" multiplicity="1">
+          <elements xsi:type="txt:Keyword" value="var" multiplicity="1"/>
+          <elements xsi:type="txt:AttributeAssignment" id="aa_Variable_name" operator="=" multiplicity="1" terminals="//@modules.3/@textualFragments.0/@terminals.2 //@modules.3/@textualFragments.0/@terminals.3">
+            <feature href="guarded_workflows_modular.ecore#//Variable/name" xsi:type="ecore:EAttribute"/>
+          </elements>
+        </body>
+      </productions>
+    </textualFragments>
+    <integrationFragments id="if_mod_textual_vars" name="mod_textual_vars">
+      <attachments id="att_mod_textual_vars_Variable" entryProduction="//@modules.3/@textualFragments.0/@productions.0" kind="OWNER">
+        <ownerType href="guarded_workflows_modular.ecore#//Workflow" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular.ecore#//Workflow/variables" xsi:type="ecore:EReference"/>
+      </attachments>
+    </integrationFragments>
+  </modules>
+  <modules id="mod_mod_graphical_guards" name="mod_graphical_guards">
+    <graphicalFragments id="gf_mod_graphical_guards" name="mod_graphical_guards">
+      <mappings xsi:type="gr:NodeMapping" id="variable_anchor" style="ANCHOR" isEndpointEligible="true">
+        <domainClass href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular.ecore#//Workflow/variables" xsi:type="ecore:EReference"/>
+        <labels id="lbl_variable_anchor_name">
+          <attribute href="guarded_workflows_modular.ecore#//Variable/name" xsi:type="ecore:EAttribute"/>
+        </labels>
+      </mappings>
+      <mappings xsi:type="gr:EdgeMapping" id="guard_edge" style="DIRECTED_EDGE">
+        <domainClass href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular_mod_domain_guards.ecore#//WorkflowExt_0/guards" xsi:type="ecore:EReference"/>
+        <sourceFeature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/activity" xsi:type="ecore:EReference"/>
+        <targetFeature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/varRef" xsi:type="ecore:EReference"/>
+        <labels id="lbl_guard_edge_threshold">
+          <attribute href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/threshold" xsi:type="ecore:EAttribute"/>
+        </labels>
+      </mappings>
+      <tools xsi:type="gr:CreateEdge" id="create_guard_edge" mapping="//@modules.4/@graphicalFragments.0/@mappings.1">
+        <initializations id="init_guard_edge_activity" sourceKind="ENDPOINT_SOURCE">
+          <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/activity" xsi:type="ecore:EReference"/>
+        </initializations>
+        <initializations id="init_guard_edge_varRef" sourceKind="ENDPOINT_TARGET">
+          <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/varRef" xsi:type="ecore:EReference"/>
+        </initializations>
+        <initializations id="init_guard_edge_threshold">
+          <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/threshold" xsi:type="ecore:EAttribute"/>
+          <inputBinding id="in_guard_edge_threshold" domain="INT"/>
+        </initializations>
+      </tools>
+      <tools xsi:type="gr:DeleteTool" id="del_guard_edge" mapping="//@modules.4/@graphicalFragments.0/@mappings.1"/>
+    </graphicalFragments>
+  </modules>
+  <modules id="mod_mod_textual_guards" name="mod_textual_guards">
+    <textualFragments id="tf_mod_textual_guards_mod_textual_guards" name="guarded_workflows_modular_mod_textual_guards" sourceUri="datasets/D6-constructed/guarded_workflows_modular/mod_textual_guards.langium">
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_WS" name="WS" pattern="/\s+/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_SL_COMMENT" name="SL_COMMENT" pattern="/\/\/[^\n\r]*/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_ID" name="ID" pattern="/[_a-zA-Z][\w_]*/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_STRING" name="STRING" pattern="/&quot;(\\.|[^&quot;\\])*&quot;/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_INT" name="INT" pattern="/[0-9]+/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_guards_mod_textual_guards_BOOLEAN" name="BOOLEAN" pattern="/(true|false)/" isPredefined="true"/>
+      <productions id="prod_tf_mod_textual_guards_mod_textual_guards_Guard" name="Guard">
+        <semanticType href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard" xsi:type="ecore:EClass"/>
+        <body xsi:type="txt:Sequence" multiplicity="1">
+          <elements xsi:type="txt:Keyword" value="guard" multiplicity="1"/>
+          <elements xsi:type="txt:ReferenceSite" id="Guard.activity#1" terminal="//@modules.5/@textualFragments.0/@terminals.3" multiplicity="1">
+            <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/activity" xsi:type="ecore:EReference"/>
+            <targetType href="guarded_workflows_modular.ecore#//Activity" xsi:type="ecore:EClass"/>
+          </elements>
+          <elements xsi:type="txt:Keyword" value="-&gt;" multiplicity="1"/>
+          <elements xsi:type="txt:ReferenceSite" id="Guard.varRef#2" terminal="//@modules.5/@textualFragments.0/@terminals.2" multiplicity="1">
+            <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/varRef" xsi:type="ecore:EReference"/>
+            <targetType href="guarded_workflows_modular.ecore#//Variable" xsi:type="ecore:EClass"/>
+          </elements>
+          <elements xsi:type="txt:Keyword" value="&gt;" multiplicity="1"/>
+          <elements xsi:type="txt:AttributeAssignment" id="aa_Guard_threshold" operator="=" multiplicity="1" terminals="//@modules.5/@textualFragments.0/@terminals.4">
+            <feature href="guarded_workflows_modular_mod_domain_guards.ecore#//Guard/threshold" xsi:type="ecore:EAttribute"/>
+          </elements>
+          <elements xsi:type="txt:Keyword" value=";" multiplicity="1"/>
+        </body>
+      </productions>
+    </textualFragments>
+    <integrationFragments id="if_mod_textual_guards" name="mod_textual_guards">
+      <attachments id="att_mod_textual_guards_Guard" entryProduction="//@modules.5/@textualFragments.0/@productions.0" kind="OWNER">
+        <ownerType href="guarded_workflows_modular.ecore#//Workflow" xsi:type="ecore:EClass"/>
+        <containment href="guarded_workflows_modular_mod_domain_guards.ecore#//WorkflowExt_0/guards" xsi:type="ecore:EReference"/>
+      </attachments>
+      <scopes id="sb_mod_textual_guards_Guard.activity#1" site="//@modules.5/@textualFragments.0/@productions.0/@body/@elements.1">
+        <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_guards_Guard.activity#1"/>
+        <namingAttribute href="guarded_workflows_modular.ecore#//Activity/name" xsi:type="ecore:EAttribute"/>
+      </scopes>
+      <scopes id="sb_mod_textual_guards_Guard.varRef#2" site="//@modules.5/@textualFragments.0/@productions.0/@body/@elements.3">
+        <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_guards_Guard.varRef#2"/>
+        <namingAttribute href="guarded_workflows_modular.ecore#//Variable/name" xsi:type="ecore:EAttribute"/>
+      </scopes>
+    </integrationFragments>
+  </modules>
+  <modules id="mod_mod_quoted_references" name="mod_quoted_references">
+    <refinements xsi:type="fam:SetReferenceTerminal" id="ref_site_mod_quoted_references_Guard.varRef#2" policy="REQUIRE_TARGET" target="//@modules.5/@textualFragments.0/@productions.0/@body/@elements.3" terminal="//@modules.5/@textualFragments.0/@terminals.3"/>
+  </modules>
+  <activations id="act_base" module="//@modules.0" condition="//@expressionPool/@expressions.0"/>
+  <activations id="act_mod_domain_guards" module="//@modules.1" condition="//@expressionPool/@expressions.1"/>
+  <activations id="act_mod_graphical_activities" module="//@modules.2" condition="//@expressionPool/@expressions.2"/>
+  <activations id="act_mod_textual_vars" module="//@modules.3" condition="//@expressionPool/@expressions.3"/>
+  <activations id="act_mod_graphical_guards" module="//@modules.4" condition="//@expressionPool/@expressions.4"/>
+  <activations id="act_mod_textual_guards" module="//@modules.5" condition="//@expressionPool/@expressions.5"/>
+  <activations id="act_mod_quoted_references" module="//@modules.6" condition="//@expressionPool/@expressions.6"/>
+</fam:LanguageFamily>

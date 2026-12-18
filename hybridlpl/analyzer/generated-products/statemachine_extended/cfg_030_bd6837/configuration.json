@@ -1,0 +1,15 @@
+{
+  "id": "cfg_030_bd6837",
+  "family_id": "statemachine_extended",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalStateAnchors": false,
+    "GraphicalStates": true,
+    "GraphicalTransitions": true,
+    "IdentifierNames": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "TextualStates": false,
+    "TextualTransitions": false
+  }
+}

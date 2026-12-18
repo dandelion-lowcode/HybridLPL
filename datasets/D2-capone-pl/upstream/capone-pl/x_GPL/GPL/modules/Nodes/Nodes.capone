@@ -1,0 +1,4 @@
+Module Nodes {
+	metamodel 'modules/Nodes/Nodes.ecore'
+	extends.mandatory Graph	
+}

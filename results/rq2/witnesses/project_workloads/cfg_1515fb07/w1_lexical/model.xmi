@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+  <ns0:Project xmlns:ns0="https://hlpl.org/products/project_workloads/cfg_1515fb07/1.0"/>
+  <ns0:Person xmlns:ns0="https://hlpl.org/products/project_workloads/cfg_1515fb07/1.0" name="v2"/>
+  <ns0:Task xmlns:ns0="https://hlpl.org/products/project_workloads/cfg_1515fb07/1.0" name="v 0"/>
+  <ns0:Effort xmlns:ns0="https://hlpl.org/products/project_workloads/cfg_1515fb07/1.0" months="4" person="v2" task="/2"/>
+</xmi:XMI>

@@ -1,0 +1,3 @@
+# Offline single-file editor: build input and output (rebuild with `bun run offline`)
+runtime/offline/.build/
+/offline/

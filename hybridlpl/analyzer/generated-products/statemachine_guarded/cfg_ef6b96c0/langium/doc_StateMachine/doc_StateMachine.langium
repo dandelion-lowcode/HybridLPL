@@ -1,0 +1,24 @@
+grammar Statemachine_guarded_cfg_ef6b96c0_doc_StateMachine
+
+entry StateMachineDoc returns StateMachine: states+=State* transitions+=Transition*;
+State returns State: 'state' name=(ID | STRING);
+Transition returns Transition: 'transition' source=[State:STRING] '->' target=[State:STRING] ';';
+
+interface StateMachine {
+    states?: State[];
+    transitions?: Transition[];
+}
+interface State {
+    name: string;
+}
+interface Transition {
+    source: @State;
+    target: @State;
+}
+
+terminal BOOLEAN returns boolean: /(true|false)/;
+terminal ID: /[_a-zA-Z][\w_]*/;
+terminal INT returns number: /[0-9]+/;
+hidden terminal SL_COMMENT: /\/\/[^\n\r]*/;
+terminal STRING: /"(\\.|[^"\\])*"/;
+hidden terminal WS: /\s+/;

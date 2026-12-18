@@ -1,0 +1,246 @@
+{
+  "id": "drv_statemachine_cfg_c82f0f24",
+  "outcome": "COMPATIBLE",
+  "runnable": true,
+  "ecore_nsuri": "https://hlpl.org/products/statemachine/cfg_c82f0f24/1.0",
+  "session_class": "StateMachine",
+  "classes": [
+    {
+      "name": "StateMachine",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "states",
+          "target": "State",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "transitions",
+          "target": "Transition",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "State",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Transition",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "source",
+          "target": "State",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        },
+        {
+          "name": "target",
+          "target": "State",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    }
+  ],
+  "graphical": {
+    "mappings": [
+      {
+        "id": "state_node",
+        "kind": "NodeMapping",
+        "domain_class": "State",
+        "containment": "states",
+        "style": "ROUNDED",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      },
+      {
+        "id": "transition_edge",
+        "kind": "EdgeMapping",
+        "domain_class": "Transition",
+        "containment": "transitions",
+        "style": "DIRECTED_EDGE",
+        "labels": [],
+        "source_feature": "source",
+        "target_feature": "target"
+      }
+    ],
+    "tools": [
+      {
+        "id": "create_state_node",
+        "kind": "CreateNode",
+        "mapping": "state_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "ID",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_state_node_name",
+        "kind": "EditAttribute",
+        "mapping": "state_node",
+        "attribute": "name",
+        "input_domain": "ID"
+      },
+      {
+        "id": "del_state_node",
+        "kind": "DeleteTool",
+        "mapping": "state_node"
+      },
+      {
+        "id": "del_transition_edge",
+        "kind": "DeleteTool",
+        "mapping": "transition_edge"
+      },
+      {
+        "id": "create_transition_edge",
+        "kind": "CreateEdge",
+        "mapping": "transition_edge",
+        "initializations": [
+          {
+            "feature": "source",
+            "source_kind": "ENDPOINT_SOURCE",
+            "input_domain": null,
+            "constant": null
+          },
+          {
+            "feature": "target",
+            "source_kind": "ENDPOINT_TARGET",
+            "input_domain": null,
+            "constant": null
+          }
+        ]
+      }
+    ]
+  },
+  "textual": {
+    "rules": [
+      {
+        "id": "prod_tf_mod_textual_states_mod_textual_states_State",
+        "name": "State",
+        "constructs_class": "State",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "state"
+          },
+          {
+            "kind": "assignment",
+            "feature": "name",
+            "terminals": [
+              "ID",
+              "STRING"
+            ]
+          }
+        ]
+      }
+    ],
+    "terminals": [
+      {
+        "name": "WS",
+        "pattern": "/\\s+/",
+        "hidden": true
+      },
+      {
+        "name": "SL_COMMENT",
+        "pattern": "/\\/\\/[^\\n\\r]*/",
+        "hidden": true
+      },
+      {
+        "name": "ID",
+        "pattern": "/[_a-zA-Z][\\w_]*/",
+        "hidden": false
+      },
+      {
+        "name": "STRING",
+        "pattern": "/\"(\\\\.|[^\"\\\\])*\"/",
+        "hidden": false
+      },
+      {
+        "name": "INT",
+        "pattern": "/[0-9]+/",
+        "hidden": false
+      },
+      {
+        "name": "BOOLEAN",
+        "pattern": "/(true|false)/",
+        "hidden": false
+      }
+    ]
+  },
+  "integration": {
+    "document_types": [
+      {
+        "id": "doc_StateMachine",
+        "is_top_level": false,
+        "is_session_document": true,
+        "semantic_type": "StateMachine",
+        "owner_type": "StateMachine",
+        "containment": "states",
+        "containment_feature": "states",
+        "entry_productions": [
+          "State"
+        ],
+        "entry_production": "State"
+      }
+    ],
+    "scopes": [],
+    "constraints": [
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "State"
+      },
+      {
+        "kind": "LexicalDomainConstraint",
+        "attribute": "name",
+        "owner_class": "State",
+        "domain": "ID"
+      }
+    ]
+  },
+  "document_types": [
+    {
+      "id": "doc_StateMachine",
+      "is_top_level": false,
+      "is_session_document": true,
+      "semantic_type": "StateMachine",
+      "owner_type": "StateMachine",
+      "containment": "states",
+      "containment_feature": "states",
+      "entry_productions": [
+        "State"
+      ],
+      "entry_production": "State"
+    }
+  ]
+}

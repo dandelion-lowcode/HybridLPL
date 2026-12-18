@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+  <ns0:Workflow xmlns:ns0="https://hlpl.org/products/guarded_workflows/cfg_24d79b4f/1.0"/>
+  <ns0:Activity xmlns:ns0="https://hlpl.org/products/guarded_workflows/cfg_24d79b4f/1.0" name="v2"/>
+  <ns0:Variable xmlns:ns0="https://hlpl.org/products/guarded_workflows/cfg_24d79b4f/1.0" name="v 0"/>
+  <ns0:FlowEdge xmlns:ns0="https://hlpl.org/products/guarded_workflows/cfg_24d79b4f/1.0" source="/1" target="/1"/>
+  <ns0:Guard xmlns:ns0="https://hlpl.org/products/guarded_workflows/cfg_24d79b4f/1.0" threshold="5" varRef="/2"/>
+</xmi:XMI>

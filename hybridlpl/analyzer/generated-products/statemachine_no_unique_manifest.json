@@ -1,0 +1,1293 @@
+{
+  "family_id": "statemachine_no_unique",
+  "uvl_path": "feature-models/statemachine.uvl",
+  "flamapy_count": 36,
+  "independent_count": 36,
+  "compatible_count": 4,
+  "coverage_fail_count": 12,
+  "addressability_only_fail_count": 20,
+  "incompatible_count": 32,
+  "undetermined_count": 0,
+  "unsupported_count": 0,
+  "records": [
+    {
+      "config_id": "cfg_000_a23e1b",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_001_56e096",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_002_ba0d29",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_textual_states"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_003_0eea3d",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_004_9784a4",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_005_4748be",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_006_0601f6",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_007_7dcf9e",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_008_260ac4",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_textual_states",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_009_fa96b0",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_010_533892",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'State'",
+        "No single valid construction operation initializes all required features of 'State'",
+        "Required attribute 'State.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'State.name' lacks a representation",
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "No construction mechanism for target State.name",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "No construction mechanism for target State.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_011_805cbe",
+      "config": {
+        "GraphicalStates": false,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_012_d06ccf",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_013_484667",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_014_393218",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_015_6b826b",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_016_14a7c7",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_017_fbdadb",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_018_a5943a",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_019_22e551",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "GENERATED_INVALID_OVERRIDE",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_020_b309c8",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Transition'",
+        "No single valid construction operation initializes all required features of 'Transition'",
+        "Required reference 'Transition.source' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.source' lacks a representation",
+        "Required reference 'Transition.target' lacks an initialization mechanism",
+        "Required non-hidden reference 'Transition.target' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_021_340b9f",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_022_65cb98",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_023_a71624",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": false,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_024_4014b5",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_025_c804dc",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_026_179359",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_027_93e7d7",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Site 'Transition.source' accepts 'ID' which cannot express ['STRING']",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target",
+        "Site 'Transition.target' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_028_d214db",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_029_2b555c",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_030_880c9c",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_031_54e48a",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_032_e8abda",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": false
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_033_2c5fc9",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_034_57fc1b",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": false,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_035_44fc29",
+      "config": {
+        "GraphicalStates": true,
+        "GraphicalTransitions": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "StateMachine": true,
+        "TextualStates": true,
+        "TextualTransitions": true
+      },
+      "active_modules": [
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_textual_states",
+        "mod_textual_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "reasons": [
+        "Missing global uniqueness invariant on State.name for global reference Transition.source",
+        "Missing global uniqueness invariant on State.name for global reference Transition.target"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    }
+  ]
+}

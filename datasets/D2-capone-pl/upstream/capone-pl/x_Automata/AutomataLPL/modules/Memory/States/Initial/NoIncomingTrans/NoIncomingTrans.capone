@@ -1,0 +1,4 @@
+Module NoIncomingTrans {
+	extends.optional Initial
+	metamodel 'modules/Memory/States/Initial/NoIncomingTrans/NoIncomingTrans.ecore'
+}

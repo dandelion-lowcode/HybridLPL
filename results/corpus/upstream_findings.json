@@ -1,0 +1,43 @@
+{
+ "Merlin-A ClassDiagrams": {
+  "artifact": "corpus/upstream/merlin-a/x_adaptive_class_diagrams/AdaptiveClassDiagrams/AdaptiveClassDiagrams.ecore",
+  "feature_model": "corpus/upstream/merlin-a/x_adaptive_class_diagrams/AdaptiveClassDiagrams/model.xml",
+  "valid_configurations": 288,
+  "findings": {
+   "Association.methods": {
+    "target": "Method",
+    "containment": true,
+    "owner_condition": "FullAssoc",
+    "reference_condition": null,
+    "target_condition": "Methods or Interfaces",
+    "configurations": 48,
+    "example": [
+     "Associations",
+     "Classes",
+     "FullAssoc",
+     "Inheritance",
+     "No",
+     "Style"
+    ]
+   }
+  }
+ },
+ "MERLIN ECommerce": {
+  "artifact": "corpus/upstream/merlin-examples/x_ECommerce/ECommerceCatalogue/Catalogue.ecore",
+  "feature_model": "corpus/upstream/merlin-examples/x_ECommerce/ECommerceCatalogue/model.xml",
+  "valid_configurations": 52,
+  "findings": {
+   "Product.categories": {
+    "target": "Category",
+    "containment": false,
+    "owner_condition": null,
+    "reference_condition": "MultipleClassification or not Categories",
+    "target_condition": "Categories",
+    "configurations": 4,
+    "example": [
+     "ProductInformation"
+    ]
+   }
+  }
+ }
+}

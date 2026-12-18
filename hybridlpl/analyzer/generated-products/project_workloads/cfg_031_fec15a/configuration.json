@@ -1,0 +1,14 @@
+{
+  "id": "cfg_031_fec15a",
+  "family_id": "project_workloads",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalEfforts": true,
+    "GraphicalPeopleTasks": true,
+    "IdentifierNames": true,
+    "ProjectWorkloads": true,
+    "QuotedReferences": false,
+    "TextualEfforts": false,
+    "TextualPeopleTasks": true
+  }
+}

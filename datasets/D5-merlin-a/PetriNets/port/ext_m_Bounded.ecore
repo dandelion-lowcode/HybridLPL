@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="PetriNets_m_Bounded" nsURI="http://www.petrinets.org/m_Bounded" nsPrefix="ex_m_Bounded">
+  <eClassifiers xsi:type="ecore:EClass" name="PlaceExt_Bounded">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="bound" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,1229 @@
+{
+  "family_id": "guarded_workflows",
+  "uvl_path": "feature-models/guarded_workflows.uvl",
+  "flamapy_count": 32,
+  "independent_count": 32,
+  "compatible_count": 9,
+  "coverage_fail_count": 20,
+  "addressability_only_fail_count": 3,
+  "incompatible_count": 23,
+  "undetermined_count": 0,
+  "unsupported_count": 0,
+  "records": [
+    {
+      "config_id": "cfg_000_eddf9b",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_001_1f655f",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_002_90b8e5",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_003_a8121e",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_004_693365",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_005_4f44e4",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_vars",
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_006_03d207",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_007_3c7f42",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_008_b63448",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_009_58b6b4",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_010_d13c2b",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_011_ca12df",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_012_24d79b",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_guard_text"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_013_488469",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_guard_text"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_014_f516ea",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_guard_text",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_015_d17d14",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_016_3673f6",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_guard_text",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_017_41b128",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_018_d60cfe",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_guard_text",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_019_6b94f0",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": false,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_020_439c0e",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_021_c28046",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_022_73942d",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_023_63ccf1",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": false,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_identifier_names"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required attribute 'Guard.threshold' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Guard.threshold' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_024_31877b",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_guard_text"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_025_f3f46e",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_guard_text"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_026_fff15e",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_guard_text",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_027_545e00",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": false,
+        "QuotedReferences": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_028_faba68",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_guard_text",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_029_9bb993",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_identifier_names"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_030_3825f5",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_guard_text",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_031_a49c74",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalVars": true,
+        "GuardText": true,
+        "GuardedWorkflows": true,
+        "IdentifierNames": true,
+        "QuotedReferences": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_textual_vars",
+        "mod_guard_text",
+        "mod_identifier_names",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    }
+  ]
+}

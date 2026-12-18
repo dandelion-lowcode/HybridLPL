@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="crom_l1_m_c10" nsURI="http://crom_l1/1.0/m_c10" nsPrefix="crom_l1_m_c10">
+  <eClassifiers xsi:type="ecore:EClass" name="CompartmentInheritanceExt_c10">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="super" lowerBound="1" eType="ecore:EClass ext_m_OnCompartments.ecore#//CompartmentType" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sub" lowerBound="1" eType="ecore:EClass ext_m_OnCompartments.ecore#//CompartmentType" />
+  </eClassifiers>
+</ecore:EPackage>

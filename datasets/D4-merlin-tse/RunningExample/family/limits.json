@@ -1,0 +1,17 @@
+[
+ {
+  "class": "Transition",
+  "feature": "ins",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "outs",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "PetriNet",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ }
+]

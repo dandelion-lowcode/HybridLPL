@@ -1,0 +1,5638 @@
+{
+  "families": {
+    "sm_example": {
+      "relevant_modules": [
+        "Base",
+        "mod_domain_guards",
+        "mod_edge_tool",
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_guarded_edge_tool",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_guarded_transitions",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "distinct_products": [
+        {
+          "signature": "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0",
+          "configurations": [
+            "c4"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 24,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00",
+          "configurations": [
+            "c7"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a6e8f0a10382a980a1fb7538d8887259aa0296b7571d9a7e88c1f1b820f925b0",
+          "configurations": [
+            "c9"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b0cd5bf62cfa05e791347a93f6666733b381167c935cd25e9b648b0717d5687c",
+          "configurations": [
+            "c14"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 28,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9ee4bd610daf406185a037da791c9c730ba5513a6cd0e29f75c88b691bd539fa",
+          "configurations": [
+            "c17"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_identifier_names",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 29,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "e7205f12e3c2f14cc1325a45eac4ac08bea0445e9f97e0f5291e0f3f13e0c554",
+          "configurations": [
+            "c19"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 29,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556",
+          "configurations": [
+            "c24"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc",
+          "configurations": [
+            "c25"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5",
+          "configurations": [
+            "c27"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ab92df0f43edc6969fb93c49a043759352fec6cf5a8ad6975fa196034af238cb",
+          "configurations": [
+            "c30"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2a4d1dbb84afe5cccee0bd5e643e8883a5cc7a3dab9d59c1a8bb385e5427a5c7",
+          "configurations": [
+            "c31"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "961c5ff6f712f0c4fb13a54bd558ac3ceb524e11e57a4491078fc3b3bbccab47",
+          "configurations": [
+            "c36"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 29,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "706b6833dfa717e313e62a4ab257c422a4f9869b297097da5034ab17099a7a84",
+          "configurations": [
+            "c37"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 34,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a4dff0c763bd79ddbd6a584e3f1590c91f0cf22663870a4c829fe504b53b79ec",
+          "configurations": [
+            "c39"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "026fb7d9d941c68f9b0a87186f427127687002dde75d721ecb52d27e35052b8e",
+          "configurations": [
+            "c41"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 35,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0804371782af7ebed781d8236f94bb8207d032ac0811b9727ce8da5720f6e598",
+          "configurations": [
+            "c42"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "d22388aa950cc0060c7353b8e2cde48726543d30c7ad8d2294acd97a19426339",
+          "configurations": [
+            "c43"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 35,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d",
+          "configurations": [
+            "c44"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 20,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434",
+          "configurations": [
+            "c46"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 26,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800",
+          "configurations": [
+            "c48"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe",
+          "configurations": [
+            "c49"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 35,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61",
+          "configurations": [
+            "c50"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 21,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2",
+          "configurations": [
+            "c51"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f",
+          "configurations": [
+            "c52"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 27,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215",
+          "configurations": [
+            "c53"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ff167111513e4e4dd22842bdee58ed892fa7d9074391ee82b20c5e636d920028",
+          "configurations": [
+            "c54"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8cdb21197b9778344cc33b48f0e5ba552c53c8abc25657d5107715cfdcb3c674",
+          "configurations": [
+            "c55"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_edge_tool",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 7,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "96dc91546a15ee443de29428b7613d4d3ff556d753ec584bda4dfae25c4c7660",
+          "configurations": [
+            "c84"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 35,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a4d25d72cc04510de30a319d108a27b669ac20810f22b50d93625b9ebaea62ac",
+          "configurations": [
+            "c85"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 40,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "11a93b4d237fed69c7f505187b3e6a5f322a21f11d7a760b8e87633a74f63214",
+          "configurations": [
+            "c87"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_identifier_names",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 37,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b0728e0f1e110ff8fa9b3ce7892cd5163726aa9847ee245b47e614b71b959482",
+          "configurations": [
+            "c89"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_identifier_names",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 41,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "d2bceffaa22d0b191aa9c1d16b057426dbccb44f7137457eb2d7a20df9260cb2",
+          "configurations": [
+            "c90"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "90ee54f0ab9404018737abb0760f9b61ab2f5bb3aee546bfb5dcede4e75493be",
+          "configurations": [
+            "c91"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_guarded_edge_tool",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_guarded_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 41,
+          "intentions": 8,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "statemachine_extended": {
+      "relevant_modules": [
+        "Base",
+        "mod_graphical_state_anchors",
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "distinct_products": [
+        {
+          "signature": "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0",
+          "configurations": [
+            "c5"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 24,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00",
+          "configurations": [
+            "c9"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a6e8f0a10382a980a1fb7538d8887259aa0296b7571d9a7e88c1f1b820f925b0",
+          "configurations": [
+            "c11"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556",
+          "configurations": [
+            "c16"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc",
+          "configurations": [
+            "c17"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5",
+          "configurations": [
+            "c19"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c",
+          "configurations": [
+            "c21"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ab92df0f43edc6969fb93c49a043759352fec6cf5a8ad6975fa196034af238cb",
+          "configurations": [
+            "c22"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2a4d1dbb84afe5cccee0bd5e643e8883a5cc7a3dab9d59c1a8bb385e5427a5c7",
+          "configurations": [
+            "c23"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d",
+          "configurations": [
+            "c24"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 20,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434",
+          "configurations": [
+            "c26"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800",
+          "configurations": [
+            "c28"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 35,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61",
+          "configurations": [
+            "c30"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 21,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2",
+          "configurations": [
+            "c31"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f",
+          "configurations": [
+            "c32"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215",
+          "configurations": [
+            "c33"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ff167111513e4e4dd22842bdee58ed892fa7d9074391ee82b20c5e636d920028",
+          "configurations": [
+            "c34"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8cdb21197b9778344cc33b48f0e5ba552c53c8abc25657d5107715cfdcb3c674",
+          "configurations": [
+            "c35"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "d48798ebaba55da8060c434c740766b2e81da6e94dc48bd60934eeb20ac3ccb4",
+          "configurations": [
+            "c41"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "40b276036daf7785e2e12f2bd3eff3016aaaef3e01b92fbd5dbac1dd42f1a6ad",
+          "configurations": [
+            "c45"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "08b5c063ff93b8edff2d1db3d9314cd22fb92524d86ef86024e9a5bbc85e13ae",
+          "configurations": [
+            "c47"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "26d9251c892de2cff6f92dca1c564bda9cff21ed2b31061437dd0caedd76c854",
+          "configurations": [
+            "c50"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 22,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 2,
+            "GR5": 2,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "72deaf277e813313e17c0c65b34f5eb414808dc97a06655cc89deae47c3a65a5",
+          "configurations": [
+            "c53"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 2,
+            "GR5": 2,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "fc1b7f7837d97e898a2eb9ba1af4eadd0181b092d28e38cc63f1a0668f08aa62",
+          "configurations": [
+            "c56"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 23,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 2,
+            "GR5": 2,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "bc9b7fd6d76b44eb12252562f76fd555592476cda96ccf62aabd42f33b8f113c",
+          "configurations": [
+            "c57"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 32,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 2,
+            "GR5": 2,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "642b4869ca90704c6d029b2077aee0441b79395feb9a3764c233cf3e36f1bc42",
+          "configurations": [
+            "c59"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 32,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 2,
+            "GR5": 2,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8a977de1bde889250e3fb58b15133585df5f6245da6fda8666d8c9323ada2e54",
+          "configurations": [
+            "c64"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "e7c73360fbd74cabec5dee0b915f617aac3d87826fe3a3661106284e94d50c0f",
+          "configurations": [
+            "c65"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 32,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "f5ddeffb3e55b85e86275d3e0867b7bbb3ef5c59f58b6c38f7d7f0cb26b1d6be",
+          "configurations": [
+            "c67"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 28,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "02ffbd37f754ec604fb3c085c04eae5930fcaf91bf17960bbb0b965f34b8f020",
+          "configurations": [
+            "c69"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 33,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "e840cd504fda1764dc6180c5e0467fafd50fb7b2587ae236b1c1ffe710af6505",
+          "configurations": [
+            "c70"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 28,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a01b888d76264f79e7fd57fdae0d81888270aef72858c06193155eead8288349",
+          "configurations": [
+            "c71"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 33,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "fa7f0833c16ed1587e62418e9539840f9cdc7c4ec33d92b2f4cf3ac1f5548759",
+          "configurations": [
+            "c72"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 22,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "761f2f72201881fdd09e1df65435885328c7ab78f772831a2da30181e92e9398",
+          "configurations": [
+            "c74"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 28,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a99fe2d2fd9416a51d2734674c684d04dc58c41929202f66654b628a97df4026",
+          "configurations": [
+            "c76"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 32,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "621e74eeffcb1a725a9fde6345d289f5fa85065e237599d223ed5f0717a12f87",
+          "configurations": [
+            "c77"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 37,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2c7120d6b251345fc3448ba8556bbb480571f5b22bd9c660a009be12f0a43e3b",
+          "configurations": [
+            "c78"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 23,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b2ebdf6d3ce26073c3637a4cae14f6fba9e6879568caa792d2d65d2c5e1c7459",
+          "configurations": [
+            "c79"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 33,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "224a3bdb8009bfca4826242221c7c5b389f6a5678c43f002c9f18bc4b4d3e161",
+          "configurations": [
+            "c80"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 29,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5554ff56cef2b373d465a8447b5d431cb585182b6162487c13ba255bedc4f4c6",
+          "configurations": [
+            "c81"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 38,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "02614c57befbd45e63423dd5316bfabc93453fc0c6a86932978545fccf0f7b95",
+          "configurations": [
+            "c82"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 33,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "cd233ca49253f0bc7464e26fbaa5e9ed4f0424b64e6d7aba0307c45f9ca34258",
+          "configurations": [
+            "c83"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_state_anchors",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 38,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "project_workloads": {
+      "relevant_modules": [
+        "Base",
+        "mod_graphical_efforts",
+        "mod_graphical_people_tasks",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_efforts",
+        "mod_textual_people_tasks"
+      ],
+      "distinct_products": [
+        {
+          "signature": "dbedfab1ad754186c832f95f28f5e6fead9226ba5535aaca764c23f85f86fd3b",
+          "configurations": [
+            "c5"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 36,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "db258316a1ff88fe5ec9a36d9a9b022e6411f0d83b1aaf3ea0b53a5291ab6b95",
+          "configurations": [
+            "c9"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 38,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "418bf27adddc41ca511080e6ed403ca7c26054b0b510dc14bb6cee5781ec2ea6",
+          "configurations": [
+            "c11"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 38,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2cdf7fca7b110aed820c29694829d90ca95f2fce7be52e3dc3814be55a21d3ad",
+          "configurations": [
+            "c16"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_quoted_references",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 39,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "3ee905087e330d2aad21e5a9b2da69d6a2abbf98ce1a88098d42fac3efd18391",
+          "configurations": [
+            "c17"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 48,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "bb817dc52e04ce9a38a272daf035cdd2254d3535ca6b83edacfb68680e0485fa",
+          "configurations": [
+            "c20"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 41,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "1dcfe0cd259ffee4be024788abcd1a586001d72927fe4df1e8fc0863d379ad6a",
+          "configurations": [
+            "c21"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 50,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9266506b6d86a94a584c0251b444fac6bccc83e1724fe060ef8286943e6a38d4",
+          "configurations": [
+            "c22"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 41,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ff2f6666981c417a480cfc67471cb7605873bcfdc6024427b2a854c66470e0c2",
+          "configurations": [
+            "c23"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 50,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 0,
+            "GR3": 2,
+            "GR4": 6,
+            "GR5": 2,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8c4b4aac972075b39b25859c6ae3875b612d244f4c1ab3e1cd5054d9a29f0b94",
+          "configurations": [
+            "c24"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks"
+          ],
+          "ld_units": 33,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0d71b615b0b08f473131c10fa4ee2049118388204508329b6a816be58c0a29a7",
+          "configurations": [
+            "c25"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 43,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 2,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "cb42a599874c9807f95e4015263f37ca299022feca268eef8930b61f6fc62a7d",
+          "configurations": [
+            "c28"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_quoted_references",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 46,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "d0e0029b8cca4fd1ca619b24dc50aa1e5235680b91d7dc18111d6feac8bc73cc",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 55,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "fb7ef0a63bfd8cd36779c164c5440cc80f42e6221d4d8f56ac486433a0586292",
+          "configurations": [
+            "c30"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names"
+          ],
+          "ld_units": 35,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a4c143e3ef91c467a74c5603694fbd55ba0ca3f2d200b9f247622c0a2fda8a2f",
+          "configurations": [
+            "c31"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 45,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 2,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "feb49d3cfd2128ce30008aaf692c76f79af0f62610f9f60f24efee6edc754d5c",
+          "configurations": [
+            "c32"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 48,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "c53afafd51f9b903de63a20098be3194e729f688731437ec00f725e8fb83e7b0",
+          "configurations": [
+            "c33"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 57,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6658304b0eaac4fb3931be98d00b85c3404492e33cb154de8daa3fc9fb91a865",
+          "configurations": [
+            "c34"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_efforts"
+          ],
+          "ld_units": 48,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2f59cefb427a3f1af03d575b3e2b7fcc0381060c91834247f5bd2af34f560ab9",
+          "configurations": [
+            "c35"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_efforts",
+            "mod_graphical_people_tasks",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_efforts",
+            "mod_textual_people_tasks"
+          ],
+          "ld_units": 57,
+          "intentions": 8,
+          "counts": {
+            "AS1": 4,
+            "AS2": 3,
+            "AS3": 5,
+            "AS4": 4,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 3,
+            "GR4": 8,
+            "GR5": 5,
+            "TX1": 3,
+            "TX2": 3,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 6,
+            "TX6": 3,
+            "IN1": 3,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "guarded_workflows": {
+      "relevant_modules": [
+        "Base",
+        "mod_graphical_activities",
+        "mod_graphical_vars",
+        "mod_guard_text",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_vars"
+      ],
+      "distinct_products": [
+        {
+          "signature": "fe12d46205c9018a53af9bed28f9245391d052c4b8ff6a2e2fafb08ae1439f54",
+          "configurations": [
+            "c15"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_guard_text",
+            "mod_quoted_references",
+            "mod_textual_vars"
+          ],
+          "ld_units": 42,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a6fb512ad5fbb57f5181a46d53b909bb4a1b62449e232babee941282f07bc9f2",
+          "configurations": [
+            "c17"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_guard_text",
+            "mod_identifier_names",
+            "mod_textual_vars"
+          ],
+          "ld_units": 43,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6844648cba28ed24750c26fe4cef2a2e02b157993d06e327ad419a0200ffd5a5",
+          "configurations": [
+            "c19"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_guard_text",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_vars"
+          ],
+          "ld_units": 43,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "55514a3c8649fd62c075a80ad093aa707af7c8e8888579c350911799c44e86b7",
+          "configurations": [
+            "c26"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_quoted_references"
+          ],
+          "ld_units": 43,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a7d717aad2758fd770ff1b300b5600db6755eaa63ae714e83ac29d3e339c6d86",
+          "configurations": [
+            "c27"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_quoted_references",
+            "mod_textual_vars"
+          ],
+          "ld_units": 48,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 1,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "51a9e91627d84c09adf0af778468509e7dbde5f13d88e20c99b092de15a50ac1",
+          "configurations": [
+            "c28"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_identifier_names"
+          ],
+          "ld_units": 44,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "adb432e1c963ee21911a88ffa30e9bbe676f17e90ce385ab717deb9948a9bc6c",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_identifier_names",
+            "mod_textual_vars"
+          ],
+          "ld_units": 49,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "7a45a1c461df46ff8f505441fdd670452508bc6098493bae24937d182e549e79",
+          "configurations": [
+            "c30"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_identifier_names",
+            "mod_quoted_references"
+          ],
+          "ld_units": 44,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 1,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b03ff2793136bd68e8fdd30e05f1c61f427c5ed7991c7dedf2a1e068e4a42182",
+          "configurations": [
+            "c31"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_graphical_vars",
+            "mod_guard_text",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_vars"
+          ],
+          "ld_units": 49,
+          "intentions": 7,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 7,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 8,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 1,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 1,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "guarded_workflows_modular": {
+      "relevant_modules": [
+        "Base",
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_graphical_guards",
+        "mod_quoted_references",
+        "mod_textual_guards",
+        "mod_textual_vars"
+      ],
+      "distinct_products": [
+        {
+          "signature": "4b1a73dbabbbd19d838b714ca9221b372e21311c0bde449af4fb935b26f142bd",
+          "configurations": [
+            "c25"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_activities",
+            "mod_textual_vars"
+          ],
+          "ld_units": 30,
+          "intentions": 4,
+          "counts": {
+            "AS1": 4,
+            "AS2": 2,
+            "AS3": 5,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "c75da6736df52e7d0d414a756de5aa5771fb19f297fc334d6dbb22dc692b4666",
+          "configurations": [
+            "c35"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_activities",
+            "mod_quoted_references",
+            "mod_textual_guards",
+            "mod_textual_vars"
+          ],
+          "ld_units": 47,
+          "intentions": 8,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 8,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "e2e451b970b0d1edfe136a3e8f4609fd760ad4adf359f51423f31de7f8a2cd6e",
+          "configurations": [
+            "c43"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_activities",
+            "mod_graphical_guards",
+            "mod_textual_vars"
+          ],
+          "ld_units": 44,
+          "intentions": 8,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 8,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 2,
+            "GR3": 3,
+            "GR4": 7,
+            "GR5": 6,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "d74a8382367fc5ef9dec672185377738f80160916628622500fb6950324ebda4",
+          "configurations": [
+            "c47"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_activities",
+            "mod_graphical_guards",
+            "mod_quoted_references",
+            "mod_textual_guards",
+            "mod_textual_vars"
+          ],
+          "ld_units": 56,
+          "intentions": 8,
+          "counts": {
+            "AS1": 5,
+            "AS2": 3,
+            "AS3": 8,
+            "AS4": 2,
+            "GR1": 2,
+            "GR2": 2,
+            "GR3": 3,
+            "GR4": 7,
+            "GR5": 6,
+            "TX1": 2,
+            "TX2": 2,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 5,
+            "TX6": 3,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "statemachine_no_unique": {
+      "relevant_modules": [
+        "Base",
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_identifier_names",
+        "mod_textual_states"
+      ],
+      "distinct_products": [
+        {
+          "signature": "dcc969644304ad573e942798e28a16aa7bcd8250f78a81007efa6866da0d1a6b",
+          "configurations": [
+            "c24"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 19,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 0,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5ac693cd8f191375173775988335a113544b8619fbcb914a2211e6f413380888",
+          "configurations": [
+            "c26"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 0,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9f5b41d8af5c71e0361c31760ba9dea47928baa3dd2d9108cbc4405547575a27",
+          "configurations": [
+            "c30"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 20,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a936c52633a17e0b494d3a48696c24faec2139d307c16b2bd1b485ca95eda01f",
+          "configurations": [
+            "c32"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "statemachine_nested": {
+      "relevant_modules": [
+        "Base",
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "distinct_products": [
+        {
+          "signature": "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0",
+          "configurations": [
+            "c3",
+            "c10"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 24,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556",
+          "configurations": [
+            "c17"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc",
+          "configurations": [
+            "c18"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d",
+          "configurations": [
+            "c22",
+            "c23"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 20,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434",
+          "configurations": [
+            "c24"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800",
+          "configurations": [
+            "c25"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe",
+          "configurations": [
+            "c26"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 35,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61",
+          "configurations": [
+            "c27",
+            "c28"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 21,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00",
+          "configurations": [
+            "c33",
+            "c37"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5",
+          "configurations": [
+            "c40"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c",
+          "configurations": [
+            "c41"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2",
+          "configurations": [
+            "c44"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215",
+          "configurations": [
+            "c45"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    },
+    "statemachine_guarded": {
+      "relevant_modules": [
+        "Base",
+        "mod_domain_guards",
+        "mod_graphical_guarded_transitions",
+        "mod_graphical_states",
+        "mod_graphical_transitions",
+        "mod_identifier_names",
+        "mod_quoted_references",
+        "mod_textual_states",
+        "mod_textual_transitions"
+      ],
+      "distinct_products": [
+        {
+          "signature": "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0",
+          "configurations": [
+            "c5"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 24,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00",
+          "configurations": [
+            "c9"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a6e8f0a10382a980a1fb7538d8887259aa0296b7571d9a7e88c1f1b820f925b0",
+          "configurations": [
+            "c11"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 0,
+            "GR2": 0,
+            "GR3": 0,
+            "GR4": 0,
+            "GR5": 0,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556",
+          "configurations": [
+            "c28"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 25,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc",
+          "configurations": [
+            "c29"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5",
+          "configurations": [
+            "c31"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c",
+          "configurations": [
+            "c33"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ab92df0f43edc6969fb93c49a043759352fec6cf5a8ad6975fa196034af238cb",
+          "configurations": [
+            "c34"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "2a4d1dbb84afe5cccee0bd5e643e8883a5cc7a3dab9d59c1a8bb385e5427a5c7",
+          "configurations": [
+            "c35"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 0,
+            "GR3": 1,
+            "GR4": 3,
+            "GR5": 1,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d",
+          "configurations": [
+            "c48"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions"
+          ],
+          "ld_units": 20,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434",
+          "configurations": [
+            "c50"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_textual_states"
+          ],
+          "ld_units": 26,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800",
+          "configurations": [
+            "c52"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe",
+          "configurations": [
+            "c53"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 35,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61",
+          "configurations": [
+            "c54"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names"
+          ],
+          "ld_units": 21,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2",
+          "configurations": [
+            "c55"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f",
+          "configurations": [
+            "c56"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 27,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215",
+          "configurations": [
+            "c57"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "ff167111513e4e4dd22842bdee58ed892fa7d9074391ee82b20c5e636d920028",
+          "configurations": [
+            "c58"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 31,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8cdb21197b9778344cc33b48f0e5ba552c53c8abc25657d5107715cfdcb3c674",
+          "configurations": [
+            "c59"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_graphical_states",
+            "mod_graphical_transitions",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 36,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 1,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 1,
+            "GR4": 5,
+            "GR5": 3,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "9cebf8c63626a87d2458f1a8c2584dde2e2930068d630159e9a66eb60276e82c",
+          "configurations": [
+            "c84"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states"
+          ],
+          "ld_units": 23,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b782e3079eb6a3c8072e8c986be66680677a626a97ea407880379d2e7f07c818",
+          "configurations": [
+            "c86"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_textual_states"
+          ],
+          "ld_units": 29,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "f8aa3cfc17f4ef7ba8adc4d2113b91443f6f6628d249633bdf977547108b9650",
+          "configurations": [
+            "c88"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 33,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "be0e644468e9c95efb5e26985e753d85f36dee6c9f3e8a9c0dcf9f561755878e",
+          "configurations": [
+            "c89"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 38,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 1,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "b4ea378689172554ee5674237b895f6ed3f62587996ed95081ef854bec3a11aa",
+          "configurations": [
+            "c90"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names"
+          ],
+          "ld_units": 24,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 0,
+            "TX2": 0,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 0,
+            "TX6": 0,
+            "IN1": 0,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "8827b2914d81484bf6e8abb7972e07c165152893d2bcb4a0334931b1871dfb2d",
+          "configurations": [
+            "c91"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 34,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "1f05ac0a5a73fdb8c2a0c08f85f64128984ccbf56fdf5f54a5e16ba0faad2e6c",
+          "configurations": [
+            "c92"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states"
+          ],
+          "ld_units": 30,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 1,
+            "TX3": 0,
+            "TX4": 0,
+            "TX5": 1,
+            "TX6": 2,
+            "IN1": 1,
+            "IN2": 0,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a2c8212d420fbb91ce0efb92c0da8a1b9d5e4e8dac78f554cbc3ef749060272b",
+          "configurations": [
+            "c93"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 39,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a14327a4e3e8e1e1af10e185169de9bc6f995e15577fe1b22799bb93fc9b3ffe",
+          "configurations": [
+            "c94"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 34,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 1,
+            "TX2": 0,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 3,
+            "TX6": 1,
+            "IN1": 1,
+            "IN2": 2,
+            "IN3": 0
+          }
+        },
+        {
+          "signature": "a16a06f7221069258d3f86cfc81bc8c90bcb464833d199340cf706cb36996142",
+          "configurations": [
+            "c95"
+          ],
+          "active_modules": [
+            "Base",
+            "mod_domain_guards",
+            "mod_graphical_guarded_transitions",
+            "mod_graphical_states",
+            "mod_identifier_names",
+            "mod_quoted_references",
+            "mod_textual_states",
+            "mod_textual_transitions"
+          ],
+          "ld_units": 39,
+          "intentions": 6,
+          "counts": {
+            "AS1": 3,
+            "AS2": 2,
+            "AS3": 4,
+            "AS4": 2,
+            "GR1": 1,
+            "GR2": 1,
+            "GR3": 2,
+            "GR4": 5,
+            "GR5": 4,
+            "TX1": 2,
+            "TX2": 1,
+            "TX3": 2,
+            "TX4": 0,
+            "TX5": 4,
+            "TX6": 2,
+            "IN1": 2,
+            "IN2": 2,
+            "IN3": 0
+          }
+        }
+      ],
+      "cross_check_mismatches": []
+    }
+  }
+}

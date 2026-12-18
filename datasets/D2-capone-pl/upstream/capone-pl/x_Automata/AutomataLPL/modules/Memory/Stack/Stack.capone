@@ -1,0 +1,8 @@
+Module Stack {
+	extends.optional Memory
+	metamodel 'modules/Memory/Stack/Stack.ecore'
+	rules 'modules/Memory/Stack/Stack.henshin' {
+		stack_move extends Automata.move,
+		stack_accept extends Automata.accept
+	}
+}

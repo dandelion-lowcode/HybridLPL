@@ -1,0 +1,18 @@
+{
+  "family": "guarded_workflows",
+  "configuration_id": "cfg_f3f46e79",
+  "product_digest": "a6c390d91cfde9b480fe74f1e5d76810d13aecb3f1f029e7e0fbb23ade571573",
+  "site": "Guard.varRef#1",
+  "production": "Guard",
+  "reference": "Guard.varRef",
+  "binding": "sb_mod_guard_text_Guard.varRef#1",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/guarded_workflows/cfg_f3f46e79/1.0",
+  "context_path": "4",
+  "target_path": "2",
+  "claimed_kind": "lexical",
+  "constructed_object_count": 5,
+  "constructed_bound": 6
+}

@@ -1,0 +1,7 @@
+# Build outputs (sources in src/; print/print.pdf is kept)
+print/*
+!print/print.pdf
+web/
+src/web.paux
+plastex.log
+web_build.log

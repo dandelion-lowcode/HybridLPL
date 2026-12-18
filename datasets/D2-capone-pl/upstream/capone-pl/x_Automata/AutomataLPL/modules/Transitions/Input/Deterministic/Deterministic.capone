@@ -1,0 +1,4 @@
+Module Deterministic {
+	extends.optional Input
+	metamodel 'modules/Transitions/Input/Deterministic/Deterministic.ecore'
+}

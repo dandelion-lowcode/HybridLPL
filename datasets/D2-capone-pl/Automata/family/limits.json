@@ -1,0 +1,102 @@
+[
+ {
+  "class": "Transition",
+  "feature": "from",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "to",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "stackCheck",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "input",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "output",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": "from",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": "to",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": "stackCheck",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": "input",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": "output",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Automaton",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Automaton",
+  "feature": "acceptanceCondition",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Alphabet",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Transition",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "State",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "InputElement",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "InputElement",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "LambdaTransition",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "OutputElement",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "OutputElement",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ }
+]

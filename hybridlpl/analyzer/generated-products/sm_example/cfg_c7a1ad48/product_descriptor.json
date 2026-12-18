@@ -1,0 +1,222 @@
+{
+  "id": "drv_statemachine_cfg_c7a1ad48",
+  "outcome": "COMPATIBLE",
+  "runnable": true,
+  "ecore_nsuri": "https://hlpl.org/products/statemachine/cfg_c7a1ad48/1.0",
+  "session_class": "StateMachine",
+  "classes": [
+    {
+      "name": "StateMachine",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "states",
+          "target": "State",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "transitions",
+          "target": "Transition",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "State",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Transition",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "source",
+          "target": "State",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        },
+        {
+          "name": "target",
+          "target": "State",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    }
+  ],
+  "graphical": {
+    "mappings": [],
+    "tools": []
+  },
+  "textual": {
+    "rules": [
+      {
+        "id": "prod_tf_mod_textual_states_mod_textual_states_State",
+        "name": "State",
+        "constructs_class": "State",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "state"
+          },
+          {
+            "kind": "assignment",
+            "feature": "name",
+            "terminals": [
+              "ID",
+              "STRING"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prod_tf_mod_textual_transitions_mod_textual_transitions_Transition",
+        "name": "Transition",
+        "constructs_class": "Transition",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "transition"
+          },
+          {
+            "kind": "cross_ref",
+            "site_id": "Transition.source#1",
+            "feature": "source",
+            "target_class": "State",
+            "ref_terminal": "STRING"
+          },
+          {
+            "kind": "keyword",
+            "value": "->"
+          },
+          {
+            "kind": "cross_ref",
+            "site_id": "Transition.target#2",
+            "feature": "target",
+            "target_class": "State",
+            "ref_terminal": "STRING"
+          },
+          {
+            "kind": "keyword",
+            "value": ";"
+          }
+        ]
+      }
+    ],
+    "terminals": [
+      {
+        "name": "WS",
+        "pattern": "/\\s+/",
+        "hidden": true
+      },
+      {
+        "name": "SL_COMMENT",
+        "pattern": "/\\/\\/[^\\n\\r]*/",
+        "hidden": true
+      },
+      {
+        "name": "ID",
+        "pattern": "/[_a-zA-Z][\\w_]*/",
+        "hidden": false
+      },
+      {
+        "name": "STRING",
+        "pattern": "/\"(\\\\.|[^\"\\\\])*\"/",
+        "hidden": false
+      },
+      {
+        "name": "INT",
+        "pattern": "/[0-9]+/",
+        "hidden": false
+      },
+      {
+        "name": "BOOLEAN",
+        "pattern": "/(true|false)/",
+        "hidden": false
+      }
+    ]
+  },
+  "integration": {
+    "document_types": [
+      {
+        "id": "doc_StateMachine",
+        "is_top_level": false,
+        "is_session_document": true,
+        "semantic_type": "StateMachine",
+        "owner_type": "StateMachine",
+        "containment": "states",
+        "containment_feature": "states,transitions",
+        "entry_productions": [
+          "State",
+          "Transition"
+        ],
+        "entry_production": "State"
+      }
+    ],
+    "scopes": [
+      {
+        "id": "sb_mod_textual_transitions_Transition.source#1",
+        "site_id": "Transition.source#1",
+        "feature": "source",
+        "source_class": "Transition",
+        "target_class": "State",
+        "naming_attribute": "name",
+        "scope_kind": "GLOBAL"
+      },
+      {
+        "id": "sb_mod_textual_transitions_Transition.target#2",
+        "site_id": "Transition.target#2",
+        "feature": "target",
+        "source_class": "Transition",
+        "target_class": "State",
+        "naming_attribute": "name",
+        "scope_kind": "GLOBAL"
+      }
+    ],
+    "constraints": [
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "State"
+      }
+    ]
+  },
+  "document_types": [
+    {
+      "id": "doc_StateMachine",
+      "is_top_level": false,
+      "is_session_document": true,
+      "semantic_type": "StateMachine",
+      "owner_type": "StateMachine",
+      "containment": "states",
+      "containment_feature": "states,transitions",
+      "entry_productions": [
+        "State",
+        "Transition"
+      ],
+      "entry_production": "State"
+    }
+  ]
+}

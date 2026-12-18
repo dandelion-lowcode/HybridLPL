@@ -1,0 +1,19 @@
+{
+  "id": "cfg_a7d33892",
+  "family_id": "statemachine_hier",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "Domain": true,
+    "Graphical": false,
+    "GraphicalStates": false,
+    "GraphicalTransitions": false,
+    "IdentifierNames": true,
+    "Notation": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "Textual": true,
+    "TextualStates": true,
+    "TextualTransitions": true,
+    "UnrestrictedNames": false
+  }
+}

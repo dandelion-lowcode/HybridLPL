@@ -1,0 +1,8338 @@
+{
+ "key": "merlin-examples/ComponentLang",
+ "source": "merlin-examples",
+ "sid": "D3",
+ "label": "ComponentLang",
+ "display": "ComponentLang",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 7,
+ "classes": 12,
+ "symbolic_seconds": 0.18,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": true,
+  "COMPATIBLE": false
+ },
+ "export_seconds": 0.07,
+ "clauses": {
+  "total": 2,
+  "by_origin": {
+   "source_only": 1,
+   "port_only": 1
+  },
+  "items": {
+   "source_only": [
+    "Encryption | JavaExpression | StructuredTextBehaviour"
+   ],
+   "port_only": [
+    "TextualCore"
+   ]
+  },
+  "by_cause": {
+   "limit": 2,
+   "port": 0,
+   "source": 0,
+   "none": 0
+  },
+  "items_by_cause": {
+   "limit": [
+    "Encryption | JavaExpression | StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "port": [],
+   "source": [],
+   "none": []
+  }
+ },
+ "valid_configurations": 240,
+ "evaluated_configurations": 240,
+ "module_sets": 240,
+ "ill_formed": 0,
+ "well_formed": 240,
+ "exact": 30,
+ "exact_outside_reasons": {
+  "schema not realizable: class 'EncryptedPort' uses inheritance": 120,
+  "schema not realizable: class 'Behaviour' is not concrete": 90
+ },
+ "outcomes": {
+  "INCOMPATIBLE": 72,
+  "UNDETERMINED": 168
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 72,
+  "UNDETERMINED": 168
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage": 48,
+  "addressability": 24,
+  "none": 168
+ },
+ "addressability_kinds": {
+  "lexical": 6,
+  "missing_name": 24
+ },
+ "addressability_kinds_undetermined": {
+  "lexical": 42,
+  "missing_name": 168
+ },
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "txt_Base"
+   ],
+   "findings": [
+    "site 'Arquitecture.connectors#3': site 'Arquitecture.connectors#3' accepts 'ID' but 'Connector.name' admits 'STRING'",
+    "site 'Arquitecture.connectors#4': site 'Arquitecture.connectors#4' accepts 'ID' but 'Connector.name' admits 'STRING'"
+   ]
+  },
+  "missing_name": {
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "txt_Base"
+   ],
+   "findings": [
+    "site 'Arquitecture.components#1': naming presence not forced for 'Component.name'; missing global uniqueness on 'Component.name'; site 'Arquitecture.components#1' accepts 'ID' but 'Component.name' admits 'STRING'",
+    "site 'Arquitecture.components#2': naming presence not forced for 'Component.name'; missing global uniqueness on 'Component.name'; site 'Arquitecture.components#2' accepts 'ID' but 'Component.name' admits 'STRING'",
+    "site 'Connector.from#5': naming presence not forced for 'Port.name'; missing global uniqueness on 'Port.name'; site 'Connector.from#5' accepts 'ID' but 'Port.name' admits 'STRING'",
+    "site 'Connector.to#6': naming presence not forced for 'Port.name'; missing global uniqueness on 'Port.name'; site 'Connector.to#6' accepts 'ID' but 'Port.name' admits 'STRING'"
+   ]
+  },
+  "undetermined_lexical": {
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "findings": [
+    "site 'Arquitecture.connectors#3': site 'Arquitecture.connectors#3' accepts 'ID' but 'Connector.name' admits 'STRING'",
+    "site 'Arquitecture.connectors#4': site 'Arquitecture.connectors#4' accepts 'ID' but 'Connector.name' admits 'STRING'"
+   ]
+  },
+  "undetermined_missing_name": {
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "findings": [
+    "site 'Arquitecture.components#1': naming presence not forced for 'Component.name'; missing global uniqueness on 'Component.name'; site 'Arquitecture.components#1' accepts 'ID' but 'Component.name' admits 'STRING'",
+    "site 'Arquitecture.components#2': naming presence not forced for 'Component.name'; missing global uniqueness on 'Component.name'; site 'Arquitecture.components#2' accepts 'ID' but 'Component.name' admits 'STRING'",
+    "site 'Connector.from#5': naming presence not forced for 'Port.name'; missing global uniqueness on 'Port.name'; site 'Connector.from#5' accepts 'ID' but 'Port.name' admits 'STRING'",
+    "site 'Connector.to#6': naming presence not forced for 'Port.name'; missing global uniqueness on 'Port.name'; site 'Connector.to#6' accepts 'ID' but 'Port.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 0,
+  "distinct_compatible": 0,
+  "domain": {
+   "source_configurations": 24,
+   "module_sets": 24,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 24,
+   "modular": 38,
+   "separate": 652,
+   "reduction": 0.9417
+  },
+  "notation": {
+   "modular": 0,
+   "separate": 0,
+   "reduction": null
+  },
+  "total": {
+   "modular_units": 0,
+   "overhead": 54,
+   "overhead_breakdown": {
+    "VO1": 12,
+    "VO2": 2,
+    "VO3": 26,
+    "VO4": 0,
+    "VO5": 11,
+    "VO6": 3
+   },
+   "modular_intentions": 24,
+   "modular": 78,
+   "separate_units": 0,
+   "separate_intentions": 0,
+   "separate": 0,
+   "reduction": null
+  },
+  "all_valid": {
+   "modular": 290,
+   "separate": 30080
+  },
+  "shared": {
+   "units_shared": 0,
+   "units_authored": 212,
+   "share": 0.0
+  },
+  "editors": {
+   "products": 0,
+   "generated": 0,
+   "within_runtime_limits": 0,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [],
+  "categories_modular": {
+   "AS1": 0,
+   "AS2": 0,
+   "AS3": 0,
+   "AS4": 0,
+   "GR1": 0,
+   "GR2": 0,
+   "GR3": 0,
+   "GR4": 0,
+   "GR5": 0,
+   "TX1": 0,
+   "TX2": 0,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 0,
+   "TX6": 0,
+   "IN1": 0,
+   "IN2": 0,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 0,
+   "AS2": 0,
+   "AS3": 0,
+   "AS4": 0,
+   "GR1": 0,
+   "GR2": 0,
+   "GR3": 0,
+   "GR4": 0,
+   "GR5": 0,
+   "TX1": 0,
+   "TX2": 0,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 0,
+   "TX6": 0,
+   "IN1": 0,
+   "IN2": 0,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {},
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "gra_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "ids_Base",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "ids_Base",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "ids_Base",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Encryption",
+    "m_Replication",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 48,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 49,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 50,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 51,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 52,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 53,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 54,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 55,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 56,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 57,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 58,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 59,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 60,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 61,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 62,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 63,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 64,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 65,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 66,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 67,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 68,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 69,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 70,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 71,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 72,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 73,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 74,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 75,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 76,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 77,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 78,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 79,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 80,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 81,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 82,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 83,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 84,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 85,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 86,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 87,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 88,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 89,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 90,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 91,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 92,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 93,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 94,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 95,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 96,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 97,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 98,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 99,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 100,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 101,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 102,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 103,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 104,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 105,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 106,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 107,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 108,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 109,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 110,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 111,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 112,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 113,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 114,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 115,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 116,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 117,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 118,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 119,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 120,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 121,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 122,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 123,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 124,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 125,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 126,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 127,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 128,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 129,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 130,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 131,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 132,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 133,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 134,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 135,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 136,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 137,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 138,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 139,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 140,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 141,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 142,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 143,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 144,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 145,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 146,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 147,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 148,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 149,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 150,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 151,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 152,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 153,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 154,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 155,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 156,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 157,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 158,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 159,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_Replication",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_Replication",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_Replication",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "Replication",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 160,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 161,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "ids_Base",
+    "m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 162,
+   "modules": [
+    "Base",
+    "m_Autoconnect",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 163,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Autoconnect",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 164,
+   "modules": [
+    "Base",
+    "m_Autoconnect",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 165,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Autoconnect",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 166,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "m_Autoconnect",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port",
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 167,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "ids_Base",
+    "m_Autoconnect",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 168,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "m_Autoconnect",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 169,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "ids_Base",
+    "m_Autoconnect",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 170,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 171,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 172,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 173,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 174,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 175,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 176,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 177,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 178,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 179,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "ids_Base",
+    "int_m_Encryption",
+    "m_Autoconnect",
+    "m_Encryption",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 180,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 181,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 182,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 183,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 184,
+   "modules": [
+    "Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 185,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 186,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 187,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 188,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 189,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 190,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 191,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 192,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 193,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 194,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 195,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 196,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 197,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 198,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 199,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 200,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 201,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 202,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 203,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 204,
+   "modules": [
+    "Base",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 205,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 206,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 207,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 208,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 209,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 210,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 211,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 212,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 213,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 214,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 215,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 216,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 217,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 218,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 219,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "int_m_Encryption",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 220,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 221,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 222,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 223,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 224,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 225,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 226,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 227,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 228,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 229,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 230,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 231,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 232,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 233,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 234,
+   "modules": [
+    "Base",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 235,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 236,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 237,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 238,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 239,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Autoconnect",
+    "gra_m_Encryption",
+    "gra_m_InputOutputAutomata",
+    "gra_m_StructuredTextBehaviour",
+    "ids_Base",
+    "ids_m_InputOutputAutomata",
+    "int_m_Encryption",
+    "int_m_InputOutputAutomata",
+    "int_m_StructuredTextBehaviour",
+    "m_Autoconnect",
+    "m_ComponentBehaviour",
+    "m_Encryption",
+    "m_InputOutputAutomata",
+    "m_JavaExpression",
+    "m_StructuredTextBehaviour",
+    "quo_Base",
+    "quo_m_InputOutputAutomata",
+    "txt_Base",
+    "txt_m_Autoconnect",
+    "txt_m_Encryption",
+    "txt_m_InputOutputAutomata",
+    "txt_m_StructuredTextBehaviour"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Autoconnect",
+    "BaseADL",
+    "ComponentBehaviour",
+    "Encryption",
+    "GraphicalCore",
+    "IdentifierNames",
+    "InputOutputAutomata",
+    "JavaExpression",
+    "Notation",
+    "QuotedReferences",
+    "StructuredTextBehaviour",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  }
+ ],
+ "seconds": 9.4
+}

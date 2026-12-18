@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="catalogue_m_Image2D" nsURI="http://catalogue/PL/m_Image2D" nsPrefix="cpl_m_Image2D">
+  <eClassifiers xsi:type="ecore:EClass" name="Image2D">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" iD="true" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ProductExt_Image2D">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="image2d" ordered="false" upperBound="-1" eType="#//Image2D" />
+  </eClassifiers>
+</ecore:EPackage>

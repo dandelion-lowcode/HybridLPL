@@ -1,0 +1,12 @@
+{
+  "sm_example": "Running example",
+  "statemachine_hier": "State machines",
+  "statemachine": "State machines (flat)",
+  "statemachine_extended": "Extended state machines",
+  "statemachine_nested": "Nested state machines",
+  "statemachine_guarded": "Guarded state machines",
+  "statemachine_no_unique": "State machines (non-unique)",
+  "project_workloads": "Project workloads",
+  "guarded_workflows": "Guarded workflows",
+  "guarded_workflows_modular": "Modular guarded workflows"
+}

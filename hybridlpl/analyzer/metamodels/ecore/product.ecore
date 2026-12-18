@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="product" nsURI="https://hlpl.org/ecore/product/1.0" nsPrefix="prd" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EClass" name="DocumentType">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="entryProduction" lowerBound="1">
+      <eType href="textual.ecore#//Production" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="semanticType" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="ownerType" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="containment" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isTopLevel" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="bindings" upperBound="-1">
+      <eType href="integration.ecore#//Attachment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="DerivedLanguage">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="configuration" lowerBound="1">
+      <eType href="variability.ecore#//FeatureConfiguration" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="productPackage" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EPackage"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="outcome" lowerBound="1">
+      <eType href="analysis.ecore#//OutcomeKind" xsi:type="ecore:EEnum"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="documentTypes" eType="#//DocumentType" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="graphicalFragments" upperBound="-1" containment="true">
+      <eType href="graphical.ecore#//GraphicalFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="grammarFragments" upperBound="-1" containment="true">
+      <eType href="textual.ecore#//GrammarFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="integrationFragments" upperBound="-1" containment="true">
+      <eType href="integration.ecore#//IntegrationFragment" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="semanticConstraints" upperBound="-1" containment="true">
+      <eType href="constraints.ecore#//SemanticConstraint" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="intentions" upperBound="-1" containment="true">
+      <eType href="constraints.ecore#//DesignIntention" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="appliedRefinements" upperBound="-1" containment="true">
+      <eType href="family.ecore#//Refinement" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="diagnostics" upperBound="-1" containment="true">
+      <eType href="analysis.ecore#//Diagnostic" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="traces" upperBound="-1" containment="true">
+      <eType href="lifted.ecore#//TraceLink" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="capabilities" containment="true">
+      <eType href="capabilities.ecore#//CapabilityModel" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@/*": [
+        "../*"
+      ],
+      "@workbench/*": [
+        "./*"
+      ],
+      "@runtime/*": [
+        "./runtime/*"
+      ]
+    },
+    "strict": true,
+    "types": [
+      "bun"
+    ],
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "jsx": "react-jsx"
+  },
+  "exclude": ["node_modules", "offline", "runtime/offline/.build"]
+}

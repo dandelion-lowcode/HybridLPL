@@ -1,0 +1,7 @@
+Module Inhibitor {
+	metamodel 'modules/Arcs/Inhibitor/Inhibitor.ecore'
+	extends.optional Arcs
+	rules 'modules/Arcs/Inhibitor/InhibitorSim.henshin' {
+		Inhibitor_enable extends PetriNets.enable
+	}
+}

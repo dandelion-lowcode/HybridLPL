@@ -1,0 +1,30 @@
+% Print version of the blueprint: the proofs document of the paper.
+% Build: latexmk (see latexmkrc); output in ../print/print.pdf.
+% The preamble keeps the font lines of jot.cls; leanblueprint commands print nothing.
+\documentclass{article}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[english]{babel}
+\RequirePackage{amsmath,amsfonts,amssymb}
+\RequirePackage{mathpazo}
+\RequirePackage[scaled]{helvet}
+\RequirePackage{times}
+\RequirePackage[T1]{fontenc}
+\usepackage{amsthm}
+\usepackage{enumitem}
+
+% Bold theorem headers including the note, as in the paper.
+\newtheoremstyle{hpltheorem}{\topsep}{\topsep}{\normalfont}{}{\bfseries}{.}{ }{\thmname{#1}\thmnumber{ #2}\thmnote{ (#3)}}
+\theoremstyle{hpltheorem}
+
+\input{macros/common}
+\input{macros/print}
+\newtheorem{remark}{Remark}% used for the Lean form of Lemma 1
+
+\title{Proofs for ``Family-Based Compatibility Analysis\\of Product Lines for\\Hybrid Modeling Languages''}
+\author{Francisco Martínez-Lasaca\thanks{This document has been produced by an LLM but reviewed by the author.}}
+\date{}
+
+\begin{document}
+\maketitle
+\input{content}
+\end{document}

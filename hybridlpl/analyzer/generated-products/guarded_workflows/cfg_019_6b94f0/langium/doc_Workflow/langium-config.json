@@ -1,0 +1,13 @@
+{
+  "projectName": "hlpl_doc_Workflow",
+  "languages": [
+    {
+      "id": "doc_Workflow",
+      "grammar": "doc_Workflow.langium",
+      "fileExtensions": [
+        ".doc_Workflow"
+      ]
+    }
+  ],
+  "out": "generated"
+}

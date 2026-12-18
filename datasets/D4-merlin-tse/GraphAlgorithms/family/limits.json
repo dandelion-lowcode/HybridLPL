@@ -1,0 +1,42 @@
+[
+ {
+  "class": "Edge",
+  "feature": "src",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Edge",
+  "feature": "tar",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Edge",
+  "feature": "ends",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Graph",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Edge",
+  "feature": "weight",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Edge",
+  "feature": "src",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Edge",
+  "feature": "tar",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Edge",
+  "feature": "ends",
+  "kind": "too_many_extensions"
+ }
+]

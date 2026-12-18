@@ -1,0 +1,264 @@
+{
+  "family_id": "project_workloads",
+  "derivation_method": "direct_symbolic_z3",
+  "active_obligations_count": 13,
+  "has_compatible": true,
+  "has_incompatible": true,
+  "has_unsupported": false,
+  "has_undetermined": false,
+  "derived_constraints": [
+    {
+      "uvl_constraint": "GraphicalPeopleTasks | TextualPeopleTasks",
+      "excluded_cube": "!GraphicalPeopleTasks & !TextualPeopleTasks",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GraphicalEfforts | TextualEfforts",
+      "excluded_cube": "!GraphicalEfforts & !TextualEfforts",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "!TextualEfforts | IdentifierNames | QuotedReferences",
+      "excluded_cube": "!IdentifierNames & !QuotedReferences & TextualEfforts",
+      "kind": "symbolic_prime_implicant"
+    }
+  ],
+  "obligations_provenance": [
+    {
+      "id": "cov_display_Person_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Person"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Person' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Person_base",
+      "category": "construction_adequacy",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Person"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Person' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Person_name_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Person.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Person.name' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "cov_display_Task_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Task"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Task' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Task_base",
+      "category": "construction_adequacy",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Task"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Task' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Task_name_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalPeopleTasks, TextualPeopleTasks)",
+      "provenance": {
+        "originating_elements": [
+          "Task.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Task.name' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "cov_display_Effort_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalEfforts, TextualEfforts)",
+      "provenance": {
+        "originating_elements": [
+          "Effort"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Effort' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Effort_base",
+      "category": "construction_adequacy",
+      "formula": "Or(TextualEfforts,\n   And(GraphicalEfforts, GraphicalPeopleTasks))",
+      "provenance": {
+        "originating_elements": [
+          "Effort"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Effort' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Effort_months_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalEfforts, TextualEfforts)",
+      "provenance": {
+        "originating_elements": [
+          "Effort.months"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Effort.months' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "addr_construct_Effort_person_name",
+      "category": "addressability",
+      "formula": "Or(Not(TextualEfforts),\n   TextualPeopleTasks,\n   And(GraphicalPeopleTasks, Not(IdentifierNames)),\n   And(GraphicalPeopleTasks, IdentifierNames),\n   And(TextualPeopleTasks, IdentifierNames),\n   And(TextualPeopleTasks, Not(IdentifierNames)))",
+      "provenance": {
+        "originating_elements": [
+          "Person.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True,\n        True,\n        And(TextualEfforts, True, TextualEfforts)),\n    TextualEfforts)"
+        ],
+        "property": "target_constructibility",
+        "explanation": "Target 'Person.name' must have at least one construction mechanism"
+      }
+    },
+    {
+      "id": "addr_site_Effort_person",
+      "category": "addressability",
+      "formula": "Or(Not(TextualEfforts),\n   And(Or(Not(Or(And(GraphicalPeopleTasks,\n                     Not(IdentifierNames)),\n                 And(TextualPeopleTasks,\n                     Not(IdentifierNames)))),\n          And(TextualEfforts, QuotedReferences)),\n       Or(And(TextualEfforts, QuotedReferences),\n          And(TextualEfforts, Not(QuotedReferences)),\n          Not(Or(TextualPeopleTasks,\n                 And(GraphicalPeopleTasks, IdentifierNames),\n                 And(TextualPeopleTasks, IdentifierNames))))))",
+      "provenance": {
+        "originating_elements": [
+          "Effort.person",
+          "Person.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True,\n    TextualEfforts,\n    And(TextualEfforts, True, TextualEfforts))"
+        ],
+        "property": "per_site_lexical_addressability",
+        "explanation": "Reference site 'Effort.person' must lexically accept all admissible names of 'Person.name'"
+      }
+    },
+    {
+      "id": "addr_construct_Effort_task_name",
+      "category": "addressability",
+      "formula": "Or(Not(TextualEfforts),\n   TextualPeopleTasks,\n   And(GraphicalPeopleTasks, Not(IdentifierNames)),\n   And(GraphicalPeopleTasks, IdentifierNames),\n   And(TextualPeopleTasks, IdentifierNames),\n   And(TextualPeopleTasks, Not(IdentifierNames)))",
+      "provenance": {
+        "originating_elements": [
+          "Task.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True,\n        True,\n        And(TextualEfforts, True, TextualEfforts)),\n    TextualEfforts)"
+        ],
+        "property": "target_constructibility",
+        "explanation": "Target 'Task.name' must have at least one construction mechanism"
+      }
+    },
+    {
+      "id": "addr_site_Effort_task",
+      "category": "addressability",
+      "formula": "Or(Not(TextualEfforts),\n   And(Or(Not(Or(And(GraphicalPeopleTasks,\n                     Not(IdentifierNames)),\n                 And(TextualPeopleTasks,\n                     Not(IdentifierNames)))),\n          And(TextualEfforts, QuotedReferences)),\n       Or(And(TextualEfforts, QuotedReferences),\n          And(TextualEfforts, Not(QuotedReferences)),\n          Not(Or(TextualPeopleTasks,\n                 And(GraphicalPeopleTasks, IdentifierNames),\n                 And(TextualPeopleTasks, IdentifierNames))))))",
+      "provenance": {
+        "originating_elements": [
+          "Effort.task",
+          "Task.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True,\n    TextualEfforts,\n    And(TextualEfforts, True, TextualEfforts))"
+        ],
+        "property": "per_site_lexical_addressability",
+        "explanation": "Reference site 'Effort.task' must lexically accept all admissible names of 'Task.name'"
+      }
+    }
+  ]
+}

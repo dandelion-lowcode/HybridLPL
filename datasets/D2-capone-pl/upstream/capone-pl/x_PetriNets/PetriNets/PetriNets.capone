@@ -1,0 +1,9 @@
+top Module PetriNets {
+	metamodel 'PetriNets.ecore'
+	rules 'PetriNetSim.henshin' {
+		enable, firing_start, marking_remove,
+		removing_start, removing, erase_remove_markers,
+		removing_ends, marking_add, adding_start, adding,
+		erase_add_markers, firing_ends
+	}
+}

@@ -1,0 +1,6 @@
+name = "hybrid_pl"
+version = "0.1.0"
+defaultTargets = ["HybridPLCore"]
+
+[[lean_lib]]
+name = "HybridPLCore"

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="crom_l1_m_RelationshipConstraints" nsURI="http://crom_l1/1.0/m_RelationshipConstraints" nsPrefix="crom_l1_m_RelationshipConstraints">
+  <eClassifiers xsi:type="ecore:EClass" name="RelationshipConstraint" eSuperTypes="ext_m_c3.ecore#//Constraint" />
+</ecore:EPackage>

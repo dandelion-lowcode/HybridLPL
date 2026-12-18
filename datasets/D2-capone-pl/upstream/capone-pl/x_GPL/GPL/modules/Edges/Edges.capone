@@ -1,0 +1,4 @@
+Module Edges {
+	metamodel 'modules/Edges/Edges.ecore'
+	extends.mandatory Graph
+}

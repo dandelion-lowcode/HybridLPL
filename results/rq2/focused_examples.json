@@ -1,0 +1,337 @@
+[
+  {
+    "case": "coverage only: guard initialized by a constant, not displayed",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "constant initializers recorded as initialized attributes"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "repair: guard displayed",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "constant initializers recorded as initialized attributes"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "constructor omits mandatory name, no default",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "constructor omits mandatory name, declared default",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "identifier references, name without default",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "identifier references, defaulted naming attribute",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "omission",
+        "size": 3,
+        "bound": 4
+      },
+      {
+        "kind": "omission",
+        "size": 3,
+        "bound": 4
+      }
+    ]
+  },
+  {
+    "case": "explicit attribute intention, attribute not represented",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "explicit attribute intention, attribute represented",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "reference to a state machine named without a key",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "collision",
+        "size": 4,
+        "bound": 4
+      }
+    ]
+  },
+  {
+    "case": "reference to a state machine named by a key",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "reference to a state machine, optional key name",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "omission",
+        "size": 3,
+        "bound": 4
+      }
+    ]
+  },
+  {
+    "case": "multi-valued reference, identifier names",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "multi-valued reference, unrestricted names",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "lexical",
+        "size": 3,
+        "bound": 4
+      },
+      {
+        "kind": "lexical",
+        "size": 3,
+        "bound": 4
+      },
+      {
+        "kind": "lexical",
+        "size": 3,
+        "bound": 4
+      }
+    ]
+  },
+  {
+    "case": "opaque (Boolean) attribute alongside the name",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "references named by a Boolean attribute",
+    "prototype": "UNSUPPORTED",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "UNSUPPORTED",
+    "exact": false,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "references named by an integer attribute",
+    "prototype": "UNSUPPORTED",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "UNSUPPORTED",
+    "exact": false,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "nested R > A[*] > B[*], non-key name of B",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "collision",
+        "size": 5,
+        "bound": 5
+      }
+    ]
+  },
+  {
+    "case": "nested R > A[*] > B[*], key name of B",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "chain R.cfg[0..1] Cfg.item[0..1] Item, non-key name",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "collision",
+        "size": 5,
+        "bound": 5
+      }
+    ]
+  },
+  {
+    "case": "chain plus R.items[*] Item, non-key name",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "collision",
+        "size": 5,
+        "bound": 5
+      }
+    ]
+  },
+  {
+    "case": "optional recursion R.top[0..1] State.sub[0..1], non-key name",
+    "prototype": "INCOMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "INCOMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": [
+      {
+        "kind": "collision",
+        "size": 4,
+        "bound": 4
+      }
+    ]
+  },
+  {
+    "case": "optional recursion R.top[0..1] State.sub[0..1], key name",
+    "prototype": "COMPATIBLE",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "COMPATIBLE",
+    "exact": true,
+    "realizable": true,
+    "agree": true,
+    "witnesses": []
+  },
+  {
+    "case": "mandatory cycle A.b[1..1] B.a[1..1], non-key name",
+    "prototype": "UNDETERMINED",
+    "translation_limits": [
+      "unused auxiliary terminals erased"
+    ],
+    "reference": "UNDETERMINED",
+    "exact": false,
+    "realizable": false,
+    "agree": true,
+    "witnesses": []
+  }
+]

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+	<featureModel>
+		<properties/>
+		<struct>
+			<and abstract="true" mandatory="true" name="ECommerceCatalogue">
+				<and name="Categories">
+					<feature name="MultipleClassification"/>
+					<feature name="MultiLevel"/>
+					<feature name="Description"/>
+					<feature name="Thumbnails"/>
+				</and>
+				<and mandatory="true" name="ProductInformation">
+					<or name="AssociatedAssets">
+						<feature name="Image2D"/>
+						<feature name="Image3D"/>
+					</or>
+				</and>
+			</and>
+		</struct>
+		<constraints>
+			<rule>
+				<imp>
+					<var>Thumbnails</var>
+					<var>Image2D</var>
+				</imp>
+			</rule>
+		</constraints>
+		<calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+		<comments/>
+		<featureOrder userDefined="false"/>
+	</featureModel>

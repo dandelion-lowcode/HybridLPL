@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<prd:DerivedLanguage xmlns:xmi="http://www.omg.org/XMI" xmlns:prd="https://hlpl.org/ecore/product/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:var="https://hlpl.org/ecore/variability/1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:gr="https://hlpl.org/ecore/graphical/1.0" xmlns:txt="https://hlpl.org/ecore/textual/1.0" xmlns:cst="https://hlpl.org/ecore/constraints/1.0" id="drv_statemachine_cfg_d6a738de" outcome="INCOMPATIBLE" xmi:version="2.0">
+  <configuration href="configuration.xmi#/" xsi:type="var:FeatureConfiguration"/>
+  <productPackage href="product.ecore#/" xsi:type="ecore:EPackage"/>
+  <traces id="tr_1">
+    <sourceElement href="statemachine.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+    <targetElement href="product.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+  </traces>
+  <traces id="tr_2">
+    <sourceElement href="statemachine.ecore#//State" xsi:type="ecore:EClass"/>
+    <targetElement href="product.ecore#//State" xsi:type="ecore:EClass"/>
+  </traces>
+  <traces id="tr_3">
+    <sourceElement href="statemachine.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+    <targetElement href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+  </traces>
+  <traces id="tr_4">
+    <sourceElement href="statemachine.ecore#//Transition" xsi:type="ecore:EClass"/>
+    <targetElement href="product.ecore#//Transition" xsi:type="ecore:EClass"/>
+  </traces>
+  <traces id="tr_5">
+    <sourceElement href="statemachine.ecore#//StateMachine/states" xsi:type="ecore:EReference"/>
+    <targetElement href="product.ecore#//StateMachine/states" xsi:type="ecore:EReference"/>
+  </traces>
+  <traces id="tr_6">
+    <sourceElement href="statemachine.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+    <targetElement href="product.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+  </traces>
+  <traces id="tr_7">
+    <sourceElement href="statemachine.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+    <targetElement href="product.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+  </traces>
+  <traces id="tr_8">
+    <sourceElement href="statemachine.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+    <targetElement href="product.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+  </traces>
+  <graphicalFragments id="gf_prod_cfg_d6a738de" name="statemachine_cfg_d6a738de">
+    <mappings xsi:type="gr:NodeMapping" isEndpointEligible="true" id="state_node">
+      <labels id="lbl_state_node_name">
+        <attribute href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+      </labels>
+      <domainClass href="product.ecore#//State" xsi:type="ecore:EClass"/>
+      <containment href="product.ecore#//StateMachine/states" xsi:type="ecore:EReference"/>
+    </mappings>
+    <tools xsi:type="gr:CreateNode" id="create_state_node" mapping="//@graphicalFragments.0/@mappings.0">
+      <initializations id="init_state_node_name">
+        <inputBinding id="in_state_node_name" domain="STRING"/>
+        <feature href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+      </initializations>
+    </tools>
+    <tools xsi:type="gr:EditAttribute" id="edit_state_node_name" mapping="//@graphicalFragments.0/@mappings.0">
+      <inputBinding id="edit_in_state_node_name" domain="STRING"/>
+      <attribute href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+    </tools>
+    <tools xsi:type="gr:DeleteTool" id="del_state_node" mapping="//@graphicalFragments.0/@mappings.0"/>
+  </graphicalFragments>
+  <grammarFragments id="tf_prod_cfg_d6a738de" name="statemachine_cfg_d6a738de">
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_WS" name="WS" pattern="/\s+/" hidden="true" isPredefined="true"/>
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_SL_COMMENT" name="SL_COMMENT" pattern="/\/\/[^\n\r]*/" hidden="true" isPredefined="true"/>
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_ID" name="ID" pattern="/[_a-zA-Z][\w_]*/" isPredefined="true"/>
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_STRING" name="STRING" pattern="/&quot;(\\.|[^&quot;\\])*&quot;/" isPredefined="true"/>
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_INT" name="INT" pattern="/[0-9]+/" isPredefined="true"/>
+    <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_BOOLEAN" name="BOOLEAN" pattern="/(true|false)/" isPredefined="true"/>
+    <productions id="prod_tf_mod_textual_transitions_mod_textual_transitions_Transition" name="Transition">
+      <body xsi:type="txt:Sequence" multiplicity="1">
+        <elements xsi:type="txt:Keyword" value="transition" multiplicity="1"/>
+        <elements xsi:type="txt:ReferenceSite" id="Transition.source#1" multiplicity="1" terminal="//@grammarFragments.0/@terminals.2">
+          <feature href="product.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+          <targetType href="product.ecore#//State" xsi:type="ecore:EClass"/>
+        </elements>
+        <elements xsi:type="txt:Keyword" value="-&gt;" multiplicity="1"/>
+        <elements xsi:type="txt:ReferenceSite" id="Transition.target#2" multiplicity="1" terminal="//@grammarFragments.0/@terminals.2">
+          <feature href="product.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+          <targetType href="product.ecore#//State" xsi:type="ecore:EClass"/>
+        </elements>
+        <elements xsi:type="txt:Keyword" value=";" multiplicity="1"/>
+      </body>
+      <semanticType href="product.ecore#//Transition" xsi:type="ecore:EClass"/>
+    </productions>
+  </grammarFragments>
+  <integrationFragments id="itg_prod_cfg_d6a738de">
+    <attachments id="att_mod_textual_transitions_Transition" kind="OWNER" entryProduction="//@grammarFragments.0/@productions.0">
+      <ownerType href="product.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+      <containment href="product.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+    </attachments>
+    <scopes id="sb_mod_textual_transitions_Transition.source#1" site="//@grammarFragments.0/@productions.0/@body/@elements.1">
+      <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_transitions_Transition.source#1"/>
+      <namingAttribute href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+    </scopes>
+    <scopes id="sb_mod_textual_transitions_Transition.target#2" site="//@grammarFragments.0/@productions.0/@body/@elements.3">
+      <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_transitions_Transition.target#2"/>
+      <namingAttribute href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+    </scopes>
+  </integrationFragments>
+  <semanticConstraints xsi:type="cst:UniqueNameConstraint" id="uniq_State_name">
+    <context xsi:type="cst:GlobalSelector" id="gsel_State_name"/>
+    <attribute href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+  </semanticConstraints>
+  <intentions xsi:type="cst:RepresentationRequirement" required="true" id="rep_State_cls">
+    <element href="product.ecore#//State" xsi:type="ecore:EClass"/>
+  </intentions>
+  <intentions xsi:type="cst:RepresentationRequirement" required="true" id="rep_State_name">
+    <element href="product.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+  </intentions>
+  <intentions xsi:type="cst:RepresentationRequirement" required="true" id="rep_Transition_cls">
+    <element href="product.ecore#//Transition" xsi:type="ecore:EClass"/>
+  </intentions>
+  <intentions xsi:type="cst:ConstructionRequirement" mode="AT_LEAST_ONE" id="creq_State">
+    <domainClass href="product.ecore#//State" xsi:type="ecore:EClass"/>
+  </intentions>
+  <intentions xsi:type="cst:ConstructionRequirement" mode="AT_LEAST_ONE" id="creq_Transition">
+    <domainClass href="product.ecore#//Transition" xsi:type="ecore:EClass"/>
+  </intentions>
+  <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Transition_source">
+    <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Transition_source"/>
+    <reference href="product.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+  </intentions>
+  <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Transition_target">
+    <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Transition_target"/>
+    <reference href="product.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+  </intentions>
+  <documentTypes id="doc_StateMachine" entryProduction="//@grammarFragments.0/@productions.0" bindings="//@integrationFragments.0/@attachments.0">
+    <semanticType href="product.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+    <ownerType href="product.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+    <containment href="product.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+  </documentTypes>
+</prd:DerivedLanguage>

@@ -1,0 +1,20 @@
+{
+  "id": "cfg_8d98ceec",
+  "family_id": "statemachine_nested",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "BareReferences": false,
+    "Domain": true,
+    "Graphical": true,
+    "GraphicalStates": true,
+    "GraphicalTransitions": true,
+    "IdentifierNames": true,
+    "Notation": true,
+    "QuotedReferences": false,
+    "References": false,
+    "StateMachine": true,
+    "Textual": true,
+    "TextualStates": false,
+    "TextualTransitions": false
+  }
+}

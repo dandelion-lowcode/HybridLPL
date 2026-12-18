@@ -1,0 +1,7 @@
+Module Undirected {
+	metamodel 'modules/Edges/Undirected/Undirected_Graph.ecore'
+	extends.alternative Edges
+	rules 'modules/Edges/Undirected/Undirected_BTTraversal.henshin' {
+		Undirected_next extends Graph.next
+	}
+}

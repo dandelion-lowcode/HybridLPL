@@ -1,0 +1,53 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    name: Analyzer and evaluation tests (Python)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - uses: oven-sh/setup-bun@v2
+      - name: Install
+        run: |
+          cd hybridlpl/analyzer && uv sync --frozen --python 3.15
+          cd ../workbench && bun install --frozen-lockfile
+          cd ../../evaluation && uv sync --frozen --python 3.15
+      - name: Analyzer tests
+        working-directory: hybridlpl/analyzer
+        run: uv run pytest -q
+      - name: Evaluation tests
+        working-directory: evaluation
+        run: uv run pytest -q
+
+  workbench:
+    name: Workbench checks (TypeScript)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: hybridlpl/workbench
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run typecheck
+      - run: bun run test
+
+  lean:
+    name: Proofs (Lean)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: proofs/lean
+      - name: Every Lean name cited by the blueprint exists
+        working-directory: proofs
+        run: python3 blueprint/checkdecls.py
+
+# Not run here: the browser tests (they need a browser) and the RQ3 benchmark (timing-sensitive; run it on
+# an idle machine). Both are listed in README.md.

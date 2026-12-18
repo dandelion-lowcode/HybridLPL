@@ -1,0 +1,577 @@
+{
+ "classifiers": [
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EString"
+     ],
+     "iD": true,
+     "lowerBound": 1,
+     "name": "name",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "State"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "State"
+     ],
+     "lowerBound": 1,
+     "name": "source",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "State"
+     ],
+     "lowerBound": 1,
+     "name": "target",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Transition"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "State"
+     ],
+     "lowerBound": 0,
+     "name": "states",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Transition"
+     ],
+     "lowerBound": 0,
+     "name": "transitions",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "StateMachine"
+  }
+ ],
+ "constraints": [
+  {
+   "@": "UniqueNameConstraint",
+   "attribute": [
+    "EAttribute",
+    "State.name"
+   ],
+   "context": {
+    "@": "GlobalSelector",
+    "kind": "GLOBAL",
+    "steps": []
+   }
+  }
+ ],
+ "graphical": {
+  "mappings": [
+   {
+    "@": "NodeMapping",
+    "containment": [
+     "EReference",
+     "StateMachine.states"
+    ],
+    "domainClass": [
+     "EClass",
+     "State"
+    ],
+    "isEndpointEligible": true,
+    "labels": [
+     {
+      "@": "LabelMapping",
+      "attribute": [
+       "EAttribute",
+       "State.name"
+      ]
+     }
+    ],
+    "style": "ROUNDED"
+   }
+  ],
+  "tools": [
+   {
+    "@": "CreateNode",
+    "initializations": [
+     {
+      "@": "InitializationBinding",
+      "constantValue": null,
+      "feature": [
+       "EAttribute",
+       "State.name"
+      ],
+      "inputBinding": {
+       "@": "InputBinding",
+       "domain": "STRING"
+      },
+      "sourceKind": "INPUT"
+     }
+    ],
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "StateMachine.states"
+      ],
+      "domainClass": [
+       "EClass",
+       "State"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "State.name"
+        ]
+       }
+      ],
+      "style": "ROUNDED"
+     }
+    ]
+   },
+   {
+    "@": "DeleteTool",
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "StateMachine.states"
+      ],
+      "domainClass": [
+       "EClass",
+       "State"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "State.name"
+        ]
+       }
+      ],
+      "style": "ROUNDED"
+     }
+    ]
+   },
+   {
+    "@": "EditAttribute",
+    "attribute": [
+     "EAttribute",
+     "State.name"
+    ],
+    "inputBinding": {
+     "@": "InputBinding",
+     "domain": "STRING"
+    },
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "StateMachine.states"
+      ],
+      "domainClass": [
+       "EClass",
+       "State"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "State.name"
+        ]
+       }
+      ],
+      "style": "ROUNDED"
+     }
+    ]
+   }
+  ]
+ },
+ "integration": {
+  "attachments": [
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "StateMachine.states"
+    ],
+    "entryProduction": [
+     "Production",
+     "State"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "StateMachine"
+    ]
+   },
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "StateMachine.transitions"
+    ],
+    "entryProduction": [
+     "Production",
+     "Transition"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "StateMachine"
+    ]
+   }
+  ],
+  "presentations": [],
+  "scopes": [
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "State.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Transition"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Transition.source"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "State"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "ID"
+      ]
+     }
+    ]
+   },
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "State.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Transition"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Transition.target"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "State"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "ID"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "textual": {
+  "productions": [
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "state"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "State.name"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "ID"
+        ],
+        [
+         "TerminalDefinition",
+         "STRING"
+        ]
+       ]
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "State",
+    "semanticType": [
+     "EClass",
+     "State"
+    ]
+   },
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "transition"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Transition.source"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "State"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "ID"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "->"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Transition.target"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "State"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "ID"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": ";"
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Transition",
+    "semanticType": [
+     "EClass",
+     "Transition"
+    ]
+   }
+  ],
+  "terminals": [
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "BOOLEAN",
+    "pattern": "/(true|false)/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "ID",
+    "pattern": "/[_a-zA-Z][\\w_]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "INT",
+    "pattern": "/[0-9]+/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "STRING",
+    "pattern": "/\"(\\\\.|[^\"\\\\])*\"/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "SL_COMMENT",
+    "pattern": "/\\/\\/[^\\n\\r]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "WS",
+    "pattern": "/\\s+/"
+   }
+  ]
+ }
+}

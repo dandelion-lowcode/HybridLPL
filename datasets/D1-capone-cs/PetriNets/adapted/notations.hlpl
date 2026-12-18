@@ -1,0 +1,262 @@
+// Capone-CS PetriNets: hand-adapted notations (corpus phase 2, DATASET D11); provenance and every
+// deviation in ADAPTED.md. Graphical: the published Capone-CS Sirius diagrams (PetriNets.odesign and one
+// .odesign per module). Textual: the NaoMod Petri-Nets Langium grammar (petri-net.langium), adapted to the
+// family's abstract syntax and modules.
+
+// ---- design intentions that always apply (I1 coverage, I3 initialization) ----
+represent Place
+represent Transition
+initialize Place by at least one operation
+initialize Transition by at least one operation
+
+// ---- graphical (PetriNets.odesign, PetriNetsDiagram on PetriNet) ----
+// PlaceNode (dot) and TransitionNode (black bar); PlaceCreation, TransitionCreation. The computed labels
+// 'P'+index and 'T'+index become the label of the name the port added to Place (editable; Transition has none).
+module gra_Base {
+  node Place_node for Place in PetriNet.places {
+    shape ellipse
+    label .name
+    endpoint
+  }
+  create Place_node { .name from input STRING }
+  edit Place_node.name from input STRING
+  delete Place_node
+  node Transition_node for Transition in PetriNet.transitions {
+    shape rectangle
+    endpoint
+  }
+  create Transition_node
+  delete Transition_node
+}
+
+// Unweighted.odesign: relation-based edges PlaceToTransition (inPlaces) and TransitionToPlace (outPlaces)
+// from TransitionNode to PlaceNode; tools PlaceToTransitionCreation, TransitionToPlaceCreation.
+module gra_Unweighted {
+  refedge PlaceToTransition for Transition.inPlaces {
+    Transition_node -> Place_node
+  }
+  connect PlaceToTransition
+  disconnect PlaceToTransition
+  refedge TransitionToPlace for Transition.outPlaces {
+    Transition_node -> Place_node
+  }
+  connect TransitionToPlace
+  disconnect TransitionToPlace
+}
+
+// Weighted.odesign: element-based edge GeneralArcPetriNet for Arc (source eContainer(), target Arc.target,
+// label weight) and tool ArcCreation. The DSL's element-based edges take both ends from references of the
+// edge class, so each Arc is an anchor node in its Transition (one mapping per containment) whose
+// reference Arc.target is drawn as an edge to the Place.
+module gra_Weighted {
+  node ArcIn_node for Arc in Transition.inPlaces {
+    shape anchor
+    label .weight
+    endpoint
+  }
+  create ArcIn_node
+  delete ArcIn_node
+  node ArcOut_node for Arc in Transition.outPlaces {
+    shape anchor
+    label .weight
+    endpoint
+  }
+  create ArcOut_node
+  delete ArcOut_node
+  refedge ArcIn_target for Arc.target {
+    ArcIn_node -> Place_node
+  }
+  connect ArcIn_target
+  disconnect ArcIn_target
+  refedge ArcOut_target for Arc.target {
+    ArcOut_node -> Place_node
+  }
+  connect ArcOut_target
+  disconnect ArcOut_target
+}
+
+// Inhibitor.odesign: relation-based edge InhibitorArc (inhibitorPlaces), tool InhibitorArcCreation.
+module gra_Inhibitor {
+  refedge InhibitorArc for Transition.inhibitorPlaces {
+    Transition_node -> Place_node
+  }
+  connect InhibitorArc
+  disconnect InhibitorArc
+}
+
+// Read.odesign: relation-based edge ReadArc (readPlaces), tool ReadArcCreation.
+module gra_Read {
+  refedge ReadArc for Transition.readPlaces {
+    Transition_node -> Place_node
+  }
+  connect ReadArc
+  disconnect ReadArc
+}
+
+// Capacity.odesign: bordered node PlaceNodeCapacity on PlaceNode, label 'k='+capacity.
+module gra_Capacity {
+  node PlaceNodeCapacity for Place in PetriNet.places {
+    shape rectangle
+    label .capacity
+  }
+}
+
+// IntTokens.odesign: PlaceNode labelled with tokens (token icons for 0..4), bordered label 'P'+index.
+module gra_IntTokens {
+  node PlaceNodeTokens for Place in PetriNet.places {
+    shape ellipse
+    label .tokens
+  }
+}
+
+// ObjectTokens.odesign: PlaceNode shows the number of tokens (token icons for 0..4); tool TokenCreation
+// creates a Token in the selected Place. Tokens are drawn as dots nested in their Place.
+module gra_ObjectTokens {
+  node Token_node for Token in Place.tokens {
+    shape ellipse
+  }
+  create Token_node
+  delete Token_node
+}
+
+// Delay.odesign: bordered node TransitionNodeLabel on TransitionNode, label '['+delay+']'.
+module gra_Delay {
+  node TransitionNodeLabel for Transition in PetriNet.transitions {
+    shape rectangle
+    label .delay
+  }
+}
+
+// ---- textual (NaoMod petri-net.langium) ----
+// PetriNet header; Places and Transitions are attached to PetriNet.places / PetriNet.transitions (inferred).
+module txt_Base {
+  grammar "txt_Base.langium"
+}
+
+// Transition with NaoMod's 'From' ... 'and' ... / 'To' ... lists, unweighted (Place references).
+module txt_Unweighted {
+  grammar "txt_Unweighted.langium"
+}
+
+// Transition without arc lists; each weighted arc is NaoMod's Edge (place ',' 'weight' ':' INT) led by
+// 'From' (Transition.inPlaces) or 'To' (Transition.outPlaces).
+module txt_Weighted {
+  grammar "txt_Weighted.langium"
+  attach Arc_From to Transition.inPlaces
+  attach Arc_To to Transition.outPlaces
+}
+
+// Features that NaoMod lacks: extension rules for Transition (corpus rule T2).
+module txt_Inhibitor {
+  grammar "txt_Inhibitor.langium"
+}
+
+module txt_Read {
+  grammar "txt_Read.langium"
+}
+
+module txt_Delay {
+  grammar "txt_Delay.langium"
+}
+
+// NaoMod's Place block ('Capacity' ':' INT ',' 'Initial' 'token' 'number' ':' INT): one rule per
+// combination of Capacity and the token alternative, so every product has one Place block.
+module txt_Place_IntTokens {
+  grammar "txt_Place_IntTokens.langium"
+}
+
+module txt_Place_Capacity_IntTokens {
+  grammar "txt_Place_Capacity_IntTokens.langium"
+}
+
+module txt_Place_ObjectTokens {
+  grammar "txt_Place_ObjectTokens.langium"
+}
+
+module txt_Place_Capacity_ObjectTokens {
+  grammar "txt_Place_Capacity_ObjectTokens.langium"
+}
+
+// Object tokens: one 'Token' per token, attached to Place.tokens (inferred).
+module txt_ObjectTokens {
+  grammar "txt_ObjectTokens.langium"
+}
+
+// ---- lexical notation modules (L1, L2) ----
+module ids_Base {
+  lexical Place.name is ID
+}
+
+module quo_Unweighted {
+  replace terminal Transition_Unweighted.inPlaces with STRING
+  replace terminal Transition_Unweighted.outPlaces with STRING
+}
+
+module quo_Weighted {
+  replace terminal Arc_From.target with STRING
+  replace terminal Arc_To.target with STRING
+}
+
+module quo_Inhibitor {
+  replace terminal Transition_Inhibitor.inhibitorPlaces with STRING
+}
+
+module quo_Read {
+  replace terminal Transition_Read.readPlaces with STRING
+}
+
+// ---- design intentions of domain modules (I1, I2, I3) ----
+module int_Weighted {
+  represent Arc
+  address Arc.target at every site
+  initialize Arc by at least one operation
+}
+
+module int_ObjectTokens {
+  represent Token
+  initialize Token by at least one operation
+}
+
+module int_Unweighted {
+  address Transition.inPlaces at every site
+  address Transition.outPlaces at every site
+}
+
+module int_Inhibitor {
+  address Transition.inhibitorPlaces at every site
+}
+
+module int_Read {
+  address Transition.readPlaces at every site
+}
+
+activate gra_Base when GraphicalCore
+activate gra_Unweighted when GraphicalCore & Unweighted
+activate gra_Weighted when GraphicalCore & Weighted
+activate gra_Inhibitor when GraphicalCore & Inhibitor
+activate gra_Read when GraphicalCore & Read
+activate gra_Capacity when GraphicalCore & Capacity
+activate gra_IntTokens when GraphicalCore & IntTokens
+activate gra_ObjectTokens when GraphicalCore & ObjectTokens
+activate gra_Delay when GraphicalCore & Delay
+activate txt_Base when TextualCore
+activate txt_Unweighted when TextualCore & Unweighted
+activate txt_Weighted when TextualCore & Weighted
+activate txt_Inhibitor when TextualCore & Inhibitor
+activate txt_Read when TextualCore & Read
+activate txt_Delay when TextualCore & Delay
+activate txt_Place_IntTokens when TextualCore & IntTokens & !Capacity
+activate txt_Place_Capacity_IntTokens when TextualCore & IntTokens & Capacity
+activate txt_Place_ObjectTokens when TextualCore & ObjectTokens & !Capacity
+activate txt_Place_Capacity_ObjectTokens when TextualCore & ObjectTokens & Capacity
+activate txt_ObjectTokens when TextualCore & ObjectTokens
+activate ids_Base when IdentifierNames
+activate quo_Unweighted when QuotedReferences & Unweighted
+activate quo_Weighted when QuotedReferences & Weighted
+activate quo_Inhibitor when QuotedReferences & Inhibitor
+activate quo_Read when QuotedReferences & Read
+activate int_Weighted when Weighted
+activate int_ObjectTokens when ObjectTokens
+activate int_Unweighted when Unweighted
+activate int_Inhibitor when Inhibitor
+activate int_Read when Read

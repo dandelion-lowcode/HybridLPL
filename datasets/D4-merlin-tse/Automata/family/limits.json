@@ -1,0 +1,52 @@
+[
+ {
+  "class": "Transition",
+  "feature": "from",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "to",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "input",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "output",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "stackCheck",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Transition",
+  "feature": "stackPush",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Automaton",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Alphabet",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "Transition",
+  "feature": null,
+  "kind": "top_level_object"
+ },
+ {
+  "class": "State",
+  "feature": null,
+  "kind": "top_level_object"
+ }
+]

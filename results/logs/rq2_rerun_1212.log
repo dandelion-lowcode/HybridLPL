@@ -1,0 +1,261 @@
+[step] corpus_reference
+{"key": "capone-cs/StateMachines", "module_sets": 480, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 42, "untranslated_reasons": {"Optional or alternative constructor footprint": 158}, "untranslated_configurations": 158, "untranslated": 158, "projected": 42, "projected_configurations": 42, "exact": 12, "witness_products": 0, "seconds": 124.4}
+{"key": "capone-cs/PetriNets", "module_sets": 640, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 115, "untranslated_reasons": {"Optional or alternative constructor footprint": 85}, "projected": 115, "projected_configurations": 115, "exact": 115, "witness_products": 21, "untranslated_configurations": 85, "untranslated": 85, "seconds": 12.4}
+{"key": "capone-cs/Networking", "module_sets": 320, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 116, "untranslated_reasons": {"Optional or alternative constructor footprint": 84}, "projected": 116, "projected_configurations": 116, "exact": 116, "witness_products": 20, "untranslated_configurations": 84, "untranslated": 84, "seconds": 13.3}
+{"key": "capone-cs/Factories", "module_sets": 960, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 123, "untranslated_reasons": {"Optional or alternative constructor footprint": 58}, "untranslated_configurations": 58, "untranslated": 58, "projected": 142, "projected_configurations": 142, "exact": 0, "witness_products": 0, "seconds": 14.7}
+{"key": "capone-pl/Automata", "module_sets": 14400, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 35, "untranslated_reasons": {"Optional or alternative constructor footprint": 162}, "untranslated_configurations": 162, "untranslated": 162, "projected": 38, "projected_configurations": 38, "exact": 11, "witness_products": 0, "seconds": 19.0}
+{"key": "capone-pl/GPL", "module_sets": 120, "sampled": false, "sample": null, "lean_cases": 72, "untranslated_reasons": {"Optional or alternative constructor footprint": 64}, "projected": 72, "projected_configurations": 96, "exact": 72, "witness_products": 32, "untranslated_configurations": 64, "untranslated": 48, "seconds": 8.8}
+{"key": "capone-pl/Networking", "module_sets": 240, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 39, "untranslated_reasons": {"Optional or alternative constructor footprint": 161}, "projected": 39, "projected_configurations": 39, "exact": 39, "witness_products": 0, "untranslated_configurations": 161, "untranslated": 161, "seconds": 9.4}
+{"key": "capone-pl/PetriNets", "module_sets": 640, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 34, "untranslated_reasons": {"Optional or alternative constructor footprint": 166}, "untranslated_configurations": 166, "untranslated": 166, "projected": 34, "projected_configurations": 34, "exact": 34, "witness_products": 0, "seconds": 9.5}
+{"key": "capone-pl/StateMachines", "module_sets": 288, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 57, "untranslated_reasons": {"Optional or alternative constructor footprint": 286}, "projected": 57, "projected_configurations": 57, "exact": 57, "witness_products": 0, "untranslated_configurations": 286, "untranslated": 143, "seconds": 10.1}
+{"key": "merlin-tse/Automata", "module_sets": 1280, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 41, "untranslated_reasons": {"Optional or alternative constructor footprint": 2636}, "projected": 41, "projected_configurations": 654, "exact": 23, "witness_products": 0, "untranslated_configurations": 2636, "untranslated": 159, "seconds": 13.7}
+{"key": "merlin-tse/DDBBSchema", "module_sets": 232, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 64, "untranslated_reasons": {"Optional or alternative constructor footprint": 140}, "projected": 64, "projected_configurations": 67, "exact": 64, "witness_products": 22, "untranslated_configurations": 140, "untranslated": 136, "seconds": 11.4}
+{"key": "merlin-tse/GPL", "module_sets": 3168, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 39, "untranslated_reasons": {"Outside the abstraction": 290, "Optional or alternative constructor footprint": 152}, "untranslated_configurations": 442, "untranslated": 161, "projected": 39, "projected_configurations": 53, "exact": 4, "witness_products": 0, "structural_disagreements": 3, "seconds": 15.7}
+{"key": "merlin-tse/GraphAlgorithms", "module_sets": 240, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 193, "untranslated_reasons": {}, "projected": 200, "projected_configurations": 1584, "exact": 101, "witness_products": 53, "seconds": 16.8}
+{"key": "merlin-tse/ProcessModelling", "module_sets": 1280, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 200, "untranslated_reasons": {}, "projected": 200, "projected_configurations": 1514, "exact": 0, "witness_products": 0, "seconds": 21.8}
+{"key": "merlin-tse/RoleBasedModelling", "module_sets": 1875, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 64, "untranslated_reasons": {"Optional or alternative constructor footprint": 148}, "projected": 64, "projected_configurations": 69, "exact": 0, "witness_products": 0, "untranslated_configurations": 148, "untranslated": 136, "seconds": 30.8}
+{"key": "merlin-tse/StateMachines", "module_sets": 50, "sampled": false, "sample": null, "lean_cases": 42, "untranslated_reasons": {"Optional or alternative constructor footprint": 8}, "projected": 42, "projected_configurations": 42, "exact": 20, "witness_products": 4, "untranslated_configurations": 8, "untranslated": 8, "seconds": 7.9}
+{"key": "merlin-tse/RunningExample", "module_sets": 40, "sampled": false, "sample": null, "lean_cases": 24, "untranslated_reasons": {"Optional or alternative constructor footprint": 64}, "projected": 24, "projected_configurations": 96, "exact": 0, "witness_products": 0, "untranslated_configurations": 64, "untranslated": 16, "seconds": 8.1}
+{"key": "merlin-examples/ComponentLang", "module_sets": 240, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 39, "untranslated_reasons": {"Optional or alternative constructor footprint": 161}, "projected": 39, "projected_configurations": 39, "exact": 4, "witness_products": 0, "untranslated_configurations": 161, "untranslated": 161, "seconds": 17.0}
+{"key": "merlin-examples/ECommerce", "module_sets": 348, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 54, "untranslated_reasons": {"Optional or alternative constructor footprint": 221}, "projected": 54, "projected_configurations": 78, "reference_ill_formed": 5, "exact": 49, "witness_products": 4, "untranslated_configurations": 221, "untranslated": 146, "seconds": 16.4}
+{"key": "merlin-examples/Graph", "module_sets": 600, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 61, "untranslated_reasons": {"Optional or alternative constructor footprint": 1104}, "projected": 62, "projected_configurations": 576, "exact": 27, "witness_products": 6, "untranslated_configurations": 1104, "untranslated": 138, "seconds": 17.0}
+{"key": "merlin-examples/PetriNets", "module_sets": 320, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 39, "untranslated_reasons": {"Optional or alternative constructor footprint": 161}, "projected": 39, "projected_configurations": 39, "exact": 39, "witness_products": 0, "untranslated_configurations": 161, "untranslated": 161, "seconds": 16.5}
+{"key": "merlin-examples/PetriNetsSimple", "module_sets": 40, "sampled": false, "sample": null, "lean_cases": 24, "untranslated_reasons": {"Optional or alternative constructor footprint": 32}, "projected": 24, "projected_configurations": 48, "exact": 0, "witness_products": 0, "untranslated_configurations": 32, "untranslated": 16, "seconds": 8.4}
+{"key": "merlin-a/ClassDiagrams", "module_sets": 2880, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 48, "untranslated_reasons": {"Optional or alternative constructor footprint": 152}, "projected": 48, "projected_configurations": 48, "exact": 38, "witness_products": 0, "untranslated_configurations": 152, "untranslated": 152, "reference_ill_formed": 10, "seconds": 19.4}
+{"key": "merlin-a/Metamodelling", "module_sets": 200, "sampled": false, "sample": null, "lean_cases": 40, "untranslated_reasons": {"Optional or alternative constructor footprint": 221184}, "projected": 40, "projected_configurations": 55296, "exact": 0, "witness_products": 0, "untranslated_configurations": 221184, "untranslated": 160, "seconds": 20.5}
+{"key": "merlin-a/PetriNets", "module_sets": 2560, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 58, "untranslated_reasons": {"Optional or alternative constructor footprint": 142}, "projected": 58, "projected_configurations": 58, "exact": 23, "witness_products": 0, "untranslated_configurations": 142, "untranslated": 142, "seconds": 21.4}
+{"key": "merlin-a/ProcessModelling", "module_sets": 5120, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 121, "untranslated_reasons": {"Optional or alternative constructor footprint": 300}, "untranslated_configurations": 300, "untranslated": 79, "projected": 121, "projected_configurations": 438, "exact": 0, "witness_products": 0, "seconds": 29.0}
+{"key": "merlin-a/Relational", "module_sets": 5632, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 59, "untranslated_reasons": {"Optional or alternative constructor footprint": 142}, "projected": 59, "projected_configurations": 62, "exact": 59, "witness_products": 19, "untranslated_configurations": 142, "untranslated": 141, "seconds": 26.1}
+{"key": "merlin-a/StateMachines", "module_sets": 80640, "sampled": true, "sample": {"seed": 2027, "size": 200}, "lean_cases": 200, "untranslated_reasons": {}, "projected": 200, "projected_configurations": 299, "exact": 0, "witness_products": 0, "seconds": 79.0}
+{"key": "constructed/sm_example", "module_sets": 92, "sampled": false, "sample": null, "lean_cases": 92, "untranslated_reasons": {}, "projected": 92, "projected_configurations": 92, "exact": 80, "witness_products": 16, "reference_ill_formed": 12, "seconds": 15.1}
+{"key": "constructed/statemachine_extended", "module_sets": 84, "sampled": false, "sample": null, "lean_cases": 84, "untranslated_reasons": {}, "projected": 84, "projected_configurations": 84, "exact": 84, "witness_products": 14, "seconds": 17.6}
+{"key": "constructed/project_workloads", "module_sets": 36, "sampled": false, "sample": null, "lean_cases": 36, "untranslated_reasons": {}, "projected": 36, "projected_configurations": 36, "exact": 36, "witness_products": 6, "seconds": 9.5}
+{"key": "constructed/guarded_workflows", "module_sets": 32, "sampled": false, "sample": null, "lean_cases": 32, "untranslated_reasons": {}, "projected": 32, "projected_configurations": 32, "exact": 32, "witness_products": 4, "seconds": 9.5}
+{"key": "constructed/guarded_workflows_modular", "module_sets": 48, "sampled": false, "sample": null, "lean_cases": 48, "untranslated_reasons": {}, "projected": 48, "projected_configurations": 48, "exact": 28, "witness_products": 8, "reference_ill_formed": 20, "seconds": 10.8}
+{"key": "constructed/statemachine_no_unique", "module_sets": 36, "sampled": false, "sample": null, "lean_cases": 36, "untranslated_reasons": {}, "projected": 36, "projected_configurations": 36, "exact": 36, "witness_products": 24, "seconds": 9.3}
+{"key": "constructed/statemachine_nested", "module_sets": 30, "sampled": false, "sample": null, "lean_cases": 30, "untranslated_reasons": {}, "projected": 30, "projected_configurations": 46, "exact": 30, "witness_products": 6, "seconds": 8.8}
+{"key": "constructed/statemachine_guarded", "module_sets": 96, "sampled": false, "sample": null, "lean_cases": 96, "untranslated_reasons": {}, "projected": 96, "projected_configurations": 96, "exact": 84, "witness_products": 16, "reference_ill_formed": 12, "seconds": 14.9}
+[step] corpus_tables
+{"group": "D1 Capone-CS", "families": 4, "families_enumerated": 4, "avg_source_features": 10.5, "avg_classes": 5.0, "valid": 2400, "ill_formed": 0, "well_formed": 2400, "compatible": 1008, "incompatible": 560, "undetermined": 832, "unsupported": 0, "well_formed_compatible": 1008, "well_formed_incompatible": 560, "well_formed_undetermined": 832, "well_formed_unsupported": 0, "exact": 1120, "exact_share": 0.4667, "module_sets": 2400, "distinct_compatible": 976, "domain_modular": 85, "domain_separate": 2920, "source_configurations": 240, "distinct_domain_products": 192, "notation_modular": 531, "notation_separate": 61918, "total_modular": 949, "total_separate": 85766, "all_valid_modular": 1102, "all_valid_separate": 211004, "shared_units": 616, "authored_units": 769, "editors_generated": 976, "grammars_compiled": 976, "within_runtime_limits": 112, "clauses": 10, "clauses_port_only": 3, "clauses_source_and_port": 7, "clauses_source_only": 0, "clauses_contradiction": 0, "clauses_constructed": 0, "clauses_cause_limit": 3, "clauses_cause_port": 3, "clauses_cause_source": 4, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 224, "addr_missing_name": 0, "addr_ambiguity": 0, "addr_unbound": 0, "addr_other": 0, "addr_undetermined_lexical": 64, "addr_undetermined_missing_name": 768, "addr_undetermined_ambiguity": 0, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 48, "only_initialization": 236, "only_addressability": 224, "symbolic_product_disagreements": 0, "reference_products": 415, "reference_untranslated": 385, "reference_disagreements": 0, "reference_structural_disagreements": 0, "domain_reduction": 0.9709, "notation_reduction": 0.9914, "total_reduction": 0.9889, "all_valid_reduction": 0.9948, "domain_reduction_min": 0.9596, "domain_reduction_max": 0.9763, "notation_reduction_min": 0.956, "notation_reduction_max": 0.993, "total_reduction_min": 0.9136, "total_reduction_max": 0.9917, "shared_share": 0.801, "decided": 1568, "decided_share": 0.6533, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.1148}
+{"group": "D2 Capone-pl", "families": 5, "families_enumerated": 5, "avg_source_features": 11.0, "avg_classes": 5.4, "valid": 15920, "ill_formed": 0, "well_formed": 15920, "compatible": 1072, "incompatible": 6784, "undetermined": 8064, "unsupported": 0, "well_formed_compatible": 1072, "well_formed_incompatible": 6784, "well_formed_undetermined": 8064, "well_formed_unsupported": 0, "exact": 5840, "exact_share": 0.3668, "module_sets": 15688, "distinct_compatible": 880, "domain_modular": 122, "domain_separate": 9804, "source_configurations": 1592, "distinct_domain_products": 408, "notation_modular": 506, "notation_separate": 59368, "total_modular": 1189, "total_separate": 81600, "all_valid_modular": 2094, "all_valid_separate": 3647592, "shared_units": 579, "authored_units": 1484, "editors_generated": 880, "grammars_compiled": 880, "within_runtime_limits": 256, "clauses": 7, "clauses_port_only": 4, "clauses_source_and_port": 1, "clauses_source_only": 1, "clauses_contradiction": 1, "clauses_constructed": 0, "clauses_cause_limit": 6, "clauses_cause_port": 1, "clauses_cause_source": 0, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 1040, "addr_missing_name": 64, "addr_ambiguity": 3456, "addr_unbound": 64, "addr_other": 0, "addr_undetermined_lexical": 2016, "addr_undetermined_missing_name": 0, "addr_undetermined_ambiguity": 8064, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 1504, "only_initialization": 184, "only_addressability": 3760, "symbolic_product_disagreements": 0, "reference_products": 240, "reference_untranslated": 680, "reference_disagreements": 0, "reference_structural_disagreements": 0, "domain_reduction": 0.9876, "notation_reduction": 0.9915, "total_reduction": 0.9854, "all_valid_reduction": 0.9994, "domain_reduction_min": 0.9141, "domain_reduction_max": 0.9942, "notation_reduction_min": 0.9863, "notation_reduction_max": 0.9942, "total_reduction_min": 0.9829, "total_reduction_max": 0.9928, "shared_share": 0.3902, "decided": 7856, "decided_share": 0.4935, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.2909}
+{"group": "D3 MERLIN examples (Guerra 2018)", "families": 5, "families_enumerated": 5, "avg_source_features": 8.8, "avg_classes": 6.0, "valid": 6280, "ill_formed": 40, "well_formed": 6240, "compatible": 572, "incompatible": 4500, "undetermined": 1208, "unsupported": 0, "well_formed_compatible": 572, "well_formed_incompatible": 4460, "well_formed_undetermined": 1208, "well_formed_unsupported": 0, "exact": 3390, "exact_share": 0.5398, "module_sets": 1548, "distinct_compatible": 440, "domain_modular": 107, "domain_separate": 1865, "source_configurations": 628, "distinct_domain_products": 122, "notation_modular": 371, "notation_separate": 27544, "total_modular": 825, "total_separate": 36658, "all_valid_modular": 1225, "all_valid_separate": 449256, "shared_units": 427, "authored_units": 827, "editors_generated": 440, "grammars_compiled": 440, "within_runtime_limits": 40, "clauses": 14, "clauses_port_only": 4, "clauses_source_and_port": 6, "clauses_source_only": 4, "clauses_contradiction": 0, "clauses_constructed": 0, "clauses_cause_limit": 13, "clauses_cause_port": 1, "clauses_cause_source": 0, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 162, "addr_missing_name": 24, "addr_ambiguity": 1024, "addr_unbound": 2048, "addr_other": 0, "addr_undetermined_lexical": 58, "addr_undetermined_missing_name": 168, "addr_undetermined_ambiguity": 1024, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 48, "only_initialization": 568, "only_addressability": 3252, "symbolic_product_disagreements": 0, "reference_products": 218, "reference_untranslated": 622, "reference_disagreements": 0, "reference_structural_disagreements": 0, "domain_reduction": 0.9426, "notation_reduction": 0.9865, "total_reduction": 0.9775, "all_valid_reduction": 0.9973, "domain_reduction_min": 0.3333, "domain_reduction_max": 0.96, "notation_reduction_min": 0.9229, "notation_reduction_max": 0.9895, "total_reduction_min": 0.9069, "total_reduction_max": 0.987, "shared_share": 0.5163, "decided": 5032, "decided_share": 0.8064, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.0909}
+{"group": "D4 MERLIN-TSE", "families": 8, "families_enumerated": 7, "avg_source_features": 19.1, "avg_classes": 11.5, "valid": 40530, "ill_formed": 660, "well_formed": 39870, "compatible": 2092, "incompatible": 16376, "undetermined": 22062, "unsupported": 0, "well_formed_compatible": 2092, "well_formed_incompatible": 15716, "well_formed_undetermined": 22062, "well_formed_unsupported": 0, "exact": 11430, "exact_share": 0.282, "module_sets": 6290, "distinct_compatible": 336, "domain_modular": 170, "domain_separate": 20695, "source_configurations": 4053, "distinct_domain_products": 791, "notation_modular": 325, "notation_separate": 11655, "total_modular": 1102, "total_separate": 20102, "all_valid_modular": 2292, "all_valid_separate": 5662793, "shared_units": 387, "authored_units": 1577, "editors_generated": 336, "grammars_compiled": 336, "within_runtime_limits": 286, "clauses": 20, "clauses_port_only": 3, "clauses_source_and_port": 4, "clauses_source_only": 12, "clauses_contradiction": 1, "clauses_constructed": 0, "clauses_cause_limit": 18, "clauses_cause_port": 1, "clauses_cause_source": 1, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 2046, "addr_missing_name": 104, "addr_ambiguity": 8624, "addr_unbound": 768, "addr_other": 0, "addr_undetermined_lexical": 3576, "addr_undetermined_missing_name": 13768, "addr_undetermined_ambiguity": 8448, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 3564, "only_initialization": 2292, "only_addressability": 8924, "symbolic_product_disagreements": 0, "reference_products": 610, "reference_untranslated": 480, "reference_disagreements": 0, "reference_structural_disagreements": 3, "domain_reduction": 0.9918, "notation_reduction": 0.9721, "total_reduction": 0.9452, "all_valid_reduction": 0.9996, "domain_reduction_min": 0.3333, "domain_reduction_max": 0.9964, "notation_reduction_min": 0.8265, "notation_reduction_max": 0.9935, "total_reduction_min": 0.7124, "total_reduction_max": 0.9902, "shared_share": 0.2454, "decided": 17808, "decided_share": 0.4467, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.8512}
+{"group": "D5 Merlin-A", "families": 6, "families_enumerated": 6, "avg_source_features": 18.2, "avg_classes": 9.5, "valid": 429760, "ill_formed": 480, "well_formed": 429280, "compatible": 84384, "incompatible": 9504, "undetermined": 335872, "unsupported": 0, "well_formed_compatible": 84384, "well_formed_incompatible": 9024, "well_formed_undetermined": 335872, "well_formed_unsupported": 0, "exact": 9440, "exact_share": 0.022, "module_sets": 97032, "distinct_compatible": 17768, "domain_modular": 177, "domain_separate": 223706, "source_configurations": 42976, "distinct_domain_products": 9668, "notation_modular": 1059, "notation_separate": 1384640, "total_modular": 2122, "total_separate": 2125484, "all_valid_modular": 3474, "all_valid_separate": 114659504, "shared_units": 1227, "authored_units": 2579, "editors_generated": 17768, "grammars_compiled": 17768, "within_runtime_limits": 17672, "clauses": 12, "clauses_port_only": 1, "clauses_source_and_port": 5, "clauses_source_only": 6, "clauses_contradiction": 0, "clauses_constructed": 0, "clauses_cause_limit": 10, "clauses_cause_port": 0, "clauses_cause_source": 2, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 0, "addr_missing_name": 1920, "addr_ambiguity": 5376, "addr_unbound": 0, "addr_other": 0, "addr_undetermined_lexical": 0, "addr_undetermined_missing_name": 236544, "addr_undetermined_ambiguity": 99328, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 128, "only_initialization": 1472, "only_addressability": 5824, "symbolic_product_disagreements": 0, "reference_products": 526, "reference_untranslated": 674, "reference_disagreements": 0, "reference_structural_disagreements": 0, "domain_reduction": 0.9992, "notation_reduction": 0.9992, "total_reduction": 0.999, "all_valid_reduction": 1.0, "domain_reduction_min": 0.9436, "domain_reduction_max": 0.9998, "notation_reduction_min": 0.9686, "notation_reduction_max": 0.9998, "total_reduction_min": 0.9564, "total_reduction_max": 0.9998, "shared_share": 0.4758, "decided": 93408, "decided_share": 0.2176, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.9946}
+{"group": "D6 Constructed families", "families": 8, "families_enumerated": 8, "avg_source_features": 8.4, "avg_classes": 3.6, "valid": 470, "ill_formed": 44, "well_formed": 426, "compatible": 160, "incompatible": 310, "undetermined": 0, "unsupported": 0, "well_formed_compatible": 160, "well_formed_incompatible": 266, "well_formed_undetermined": 0, "well_formed_unsupported": 0, "exact": 426, "exact_share": 0.9064, "module_sets": 454, "distinct_compatible": 156, "domain_modular": 102, "domain_separate": 229, "source_configurations": 470, "distinct_domain_products": 20, "notation_modular": 274, "notation_separate": 3342, "total_modular": 580, "total_separate": 6098, "all_valid_modular": 591, "all_valid_separate": 16535, "shared_units": 376, "authored_units": 387, "editors_generated": 156, "grammars_compiled": 156, "within_runtime_limits": 156, "clauses": 31, "clauses_port_only": 0, "clauses_source_and_port": 0, "clauses_source_only": 0, "clauses_contradiction": 0, "clauses_constructed": 31, "clauses_cause_limit": 0, "clauses_cause_port": 0, "clauses_cause_source": 0, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 68, "addr_missing_name": 0, "addr_ambiguity": 24, "addr_unbound": 0, "addr_other": 0, "addr_undetermined_lexical": 0, "addr_undetermined_missing_name": 0, "addr_undetermined_ambiguity": 0, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 4, "only_initialization": 16, "only_addressability": 64, "symbolic_product_disagreements": 0, "reference_products": 454, "reference_untranslated": 0, "reference_disagreements": 0, "reference_structural_disagreements": 0, "domain_reduction": 0.5546, "notation_reduction": 0.918, "total_reduction": 0.9049, "all_valid_reduction": 0.9643, "domain_reduction_min": 0.4194, "domain_reduction_max": 0.725, "notation_reduction_min": 0.6273, "notation_reduction_max": 0.9641, "total_reduction_min": 0.5789, "total_reduction_max": 0.9576, "shared_share": 0.9716, "decided": 426, "decided_share": 1.0, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 1.0}
+{"group": "Pooled D1-D5", "families": 28, "families_enumerated": 27, "avg_source_features": 14.4, "avg_classes": 8.1, "valid": 494890, "ill_formed": 1180, "well_formed": 493710, "compatible": 89128, "incompatible": 37724, "undetermined": 368038, "unsupported": 0, "well_formed_compatible": 89128, "well_formed_incompatible": 36544, "well_formed_undetermined": 368038, "well_formed_unsupported": 0, "exact": 31220, "exact_share": 0.0631, "module_sets": 122958, "distinct_compatible": 20400, "domain_modular": 661, "domain_separate": 258990, "source_configurations": 49489, "distinct_domain_products": 11181, "notation_modular": 2792, "notation_separate": 1545125, "total_modular": 6187, "total_separate": 2349610, "all_valid_modular": 10187, "all_valid_separate": 124630149, "shared_units": 3236, "authored_units": 7236, "editors_generated": 20400, "grammars_compiled": 20400, "within_runtime_limits": 18366, "clauses": 63, "clauses_port_only": 15, "clauses_source_and_port": 23, "clauses_source_only": 23, "clauses_contradiction": 2, "clauses_constructed": 0, "clauses_cause_limit": 50, "clauses_cause_port": 6, "clauses_cause_source": 7, "clauses_cause_none": 0, "unmatched_findings": 0, "unbound_named_targets": 0, "addr_lexical": 3472, "addr_missing_name": 2112, "addr_ambiguity": 18480, "addr_unbound": 2880, "addr_other": 0, "addr_undetermined_lexical": 5714, "addr_undetermined_missing_name": 251248, "addr_undetermined_ambiguity": 116864, "addr_undetermined_unbound": 0, "addr_undetermined_other": 0, "only_coverage": 5292, "only_initialization": 4752, "only_addressability": 21984, "symbolic_product_disagreements": 0, "reference_products": 2009, "reference_untranslated": 2841, "reference_disagreements": 0, "reference_structural_disagreements": 3, "domain_reduction": 0.9974, "notation_reduction": 0.9982, "total_reduction": 0.9974, "all_valid_reduction": 0.9999, "domain_reduction_min": 0.3333, "domain_reduction_max": 0.9998, "notation_reduction_min": 0.8265, "notation_reduction_max": 0.9998, "total_reduction_min": 0.7124, "total_reduction_max": 0.9998, "shared_share": 0.4472, "decided": 125672, "decided_share": 0.2545, "editors_generated_share": 1.0, "grammars_compiled_share": 1.0, "within_runtime_limits_share": 0.9003}
+[step] audit_semantic_fragment
+[
+  {
+    "family": "sm_example",
+    "configurations": 92,
+    "counts": {
+      "realizable": 92,
+      "wellFormed": 80,
+      "exact": 80,
+      "structural_disagreements": 0,
+      "incompatible": 46,
+      "disagreements": 0,
+      "compatible": 34,
+      "illFormed": 12
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 32
+  },
+  {
+    "family": "statemachine_extended",
+    "configurations": 84,
+    "counts": {
+      "realizable": 84,
+      "wellFormed": 84,
+      "exact": 84,
+      "structural_disagreements": 0,
+      "incompatible": 41,
+      "disagreements": 0,
+      "compatible": 43
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 28
+  },
+  {
+    "family": "project_workloads",
+    "configurations": 36,
+    "counts": {
+      "realizable": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "structural_disagreements": 0,
+      "incompatible": 17,
+      "disagreements": 0,
+      "compatible": 19
+    },
+    "witness_sizes": [
+      4
+    ],
+    "witnesses": 12
+  },
+  {
+    "family": "guarded_workflows",
+    "configurations": 32,
+    "counts": {
+      "realizable": 32,
+      "wellFormed": 32,
+      "exact": 32,
+      "structural_disagreements": 0,
+      "incompatible": 23,
+      "disagreements": 0,
+      "compatible": 9
+    },
+    "witness_sizes": [
+      5
+    ],
+    "witnesses": 4
+  },
+  {
+    "family": "guarded_workflows_modular",
+    "configurations": 48,
+    "counts": {
+      "realizable": 48,
+      "wellFormed": 28,
+      "exact": 28,
+      "structural_disagreements": 0,
+      "incompatible": 24,
+      "disagreements": 0,
+      "illFormed": 20,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      5
+    ],
+    "witnesses": 8
+  },
+  {
+    "family": "statemachine_no_unique",
+    "configurations": 36,
+    "counts": {
+      "realizable": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "structural_disagreements": 0,
+      "incompatible": 32,
+      "disagreements": 0,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      3,
+      4
+    ],
+    "witnesses": 48
+  },
+  {
+    "family": "statemachine_nested",
+    "configurations": 46,
+    "counts": {
+      "realizable": 46,
+      "wellFormed": 46,
+      "exact": 46,
+      "structural_disagreements": 0,
+      "incompatible": 28,
+      "disagreements": 0,
+      "compatible": 18
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 16
+  },
+  {
+    "family": "statemachine_guarded",
+    "configurations": 96,
+    "counts": {
+      "realizable": 96,
+      "wellFormed": 84,
+      "exact": 84,
+      "structural_disagreements": 0,
+      "incompatible": 55,
+      "disagreements": 0,
+      "compatible": 29,
+      "illFormed": 12
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 32
+  }
+]
+[step] rq2_effectiveness
+{"family": "sm_example", "display": "Running example", "domain": "state machines", "role": "running example", "valid": 92, "composition_failures": 0, "structural_failures": 12, "well_formed": 80, "exact_fragment": 80, "compatible": 34, "incompatible": 58, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 16, "validated_witnesses": 32}
+{"family": "statemachine_extended", "display": "statemachine_extended", "domain": "state machines", "role": "extension", "valid": 84, "composition_failures": 0, "structural_failures": 0, "well_formed": 84, "exact_fragment": 84, "compatible": 43, "incompatible": 41, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 14, "validated_witnesses": 28}
+{"family": "statemachine_no_unique", "display": "statemachine_no_unique", "domain": "state machines", "role": "mutation", "valid": 36, "composition_failures": 0, "structural_failures": 0, "well_formed": 36, "exact_fragment": 36, "compatible": 4, "incompatible": 32, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 24, "validated_witnesses": 48}
+{"family": "statemachine_nested", "display": "statemachine_nested", "domain": "state machines", "role": "extension (nested variability)", "valid": 46, "composition_failures": 0, "structural_failures": 0, "well_formed": 46, "exact_fragment": 46, "compatible": 18, "incompatible": 28, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 8, "validated_witnesses": 16}
+{"family": "statemachine_guarded", "display": "statemachine_guarded", "domain": "state machines", "role": "extension (domain variability)", "valid": 96, "composition_failures": 0, "structural_failures": 12, "well_formed": 84, "exact_fragment": 84, "compatible": 29, "incompatible": 67, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 16, "validated_witnesses": 32}
+{"family": "project_workloads", "display": "project_workloads", "domain": "project workloads", "role": "original", "valid": 36, "composition_failures": 0, "structural_failures": 0, "well_formed": 36, "exact_fragment": 36, "compatible": 19, "incompatible": 17, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 6, "validated_witnesses": 12}
+{"family": "guarded_workflows", "display": "guarded_workflows", "domain": "guarded workflows", "role": "original", "valid": 32, "composition_failures": 0, "structural_failures": 0, "well_formed": 32, "exact_fragment": 32, "compatible": 9, "incompatible": 23, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 4, "validated_witnesses": 4}
+{"family": "guarded_workflows_modular", "display": "guarded_workflows_modular", "domain": "guarded workflows", "role": "extension (modular guards)", "valid": 48, "composition_failures": 0, "structural_failures": 20, "well_formed": 28, "exact_fragment": 28, "compatible": 4, "incompatible": 44, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 8, "validated_witnesses": 8}
+{"family": "TOTAL", "display": "TOTAL", "domain": "", "role": "", "valid": 470, "composition_failures": 0, "structural_failures": 44, "well_formed": 426, "exact_fragment": 426, "compatible": 160, "incompatible": 310, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 96, "validated_witnesses": 180}
+[step] rq2_mutations
+OK  property negative (test catalog) | baseline | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | class-absent-from-every-notation | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | representation-in-disabled-module | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | attribute-absent-from-every-notation | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | sole-textual-representation-attached-implicitly | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | several-alternative-representations-one-suffices | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | lexical-mismatch-in-flat-schema | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | repair-by-quoted-references | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | repair-by-identifier-names | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | name-uniqueness-removed | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | naming-presence-not-forced | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | no-binding-for-active-site | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | failed-condition-outside-fragment-is-undetermined | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | nested-containment-role-stays-in-fragment | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | uncontained-class-stays-in-fragment | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | extra-containment-role-stays-in-fragment | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | abstract-class-leaves-fragment | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | explicit-binding-equal-to-the-implicit-one | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | duplicate-binding-is-ill-formed | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | same-schema-outside-fragment-compatible-when-repaired | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | nonglobal-binding-on-intended-site-unsupported | UNSUPPORTED -> UNSUPPORTED 
+OK  property negative (test catalog) | incompatibility-not-masked-by-nonglobal-binding | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | nonglobal-binding-without-intention-ignored | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | inheritance-singleton-bypass-not-compatible | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | inheritance-control-without-supertype-incompatible | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | inheritance-supertyped-containment-compatible | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | inheritance-supertyped-containment-unnamed-undetermined | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | tool-input-for-an-attribute-of-an-unselected-extension | INCOMPATIBLE -> INCOMPATIBLE 
+OK  structural | conflicting-simultaneous-refinements | INCOMPATIBLE -> INCOMPATIBLE 
+OK  structural | attachment-targets-a-containment-of-the-wrong-type | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | assignment-of-a-mandatory-attribute-removed | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | mandatory-initialization-split-across-incomplete-constructors | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | split-initialization-under-the-at-least-one-intention | INCOMPATIBLE -> INCOMPATIBLE 
+OK  addressability | required-site-absent | INCOMPATIBLE -> INCOMPATIBLE 
+OK  addressability | required-site-present-control | COMPATIBLE -> COMPATIBLE 
+OK  addressability | second-containment-role-to-the-same-class | COMPATIBLE -> COMPATIBLE 
+OK  addressability | unsupported-scope-kind | UNSUPPORTED -> UNSUPPORTED 
+37/37 match the expectation
+[step] focused_examples_reference
+{"case": "coverage only: guard initialized by a constant, not displayed", "prototype": "INCOMPATIBLE", "translation_limits": ["constant initializers recorded as initialized attributes"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "repair: guard displayed", "prototype": "COMPATIBLE", "translation_limits": ["constant initializers recorded as initialized attributes"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "constructor omits mandatory name, no default", "prototype": "INCOMPATIBLE", "translation_limits": [], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "constructor omits mandatory name, declared default", "prototype": "COMPATIBLE", "translation_limits": [], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "identifier references, name without default", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "identifier references, defaulted naming attribute", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "omission", "size": 3, "bound": 4}, {"kind": "omission", "size": 3, "bound": 4}]}
+{"case": "explicit attribute intention, attribute not represented", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "explicit attribute intention, attribute represented", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "reference to a state machine named without a key", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "collision", "size": 4, "bound": 4}]}
+{"case": "reference to a state machine named by a key", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "reference to a state machine, optional key name", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "omission", "size": 3, "bound": 4}]}
+{"case": "multi-valued reference, identifier names", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "multi-valued reference, unrestricted names", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "lexical", "size": 3, "bound": 4}, {"kind": "lexical", "size": 3, "bound": 4}, {"kind": "lexical", "size": 3, "bound": 4}]}
+{"case": "opaque (Boolean) attribute alongside the name", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "references named by a Boolean attribute", "prototype": "UNSUPPORTED", "translation_limits": ["unused auxiliary terminals erased"], "reference": "UNSUPPORTED", "exact": false, "realizable": true, "agree": true, "witnesses": []}
+{"case": "references named by an integer attribute", "prototype": "UNSUPPORTED", "translation_limits": ["unused auxiliary terminals erased"], "reference": "UNSUPPORTED", "exact": false, "realizable": true, "agree": true, "witnesses": []}
+{"case": "nested R > A[*] > B[*], non-key name of B", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "collision", "size": 5, "bound": 5}]}
+{"case": "nested R > A[*] > B[*], key name of B", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "chain R.cfg[0..1] Cfg.item[0..1] Item, non-key name", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "collision", "size": 5, "bound": 5}]}
+{"case": "chain plus R.items[*] Item, non-key name", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "collision", "size": 5, "bound": 5}]}
+{"case": "optional recursion R.top[0..1] State.sub[0..1], non-key name", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": [{"kind": "collision", "size": 4, "bound": 4}]}
+{"case": "optional recursion R.top[0..1] State.sub[0..1], key name", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "realizable": true, "agree": true, "witnesses": []}
+{"case": "mandatory cycle A.b[1..1] B.a[1..1], non-key name", "prototype": "UNDETERMINED", "translation_limits": ["unused auxiliary terminals erased"], "reference": "UNDETERMINED", "exact": false, "realizable": false, "agree": true, "witnesses": []}

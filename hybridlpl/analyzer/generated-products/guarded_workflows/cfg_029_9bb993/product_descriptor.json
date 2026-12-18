@@ -1,0 +1,406 @@
+{
+  "id": "drv_guarded_workflows_cfg_9bb993c9",
+  "outcome": "COMPATIBLE",
+  "runnable": true,
+  "ecore_nsuri": "https://hlpl.org/products/guarded_workflows/cfg_9bb993c9/1.0",
+  "session_class": "Workflow",
+  "classes": [
+    {
+      "name": "Workflow",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "activities",
+          "target": "Activity",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "variables",
+          "target": "Variable",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "flows",
+          "target": "FlowEdge",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "Activity",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": [
+        {
+          "name": "guards",
+          "target": "Guard",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "Variable",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "FlowEdge",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "source",
+          "target": "Activity",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        },
+        {
+          "name": "target",
+          "target": "Activity",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    },
+    {
+      "name": "Guard",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "threshold",
+          "type": "Int",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": 0
+        }
+      ],
+      "references": [
+        {
+          "name": "varRef",
+          "target": "Variable",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    }
+  ],
+  "graphical": {
+    "mappings": [
+      {
+        "id": "activity_node",
+        "kind": "NodeMapping",
+        "domain_class": "Activity",
+        "containment": "activities",
+        "style": "ROUNDED",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      },
+      {
+        "id": "flow_edge",
+        "kind": "EdgeMapping",
+        "domain_class": "FlowEdge",
+        "containment": "flows",
+        "style": "DIRECTED_EDGE",
+        "labels": [],
+        "source_feature": "source",
+        "target_feature": "target"
+      },
+      {
+        "id": "variable_node",
+        "kind": "NodeMapping",
+        "domain_class": "Variable",
+        "containment": "variables",
+        "style": "ELLIPSE",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": false
+      }
+    ],
+    "tools": [
+      {
+        "id": "create_activity_node",
+        "kind": "CreateNode",
+        "mapping": "activity_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "STRING",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_activity_node_name",
+        "kind": "EditAttribute",
+        "mapping": "activity_node",
+        "attribute": "name",
+        "input_domain": "STRING"
+      },
+      {
+        "id": "del_activity_node",
+        "kind": "DeleteTool",
+        "mapping": "activity_node"
+      },
+      {
+        "id": "create_flow_edge",
+        "kind": "CreateEdge",
+        "mapping": "flow_edge",
+        "initializations": [
+          {
+            "feature": "source",
+            "source_kind": "ENDPOINT_SOURCE",
+            "input_domain": null,
+            "constant": null
+          },
+          {
+            "feature": "target",
+            "source_kind": "ENDPOINT_TARGET",
+            "input_domain": null,
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "del_flow_edge",
+        "kind": "DeleteTool",
+        "mapping": "flow_edge"
+      },
+      {
+        "id": "create_variable_node",
+        "kind": "CreateNode",
+        "mapping": "variable_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "ID",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_variable_node_name",
+        "kind": "EditAttribute",
+        "mapping": "variable_node",
+        "attribute": "name",
+        "input_domain": "ID"
+      },
+      {
+        "id": "del_variable_node",
+        "kind": "DeleteTool",
+        "mapping": "variable_node"
+      }
+    ]
+  },
+  "textual": {
+    "rules": [
+      {
+        "id": "prod_tf_mod_textual_vars_mod_textual_vars_Variable",
+        "name": "Variable",
+        "constructs_class": "Variable",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "var"
+          },
+          {
+            "kind": "assignment",
+            "feature": "name",
+            "terminals": [
+              "ID",
+              "STRING"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "prod_tf_mod_guard_text_mod_guard_text_Guard",
+        "name": "Guard",
+        "constructs_class": "Guard",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "when"
+          },
+          {
+            "kind": "cross_ref",
+            "site_id": "Guard.varRef#1",
+            "feature": "varRef",
+            "target_class": "Variable",
+            "ref_terminal": "ID"
+          },
+          {
+            "kind": "keyword",
+            "value": ">"
+          },
+          {
+            "kind": "assignment",
+            "feature": "threshold",
+            "terminals": [
+              "INT"
+            ]
+          },
+          {
+            "kind": "keyword",
+            "value": ";"
+          }
+        ]
+      }
+    ],
+    "terminals": [
+      {
+        "name": "WS",
+        "pattern": "/\\s+/",
+        "hidden": true
+      },
+      {
+        "name": "SL_COMMENT",
+        "pattern": "/\\/\\/[^\\n\\r]*/",
+        "hidden": true
+      },
+      {
+        "name": "ID",
+        "pattern": "/[_a-zA-Z][\\w_]*/",
+        "hidden": false
+      },
+      {
+        "name": "STRING",
+        "pattern": "/\"(\\\\.|[^\"\\\\])*\"/",
+        "hidden": false
+      },
+      {
+        "name": "INT",
+        "pattern": "/[0-9]+/",
+        "hidden": false
+      },
+      {
+        "name": "BOOLEAN",
+        "pattern": "/(true|false)/",
+        "hidden": false
+      }
+    ]
+  },
+  "integration": {
+    "document_types": [
+      {
+        "id": "doc_Workflow",
+        "is_top_level": false,
+        "is_session_document": true,
+        "semantic_type": "Workflow",
+        "owner_type": "Workflow",
+        "containment": "variables",
+        "containment_feature": "variables",
+        "entry_productions": [
+          "Variable"
+        ],
+        "entry_production": "Variable"
+      },
+      {
+        "id": "doc_Activity",
+        "is_top_level": false,
+        "is_session_document": false,
+        "semantic_type": "Activity",
+        "owner_type": "Activity",
+        "containment": "guards",
+        "containment_feature": "guards",
+        "entry_productions": [
+          "Guard"
+        ],
+        "entry_production": "Guard"
+      }
+    ],
+    "scopes": [
+      {
+        "id": "sb_mod_guard_text_Guard.varRef#1",
+        "site_id": "Guard.varRef#1",
+        "feature": "varRef",
+        "source_class": "Guard",
+        "target_class": "Variable",
+        "naming_attribute": "name",
+        "scope_kind": "GLOBAL"
+      }
+    ],
+    "constraints": [
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "Variable"
+      },
+      {
+        "kind": "LexicalDomainConstraint",
+        "attribute": "name",
+        "owner_class": "Variable",
+        "domain": "ID"
+      }
+    ]
+  },
+  "document_types": [
+    {
+      "id": "doc_Workflow",
+      "is_top_level": false,
+      "is_session_document": true,
+      "semantic_type": "Workflow",
+      "owner_type": "Workflow",
+      "containment": "variables",
+      "containment_feature": "variables",
+      "entry_productions": [
+        "Variable"
+      ],
+      "entry_production": "Variable"
+    },
+    {
+      "id": "doc_Activity",
+      "is_top_level": false,
+      "is_session_document": false,
+      "semantic_type": "Activity",
+      "owner_type": "Activity",
+      "containment": "guards",
+      "containment_feature": "guards",
+      "entry_productions": [
+        "Guard"
+      ],
+      "entry_production": "Guard"
+    }
+  ]
+}

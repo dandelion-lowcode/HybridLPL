@@ -1,0 +1,142 @@
+[
+  {
+    "family": "sm_example",
+    "configurations": 92,
+    "counts": {
+      "realizable": 92,
+      "wellFormed": 80,
+      "exact": 80,
+      "structural_disagreements": 0,
+      "incompatible": 46,
+      "disagreements": 0,
+      "compatible": 34,
+      "illFormed": 12
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 32
+  },
+  {
+    "family": "statemachine_extended",
+    "configurations": 84,
+    "counts": {
+      "realizable": 84,
+      "wellFormed": 84,
+      "exact": 84,
+      "structural_disagreements": 0,
+      "incompatible": 41,
+      "disagreements": 0,
+      "compatible": 43
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 28
+  },
+  {
+    "family": "project_workloads",
+    "configurations": 36,
+    "counts": {
+      "realizable": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "structural_disagreements": 0,
+      "incompatible": 17,
+      "disagreements": 0,
+      "compatible": 19
+    },
+    "witness_sizes": [
+      4
+    ],
+    "witnesses": 12
+  },
+  {
+    "family": "guarded_workflows",
+    "configurations": 32,
+    "counts": {
+      "realizable": 32,
+      "wellFormed": 32,
+      "exact": 32,
+      "structural_disagreements": 0,
+      "incompatible": 23,
+      "disagreements": 0,
+      "compatible": 9
+    },
+    "witness_sizes": [
+      5
+    ],
+    "witnesses": 4
+  },
+  {
+    "family": "guarded_workflows_modular",
+    "configurations": 48,
+    "counts": {
+      "realizable": 48,
+      "wellFormed": 28,
+      "exact": 28,
+      "structural_disagreements": 0,
+      "incompatible": 24,
+      "disagreements": 0,
+      "illFormed": 20,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      5
+    ],
+    "witnesses": 8
+  },
+  {
+    "family": "statemachine_no_unique",
+    "configurations": 36,
+    "counts": {
+      "realizable": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "structural_disagreements": 0,
+      "incompatible": 32,
+      "disagreements": 0,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      3,
+      4
+    ],
+    "witnesses": 48
+  },
+  {
+    "family": "statemachine_nested",
+    "configurations": 46,
+    "counts": {
+      "realizable": 46,
+      "wellFormed": 46,
+      "exact": 46,
+      "structural_disagreements": 0,
+      "incompatible": 28,
+      "disagreements": 0,
+      "compatible": 18
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 16
+  },
+  {
+    "family": "statemachine_guarded",
+    "configurations": 96,
+    "counts": {
+      "realizable": 96,
+      "wellFormed": 84,
+      "exact": 84,
+      "structural_disagreements": 0,
+      "incompatible": 55,
+      "disagreements": 0,
+      "compatible": 29,
+      "illFormed": 12
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 32
+  }
+]

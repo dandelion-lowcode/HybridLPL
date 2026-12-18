@@ -1,0 +1,6 @@
+@namespace(uri="https://hlpl.org/examples/statemachine/mod_domain_guards", prefix="statg")
+package statemachine_mod_domain_guards;
+
+class Guarded {
+  attr String[1] guard;
+}

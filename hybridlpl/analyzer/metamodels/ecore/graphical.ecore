@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="graphical" nsURI="https://hlpl.org/ecore/graphical/1.0" nsPrefix="gr" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="ShapeKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ROUNDED"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="RECTANGLE" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ELLIPSE" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ANCHOR" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="DIRECTED_EDGE" value="4"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EEnum" name="InputSourceKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="INPUT"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ENDPOINT_SOURCE" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ENDPOINT_TARGET" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="DEFAULT" value="3"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="CONTEXT_OWNER" value="4"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="CONSTANT" value="5"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="LabelMapping">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="GraphicalMapping" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="domainClass" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EClass" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="containment" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference">
+      <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+        <details key="documentation" value="Containment holding the represented objects: required for node and edge mappings, unset for reference edge mappings (they draw stored targets of a reference, not contained objects)."/>
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="style" eType="#//ShapeKind" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="labels" eType="#//LabelMapping" upperBound="-1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//GraphicalMapping" name="NodeMapping">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isEndpointEligible" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//GraphicalMapping" name="EdgeMapping">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sourceFeature" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="targetFeature" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sourceEndpoint" eType="#//NodeMapping"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="targetEndpoint" eType="#//NodeMapping"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//GraphicalMapping" name="ReferenceEdgeMapping">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Draws each stored target of a non-containment reference as an edge from the owner's node to the target's node. domainClass is the reference owner; labels are attributes of the reference target."/>
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reference" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="sourceNode" eType="#//NodeMapping" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="targetNode" eType="#//NodeMapping" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InputBinding">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="domain" lowerBound="1">
+      <eType href="constraints.ecore#//LexicalDomain" xsi:type="ecore:EEnum"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InitializationBinding">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="feature" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EStructuralFeature" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="sourceKind" eType="#//InputSourceKind" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inputBinding" eType="#//InputBinding" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="constantValue" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="EditingTool" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mapping" eType="#//GraphicalMapping" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="CreateNode">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="initializations" eType="#//InitializationBinding" upperBound="-1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="CreateEdge">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="initializations" eType="#//InitializationBinding" upperBound="-1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="EditAttribute">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="attribute" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EAttribute" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inputBinding" eType="#//InputBinding" lowerBound="1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="EditReference">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reference" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EReference" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="DeleteTool"/>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="ConnectReference">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Adds a target to the owner's reference by drawing an edge (replaces the target of a single-valued reference); mapping is a ReferenceEdgeMapping."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//EditingTool" name="DisconnectReference">
+    <eAnnotations source="http://www.eclipse.org/emf/2002/GenModel">
+      <details key="documentation" value="Removes a target from the owner's reference by deleting its edge; mapping is a ReferenceEdgeMapping."/>
+    </eAnnotations>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="GraphicalFragment">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="mappings" eType="#//GraphicalMapping" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="tools" eType="#//EditingTool" upperBound="-1" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

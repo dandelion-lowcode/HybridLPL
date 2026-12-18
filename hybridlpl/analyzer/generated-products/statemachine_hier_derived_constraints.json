@@ -1,0 +1,19 @@
+{
+  "family_id": "statemachine_hier",
+  "derivation_method": "direct_symbolic_z3",
+  "active_obligations_count": 36,
+  "derived_constraints": [
+    {
+      "uvl_constraint": "GraphicalStates | TextualStates",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GraphicalTransitions | TextualTransitions",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "!TextualTransitions | !UnrestrictedNames | QuotedReferences",
+      "kind": "symbolic_prime_implicant"
+    }
+  ]
+}

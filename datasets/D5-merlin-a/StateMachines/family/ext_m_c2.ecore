@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="statemachine_m_c2" nsURI="http://StateMachine.org/PL/m_c2" nsPrefix="smpl_m_c2">
+  <eClassifiers xsi:type="ecore:EClass" name="AbstractTransitionExt_c2">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="beenProcessed" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" defaultValueLiteral="false" />
+  </eClassifiers>
+</ecore:EPackage>

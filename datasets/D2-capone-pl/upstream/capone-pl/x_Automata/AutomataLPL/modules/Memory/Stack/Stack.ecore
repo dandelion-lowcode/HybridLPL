@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="autopl" nsURI="http://Automata/PL/Memory" nsPrefix="autopl">
+  <eAnnotations source="features">
+    <details key="file" value="Automata.xml"/>
+  </eAnnotations>
+  <eClassifiers xsi:type="ecore:EClass" name="State"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Automaton">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackAlphabet" lowerBound="1"
+        eType="#//Alphabet" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="initialStackSymbol" lowerBound="1"
+        eType="#//Symbol"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stack" lowerBound="1" eType="#//Stack"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Stack">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="first" eType="#//StackElement"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="last" eType="#//StackElement"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="StackElement">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="symbol" lowerBound="1"
+        eType="#//Symbol"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="next" eType="#//StackElement"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Alphabet"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Symbol"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Transition">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackCheck" lowerBound="1"
+        eType="#//Symbol"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackPush1" eType="#//Symbol"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackPush2" eType="#//Symbol"/>
+  </eClassifiers>
+</ecore:EPackage>

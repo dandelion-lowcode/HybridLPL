@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="rdpl_m_Foreign" nsURI="http://AdaptiveRelationalDDBB/PL/m_Foreign" nsPrefix="rdpl_m_Foreign">
+  <eClassifiers xsi:type="ecore:EClass" name="ForeignKey">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="references" lowerBound="1" eType="ecore:EClass base.ecore#//Table" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="columns" ordered="false" lowerBound="1" upperBound="-1" eType="ecore:EClass base.ecore#//Column" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TableExt_Foreign">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="foreignKeys" ordered="false" upperBound="-1" eType="#//ForeignKey" containment="true" />
+  </eClassifiers>
+</ecore:EPackage>

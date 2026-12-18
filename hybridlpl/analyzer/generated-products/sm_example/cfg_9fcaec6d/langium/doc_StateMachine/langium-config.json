@@ -1,0 +1,13 @@
+{
+  "projectName": "hlpl_doc_StateMachine",
+  "languages": [
+    {
+      "id": "doc_StateMachine",
+      "grammar": "doc_StateMachine.langium",
+      "fileExtensions": [
+        ".doc_StateMachine"
+      ]
+    }
+  ],
+  "out": "generated"
+}

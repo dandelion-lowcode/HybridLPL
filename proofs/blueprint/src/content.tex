@@ -1,0 +1,889 @@
+% Content of the blueprint, shared by the print version (print.tex) and the
+% web version (web.tex). No preamble and no \begin{document} here.
+% Statements follow the final paper; proofs follow the constructions of the Lean
+% development in ../../lean/HybridPLCore (authoritative for what is proved).
+
+\sloppy% long Lean identifiers in running text
+\section{Introduction}
+
+This document proves the theoretical core of the paper: Theorem~\ref{thm:composition} (Composition Equivalence and Order Independence), Theorem~\ref{thm:correspondence} (Family-Based Correspondence), the bounded witness models (Witness Lemma), Lemma~\ref{lem:exact} (Exact Addressability), the target-wise characterization (Lemma~\ref{lem:targetwise}), and Theorem~\ref{thm:semantic} (Semantic Soundness and Restricted Exactness). Sections~\ref{sec:families}--\ref{sec:symbolic} restate the definitions that the proofs need. The four numbered results keep the numbers, titles, and wording of the paper. The Witness Lemma, a paragraph in the paper, is unnumbered. Definitions are numbered separately, and auxiliary lemmas are lettered (Lemma~A, B, \dots).
+
+In the web version, every statement names the Lean~4 declarations of the development \code{HybridPLCore} that state and prove it, and the proofs describe the constructions used in Lean. Section~\ref{sec:correspondence} maps the results of the paper to this document and to Lean, and lists where the formal statements differ in form from the paper.
+
+\paragraph{Running example.} The paper illustrates the analysis with a family of state-machine languages.
+\begin{itemize}
+  \item \emph{Abstract syntax} (three classes). A \code{StateMachine} contains \code{State}s (role \code{states}) and \code{Transition}s (role \code{transitions}); both roles are repeatable and optional. Every state has a mandatory key \code{name} of type \code{String}. Every transition has single-valued references \code{source} and \code{target} to states and, when feature \code{Guards} is selected, a mandatory \code{guard} attribute.
+  \item \emph{Features and refinements.} \code{Domain} selects exactly one of \code{IdentifierNames}, which restricts to \code{ID} the lexical domain of \code{State.name} and of the tool inputs that set it, and \code{UnrestrictedNames}; \code{Guards} is optional. \code{Notation} requires at least one of \code{Graphical} and \code{Textual}. \code{Graphical} draws states and, with \code{GraphicalTransitions}, transitions, and only then admits \code{GuardInput}. \code{Textual} provides \code{TextualStates}, \code{TextualTransitions}, or both. \code{TextualTransitions} admits \code{QuotedReferences}, which replaces the terminal \code{ID} of both transition reference sites by \code{STRING}.
+  \item \emph{Design intentions.} States, their names, transitions, and guards must be represented. Every creation operation of a transition and at least one of a state must initialize their mandatory features. Every textual site that references a state must address every state.
+\end{itemize}
+The paper reports that 34 of the 92 valid configurations yield compatible products and derives, among others, the structural constraint $\code{GuardInput}\Rightarrow\code{Guards}$ and the addressability constraint $(\code{TextualTransitions}\land\code{UnrestrictedNames})\Rightarrow\code{QuotedReferences}$. Lean does not mechanize the example as a whole, and its numbers are those of the paper. Lean checks smaller families with the same patterns, such as the repair of a lexical mismatch by a terminal replacement or a domain restriction (\code{lexical\_mismatch\_and\_feature\_repairs}) and the narrowing of tool inputs by an attribute refinement (\code{toolInit\_refinement\_wellFormed}).
+
+\section{Correspondence with the Paper}
+\label{sec:correspondence}
+
+The results of the paper map to this document and to Lean as follows.
+\begin{itemize}
+  \item \emph{Theorem~1}: Theorem~\ref{thm:composition}. Lean: \code{specialize\_checked\_eq\_direct}, \code{specialize\_lift\_eq\_deriveDirect}, \code{failure\_perm}, \code{compose\_order\_independent}, \code{validComposition\_perm}, \code{validComposition\_unique}, \code{compose\_success\_iff}.
+  \item \emph{Theorem~2}: Theorem~\ref{thm:correspondence}. Lean: \code{evalCheckedFamily\_direct}, \code{symbolic\_conflict\_iff\_failure}, \code{eval\_analyzeFamilySym\_eq\_analyzeProduct}.
+  \item \emph{Realizability}: Definition~\ref{def:realizable}. Lean: \code{RealizableSchema}, \code{checkRealizable\_iff}.
+  \item \emph{Bounded witness models}, $\beta(A)=(n+1)k$: Definition~\ref{def:bound} and the Witness Lemma. Lean: \code{modelBound}, \code{maxComp}, \code{realizable\_has\_admissible\_model}, \code{every\_class\_two\_instances}, \code{no\_single\_instance\_class}.
+  \item \emph{Lemma~1}: Lemma~\ref{lem:exact}. Lean: \code{exact\_site\_addressability} and \code{bounded\_site\_counterexample} (site level), which rest on the per-binding theorems \code{bindingDesignOk\_implies\_resolves} (sufficiency) and \code{not\_bindingDesignOk\_counterexample} (necessity with the bound); see Remark~\ref{rem:exact-lean}.
+  \item \emph{Site modes} (every-site, some-site, target-wise, required site): Definitions~\ref{def:intentions}, \ref{def:tw}, and~\ref{def:addroutcome}. Lean: \code{SiteWideAddressable}, \code{AddrReqDesignOk}, \code{productAddrReqIncompat}, \code{productAddrReqUndeterm}.
+  \item \emph{Target-wise characterization via eligible keys}: Definition~\ref{def:tw} and Lemma~\ref{lem:targetwise}. Lean: \code{TwEligible}, \code{TwGuaranteed}, \code{twGuaranteed\_sound}, \code{targetWise\_counterexample}, \code{exact\_targetWise\_addressability}, \code{exact\_addrReq\_addressability}.
+  \item \emph{Outcomes, exact fragment, $B$, $\Phi_{\outc{C}}$, $\Phi_{\outc{I}}$, $\Phi_{\outc{D}}$, $\Phi_{\outc{U}}$, conservative and strict constraints}: Definitions~\ref{def:outcome}, \ref{def:exact}, \ref{def:B}, \ref{def:phi}, and~\ref{def:restrictions}. Lean: \code{analyzeProduct}, \code{ExactFragment}, \code{InExactFragment}, \code{compositionConflict}, \code{phiC}, \code{phiI}, \code{checkedPhiC}, \code{checkedExport}.
+  \item \emph{Theorem~3}: Theorem~\ref{thm:semantic}. Lean: \code{checked\_positive}, \code{checked\_export\_never\_excludes}, \code{checked\_exact}, \code{checked\_weakest\_restriction}, \code{symbolic\_conflict\_iff\_failure}.
+\end{itemize}
+
+\paragraph{Differences in form between the paper and Lean.}
+\begin{romanlist}
+  \item \emph{Lemma~1.} Lean proves the lemma per binding, adds the hypothesis that the target class of the site is the target class of its reference, and states the declaration condition through inheritance. The added hypothesis holds for every site of a well-formed product, and the paper applies Lemma~1 only to such sites. Remark~\ref{rem:exact-lean} gives the exact correspondence.
+  \item \emph{Validity of configurations.} Lean proves Theorems~\ref{thm:composition} and~\ref{thm:correspondence} and parts (i) and (ii) of Theorem~\ref{thm:semantic} for every configuration, valid or not. Validity matters only for the implication relative to $F$ in Theorem~\ref{thm:semantic}(iii).
+  \item \emph{Bound of the witness model.} The paper bounds the witness model by $\beta(A)=(n+1)k$. Lean proves the sharper bound $nk$ for it, and $(n+1)k$ for the models with two instances of a class.
+  \item \emph{Terminology.} In Lean, the paper's creation operations, initialization intentions, and \textsc{Every-Operation} obligation are called constructors, \code{ConstrReq}, and \code{everyEnabled}, and $\mathsf{GoodProduct}(c)$ is \code{SemanticProduct f c} for the fixed family \code{f}.
+\end{romanlist}
+
+\section{Language Families and Derivation}
+\label{sec:families}
+
+\subsection{Families, Modules, and Languages}
+
+\begin{definition}[Feature model and configurations]\label{def:fm}
+  \lean{HybridPLCore.ValidConfig, HybridPLCore.BImplies}\leanok
+  A feature model is a propositional formula $F$ over a finite set of features. A \emph{configuration} $c$ assigns a Boolean value to each feature and is \emph{valid} when $c\models F$. A \emph{presence condition} is a propositional formula over the features. A formula $\psi$ implies a formula $\phi$ \emph{relative to $F$} when $c\models\psi$ implies $c\models\phi$ for every valid $c$.
+\end{definition}
+
+\begin{definition}[Languages]\label{def:language}
+  \lean{HybridPLCore.HybridLanguage, HybridPLCore.AbstractSyntax, HybridPLCore.RefEdgeMapping, HybridPLCore.ClassDecl, HybridPLCore.DisjAttrInv, HybridPLCore.AbstractSyntax.conforms, HybridPLCore.AbstractSyntax.meets, HybridPLCore.AbstractSyntax.inherits, HybridPLCore.AbstractSyntax.NoInheritance}\leanok
+  A \emph{language} $L$ has no root class. It consists of finite \emph{top-level lists} of declarations, grouped by model kind:
+  \begin{itemize}
+    \item \emph{abstract syntax}: classes (each concrete or abstract, with the list of all its superclasses, i.e., the transitive closure), attributes (owner class, lexical domain $\code{ID}$, $\code{String}$, $\code{Int}$, or an opaque datatype, and flags \emph{required}, \emph{has default}, and \emph{key}), references (owner and target classes, and flags \emph{containment}, \emph{required}, and \emph{upper bound one}), and presence invariants $(C,[a_1,\dots,a_n])$ over attributes $a_1,\dots,a_n$ of class $C$;
+    \item \emph{graphical syntax}: node mappings (represented class, containment, attribute labels, and a flag \emph{endpoint} stating whether edges can be drawn from or to its nodes), edge mappings (represented class, containment, source and target references, labels), reference-edge mappings (a non-containment reference drawn as an edge between the nodes of a source and a target node mapping, with labels), and creation tools (mapping, created class, initialized attributes with input domains, and initialized references);
+    \item \emph{textual syntax}: declared terminals and productions (semantic type, called productions, attribute assignments with accepted terminals, and \emph{reference sites}, each with a referenced reference, a target class, and a list of accepted terminals);
+    \item \emph{syntax bindings}: document attachments (entry production, owner class, containment) and scope bindings (site, scope kind, global or not, and naming attribute);
+    \item \emph{design intentions}: representation intentions (a class, optionally one of its attributes), initialization intentions (a class and a mode, at-least-one or every-operation), and addressability intentions (a reference, a mode, every-site, some-site, or target-wise, and a flag \emph{site required}).
+  \end{itemize}
+  Each declaration has an identifier. Some properties of declarations are \emph{refinable}, and a \emph{property key} $k$ identifies one refinable property of one declaration, such as the lexical domain of an attribute or the accepted terminals of a reference site. The input domain of a tool initialization of an attribute is refinable under the key of the lexical domain of that attribute, so refining the attribute also narrows the tool inputs that set it. A declaration \emph{declares} the keys of its own refinable properties; a tool declares no key.
+
+  Class $c$ \emph{conforms} to class $d$, $c\preceq d$, when $c=d$ or a declaration of $c$ lists $d$ among its superclasses. Classes $c$ and $d$ \emph{meet} when $c=d$ or some declared class conforms to both, and $c$ \emph{inherits} from $d$ when every declared class that conforms to $c$ conforms to $d$. A class \emph{has} an attribute or reference when it conforms to its owner, that is, when it declares or inherits it. The abstract syntax has \emph{no inheritance} when no class has a superclass; then conformance and meeting are equality, and a declared class inherits from $d$ if and only if it equals $d$.
+\end{definition}
+
+\begin{definition}[Well-formedness]\label{def:wf}
+  \lean{HybridPLCore.WellFormed, HybridPLCore.TypedRefEdge, HybridPLCore.TypedSite, HybridPLCore.TypedBinding, HybridPLCore.DeclaredSupers}\leanok
+  A language $L$ is \emph{structurally well-formed}, $\mathsf{WF}(L)$, when:
+  \begin{itemize}
+    \item \emph{identifiers} are pairwise distinct within each declaration group (classes; attributes; references; node, edge, and reference-edge mappings together; tools; productions; sites; attachments; bindings);
+    \item \emph{abstract syntax}: all superclasses of declared classes, all attribute owners, and all reference endpoints are declared, and every invariant of $C$ lists attributes that $C$ has;
+    \item \emph{node and edge mappings} name a containment that can hold their class (the class conforms to the target of the containment) and labels that their class has, and an edge mapping names source and target references that its class has;
+    \item \emph{reference-edge mappings} name a declared non-containment reference, a source node mapping whose class conforms to the owner of the reference, a target node mapping whose class conforms to its target, and labels that the target class has;
+    \item \emph{tools} belong to a node or edge mapping of their class, and initialize references that this class has and attributes that this class has, the latter with an input domain equal to the lexical domain of the attribute;
+    \item \emph{productions} have a declared semantic type, call declared productions, and assign attributes that their semantic type has, using declared terminals;
+    \item \emph{sites} refer to a declared reference, every declaration of which is a non-containment reference whose owner the semantic type of the production conforms to and whose target class is the target class of the site;
+    \item \emph{attachments} have compatible entry productions;
+    \item \emph{bindings} name a declared site whose target class has the naming attribute, and all bindings of the same site agree on scope kind and naming attribute; and
+    \item \emph{intentions} name declared classes and non-containment references, and the attribute of a representation intention is one that its class has.
+  \end{itemize}
+\end{definition}
+
+Apart from identifier distinctness, every condition of Definition~\ref{def:wf} is a Boolean combination of conditions of the form ``every (or some) declaration of a top-level list, or of a list inside a declaration, satisfies a decidable condition on declaration contents''. Conformance is such a condition on the class declarations. Distinctness of the identifiers of a list does not depend on the order of the list.
+
+\begin{definition}[Modules and families]\label{def:module}
+  \lean{HybridPLCore.LanguageModule, HybridPLCore.LanguageFamily}\leanok
+  \uses{def:language}
+  A \emph{language module} $m$ has a presence condition $\pi(m)$, a list of contributed declarations for each top-level list, and a list of \emph{refinements}. A refinement $(k\mapsto v)$ prescribes value $v$ for property key $k$ and is either \emph{required} or \emph{conditional}. Additions and extensions are contributions: an extension contributes, for instance, an attribute owned by a class that another module declares. A \emph{family} $\mathcal F=(F,M)$ consists of a feature model $F$ and a finite list $M$ of modules.
+\end{definition}
+
+\subsection{Direct Composition}
+
+\begin{definition}[Active modules and effective refinements]\label{def:active}
+  \lean{HybridPLCore.effectiveRefs, HybridPLCore.deriveProductDirect}\leanok
+  \uses{def:module,def:fm}
+  For a configuration $c$, the active modules $M_c=\{m\in M\mid c\models\pi(m)\}$ are ordered as in $M$. For a list $N$ of modules, the \emph{effective refinements} $\mathsf{Eff}(N)$ are the required refinements of the modules of $N$, in order, followed by the conditional refinements of the modules of $N$ whose key is declared by some module of $N$.
+\end{definition}
+
+\begin{definition}[Assembly and checked composition]\label{def:checked}
+  \lean{HybridPLCore.composeModules, HybridPLCore.applyAttrRefinements, HybridPLCore.applyToolRefinements, HybridPLCore.closeProduct, HybridPLCore.composeChecked, HybridPLCore.Replacement, HybridPLCore.Consistent}\leanok
+  \uses{def:active,def:wf}
+  Let $N$ be a list of modules and $R=\mathsf{Eff}(N)$. The \emph{raw composite} of $N$ concatenates, for each top-level list, the contributions of the modules of $N$ in order, and replaces every refinable property value by the value of the first refinement of $R$ on its key, if any. In particular, a refinement of the lexical domain of an attribute replaces both that domain and the input domain of every tool initialization of the attribute. $R$ is \emph{consistent} when any two of its refinements on the same key prescribe the same value. A value $v'$ satisfies $\mathsf{Replacement}(R,k,v,v')$ for original value $v$ when every refinement of $R$ on $k$ prescribes $v'$, and $v'=v$ if there is none. \emph{Checked composition} of $N$ runs three checks in order: it fails if $R$ is inconsistent, then if some key of $R$ is not declared by the raw composite, and then if the raw composite is not structurally well-formed. Otherwise it succeeds and returns the raw composite.
+\end{definition}
+
+\begin{definition}[Valid composition and failure formula]\label{def:validcomp}
+  \lean{HybridPLCore.ValidComposition, HybridPLCore.compositionConflict}\leanok
+  \uses{def:checked}
+  $\mathsf{ValidComp}(N,L)$ holds when $L$ is structurally well-formed, every key of $\mathsf{Eff}(N)$ is declared by $L$, and $L$ is obtained from the contributions of $N$, concatenated in order, by giving every refinable property a value that satisfies $\mathsf{Replacement}$ for $\mathsf{Eff}(N)$. A propositional formula $B$ \emph{characterizes checked composition failure} when, for every valid configuration $c$, $c\models B$ if and only if there is no $L$ with $\mathsf{ValidComp}(M_c,L)$. Lemma~\ref{lem:failure} constructs such a formula from the lifted family.
+\end{definition}
+
+\subsection{Lifting and Specialization}
+
+\begin{definition}[Guarded lists, lifting, and specialization]\label{def:lifting}
+  \lean{HybridPLCore.liftModules, HybridPLCore.liftFamily, HybridPLCore.filterGuarded, HybridPLCore.specializeLifted, HybridPLCore.specializeChecked}\leanok
+  \uses{def:module,def:checked}
+  A \emph{guarded list} is a list of pairs $(g,x)$ of a presence condition and an element; $\filt$ keeps, in order, the elements whose guard holds in $c$. \emph{Lifting} the family (called merging in the paper) yields the variability-aware language model $\hatL$. Each top-level list of $\hatL$ concatenates, over $m\in M$, the pairs $(\pi(m),x)$ for the contributions $x$ of $m$. The guarded refinements of $\hatL$ are the pairs $(\pi(m),r)$ for the required refinements $r$ of each $m\in M$, followed by the pairs
+  \[
+    \Bigl(\pi(m)\land\bigvee\{\pi(m')\mid m'\in M\text{ declares the key of }r\},\;r\Bigr)
+  \]
+  for the conditional refinements $r$ of each $m\in M$, where the empty disjunction is false. \emph{Specializing} $\hatL$ under $c$ applies $\filt$ to every guarded list and then performs checked composition (Definition~\ref{def:checked}) on the filtered contributions and refinements.
+\end{definition}
+
+Two languages are \emph{structurally equivalent}, $L\equiv K$, when each top-level list of $L$ is a permutation of the corresponding list of $K$; the declarations themselves are unchanged. ``Up to contribution order'' means up to $\equiv$.
+
+\subsection{Composition Equivalence}
+
+\begin{auxlemma}[Filtering commutes with aggregation]\label{lem:filter}
+  \lean{HybridPLCore.filterGuarded_flatMap}\leanok
+  \uses{def:lifting,def:active}
+  For every top-level list, $\filt$ applied to its lifted guarded list equals the concatenation, over $m\in M_c$ in order, of the contributions of $m$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  By induction on $M$; the case $M=[]$ is immediate. For $M=m::M'$, the lifted list is the block $[(\pi(m),x)\mid x\text{ contributed by }m]$ followed by the lifted list of $M'$, and filtering distributes over concatenation. The block is kept entirely if $c\models\pi(m)$, that is, if $m\in M_c$, and dropped otherwise (all its pairs share the guard $\pi(m)$). The induction hypothesis handles $M'$.
+\end{proof}
+
+\begin{auxlemma}[Effective refinements]\label{lem:effective}
+  \lean{HybridPLCore.liftRefs_spec}\leanok
+  \uses{def:lifting,def:active}
+  $\filt$ applied to the lifted refinements equals $\mathsf{Eff}(M_c)$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:filter}
+  The required part is handled as in Lemma~\ref{lem:filter}. A conditional refinement $r$ of module $m$ is kept if and only if $c\models\pi(m)$ and $c\models\pi(m')$ for some $m'\in M$ declaring the key of $r$, that is, if and only if $m\in M_c$ and some module of $M_c$ declares the key. Filtering preserves order, and in both lists the conditional part follows the required part.
+\end{proof}
+
+\begin{auxlemma}[Checked composition]\label{lem:checked}
+  \lean{HybridPLCore.compose_success_iff, HybridPLCore.validComposition_unique}\leanok
+  \uses{def:checked,def:validcomp}
+  For every list $N$ of modules and language $L$, checked composition of $N$ succeeds with result $L$ if and only if $\mathsf{ValidComp}(N,L)$. In particular, at most one $L$ satisfies $\mathsf{ValidComp}(N,L)$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  Let $R=\mathsf{Eff}(N)$. We first observe that, if $R$ is consistent, first-match lookup yields, for every key $k$ and original value $v$, the unique value satisfying $\mathsf{Replacement}(R,k,v,\cdot)$: the common value of the refinements of $R$ on $k$, or $v$ if there is none.
+
+  ($\Rightarrow$) If checked composition succeeds with $L$, then $R$ is consistent, its keys are declared, $L$ is the raw composite, and $\mathsf{WF}(L)$. By the observation, the raw composite gives every property a value satisfying $\mathsf{Replacement}$, so $\mathsf{ValidComp}(N,L)$.
+
+  ($\Leftarrow$) Suppose $\mathsf{ValidComp}(N,L)$. Then $R$ is consistent: if two refinements on a key $k$ prescribed different values, no value could satisfy $\mathsf{Replacement}(R,k,v,\cdot)$, since every refinement on $k$ must prescribe it. By the observation, the replacement values of $L$ coincide with first-match lookup, so $L$ is the raw composite. Its keys are declared and it is well-formed, so checked composition succeeds with $L$. Uniqueness holds because checked composition is a function of $N$.
+\end{proof}
+
+\begin{theorem}[Composition Equivalence and Order Independence]\label{thm:composition}
+  \lean{HybridPLCore.specialize_lift_eq_deriveDirect, HybridPLCore.specialize_checked_eq_direct, HybridPLCore.compose_success_iff, HybridPLCore.validComposition_unique, HybridPLCore.validComposition_perm, HybridPLCore.compose_order_independent, HybridPLCore.failure_perm, HybridPLCore.StructuralEquiv, HybridPLCore.StructuralEquiv.wf}\leanok
+  \uses{def:lifting,def:validcomp}
+  For every valid configuration $c$, permuting the active language modules preserves the success or failure of direct checked composition. Successful results are unique up to contribution order. Moreover, specializing $\hatL$ under $c$ yields the same outcome and, upon success, the same derived language product $L_c$ as direct composition.
+\end{theorem}
+\begin{proof}
+  \leanok
+  \uses{lem:filter,lem:effective,lem:checked}
+  \emph{Specialization equals direct composition.} Filtering the lifted top-level lists yields the concatenated contributions of $M_c$ (Lemma~\ref{lem:filter}), and filtering the lifted refinements yields $\mathsf{Eff}(M_c)$ (Lemma~\ref{lem:effective}). Specialization and direct composition of $M_c$ therefore run checked composition on identical inputs and return the same failure or the same product $L_c$.
+
+  \emph{Order independence.} Let $N$ be a permutation of $M_c$ and $L$ a language with $\mathsf{ValidComp}(M_c,L)$. We construct a valid composition of $N$.
+  \begin{romanlist}
+    \item Each top-level contribution list of $N$ is a permutation of that of $M_c$ (the same blocks in another order).
+    \item $\mathsf{Eff}(N)$ is a permutation of $\mathsf{Eff}(M_c)$: the required parts are permuted blocks, and so are the filtered conditional parts, because whether a module of the list declares a key depends only on the set of modules.
+    \item $\mathsf{Replacement}$, consistency, and key declaration depend only on membership in the refinement and declaration lists. The replacement values chosen for $L$ therefore satisfy $\mathsf{Replacement}$ for $\mathsf{Eff}(N)$, and all keys of $\mathsf{Eff}(N)$ are declared.
+    \item Assigning these values to the contributions of $N$ yields a language $K\equiv L$.
+    \item $\mathsf{WF}$ is invariant under $\equiv$: distinctness of identifiers does not depend on order, and every other condition of Definition~\ref{def:wf} is a membership condition.
+  \end{romanlist}
+  Hence $\mathsf{ValidComp}(N,K)$ with $K\equiv L$. By symmetry, a valid composition of $N$ yields one of $M_c$. By Lemma~\ref{lem:checked}, success and failure of checked composition are preserved, the result for a fixed order is unique, and results for different orders are structurally equivalent. The argument never uses $c\models F$.
+\end{proof}
+
+In the running example, when \code{TextualTransitions} and \code{QuotedReferences} are selected, the presence condition of the lifted refinement of the transition reference sites holds, so specialization keeps the refinement and the sites accept \code{STRING}, as in direct composition. Likewise, when \code{IdentifierNames} is selected, refining the lexical domain of \code{State.name} to \code{ID} also narrows the input of the tool that creates states, so the two domains agree and the product is well-formed.
+
+\section{Products and Compatibility}
+
+\subsection{Reachability, Coverage, and Initialization}
+
+\begin{definition}[Grammar reachability]\label{def:reach}
+  \lean{HybridPLCore.prodReachable, HybridPLCore.Reachable, HybridPLCore.reachable_iff_mem}\leanok
+  \uses{def:language}
+  $\mathsf{Reach}(L)$ is the least set of production identifiers that contains the entry production of every attachment of $L$ and contains the calls of every production of $L$ whose identifier it contains. A production is \emph{reachable} when its identifier belongs to $\mathsf{Reach}(L)$. A reference site is \emph{active} when it belongs to a reachable production.
+\end{definition}
+
+\begin{definition}[Representational coverage]\label{def:coverage}
+  \lean{HybridPLCore.Represented, HybridPLCore.SemanticRepCoverageOk}\leanok
+  \uses{def:reach}
+  A class $C$ is \emph{represented} in $L$ when some node or edge mapping represents $C$ or some reachable production has semantic type $C$. An attribute $a$ of $C$ is represented when $C$ has $a$ and some mapping labels it or some reachable production assigns it. $L$ satisfies \emph{representational coverage} when the element of every representation intention is represented.
+\end{definition}
+
+\begin{definition}[Initialization adequacy]\label{def:init}
+  \lean{HybridPLCore.EnabledOperation, HybridPLCore.ConstructorAdequate, HybridPLCore.RefDrawn, HybridPLCore.mandAttrsOf, HybridPLCore.mandRefsOf, HybridPLCore.InitSatisfied, HybridPLCore.SemanticInitAdequacyOk}\leanok
+  \uses{def:reach}
+  The \emph{creation operations} $O_L(C)$ of a class $C$ are the creation tools creating $C$ and the reachable productions with semantic type $C$. The \emph{mandatory features} $N_L(C)$ are the required attributes without default and the required non-containment references that $C$ has. A reference $f$ \emph{can be drawn} when some endpoint node mapping of $L$ represents a class that conforms to the target class of $f$, since an edge connects displayed endpoints only. The \emph{footprint} $J_L(o)$ of a production contains the attributes it assigns and the references of its sites. The footprint of a tool contains the attributes it initializes and those references it initializes that can be drawn. $L$ satisfies \emph{initialization adequacy} when, for every initialization intention for $C$, some $o\in O_L(C)$ has $N_L(C)\subseteq J_L(o)$ (at-least-one), or $O_L(C)\neq\varnothing$ and every $o\in O_L(C)$ has $N_L(C)\subseteq J_L(o)$ (every-operation).
+\end{definition}
+
+\subsection{Admissible Models and Addressability}
+
+\begin{definition}[Admissible models]\label{def:admissible}
+  \lean{HybridPLCore.SemObj, HybridPLCore.DomainModel, HybridPLCore.Admissible, HybridPLCore.ClosedObjectGraph, HybridPLCore.RefMultiplicityOk, HybridPLCore.admissible_iff_exact}\leanok
+  \uses{def:language}
+  A \emph{model} $X$ of abstract syntax $A$ is a finite list of objects. Each object has an identity (a natural number), a class, at most one parent link $(p,r)$ to the object with identity $p$ through a containment reference $r$, partial attribute values, and, for each non-containment reference, a finite collection of stored targets (identities). An object without a parent link is \emph{top-level}; any class may have top-level instances. An object is an \emph{instance} of every class to which its class conforms. $X$ is \emph{admissible}, $X\in\mathcal X(A)$, when:
+  \begin{romanlist}
+    \item every object has a declared concrete class, and distinct objects have distinct identities;
+    \item every parent link $(p,r)$ of an object $o$ names an object $p$ of $X$ and a declared containment $r$ such that $p$ is an instance of the owner of $r$ and $o$ is an instance of its target; a containment with upper bound one has at most one child per parent; every instance of the owner of a required containment has a child through it; and some rank on identities decreases from every object to its parent, so containment is acyclic and forms a forest;
+    \item every stored attribute value belongs to a declared attribute that the class of its object has; every value of an attribute $a$ lies in the lexical domain of $a$; every instance of the owner of a required attribute without default stores it; and for every invariant $(C,[a_1,\dots,a_n])$, every instance of $C$ stores some $a_i$;
+    \item every stored non-containment reference is a declared non-containment reference that the class of its object has; every stored target is the identity of an object of $X$ that is an instance of the target class; required references store at least one target, and references with upper bound one store at most one;
+    \item two instances of the owner class of a key attribute that store the same value of that attribute have the same identity.
+  \end{romanlist}
+  Without inheritance, the instances of a class $C$ are the objects of class $C$, and classes are matched exactly. For attribute $a$, $\mathsf{present}(a)$ holds of an object when it stores a value for $a$.
+\end{definition}
+
+\begin{definition}[Lexical layer]\label{def:lexical}
+  \lean{HybridPLCore.LexDomain, HybridPLCore.SemVal, HybridPLCore.Spelling, HybridPLCore.acceptsSpelling, HybridPLCore.decodeSpelling, HybridPLCore.inLexDomain, HybridPLCore.domainLeq, HybridPLCore.LexDomain.isSupportedNaming, HybridPLCore.sampleValForDomain, HybridPLCore.hardWitnessVal}\leanok
+  Values are identifiers, non-identifier strings, integers, and the tokens of each opaque datatype (e.g., Boolean, floating point, or enumeration datatypes); identifiers, non-identifier strings, and tokens are indexed by natural numbers. The lexical domain $\code{ID}$ contains the identifiers, $\code{String}$ the identifiers and non-identifier strings, $\code{Int}$ the integers, and an opaque datatype its own tokens. A terminal accepts spellings and decodes each accepted spelling to the value it denotes: $\code{ID}$ accepts the bare spellings of identifiers, $\code{STRING}$ accepts these and the quoted spellings of identifiers and of non-identifier strings, and $\code{INT}$ accepts the spellings of integers. No terminal decodes to a token of an opaque datatype. A domain $d$ is \emph{covered} by terminal $t$, $d\sqsubseteq t$, in exactly the cases $\code{ID}\sqsubseteq\code{ID}$, $\code{ID}\sqsubseteq\code{STRING}$, $\code{String}\sqsubseteq\code{STRING}$, and $\code{Int}\sqsubseteq\code{INT}$. The \emph{supported naming domains} are $\code{ID}$ and $\code{String}$. For a domain $d$ and $k\in\mathbb N$, the \emph{sample value} $\sigma(d,k)$ is the $k$-th identifier if $d$ is $\code{ID}$ or $\code{String}$, the integer $k$ if $d$ is $\code{Int}$, and the $k$-th token of $d$ if $d$ is opaque. The \emph{hard value} $h(d)$ is the $0$-th identifier for $\code{ID}$, the $0$-th non-identifier string (e.g., \code{"Warming up"}) for $\code{String}$, the integer $0$ for $\code{Int}$, and the $0$-th token of $d$ for an opaque $d$.
+\end{definition}
+
+\begin{auxlemma}[Lexical facts]\label{lem:lexical}
+  \lean{HybridPLCore.domainLeq_encodes_spelling, HybridPLCore.decodeSpelling_coherent, HybridPLCore.opaque_not_decodable, HybridPLCore.sampleValForDomain_inLexDomain, HybridPLCore.sampleValForDomain_inj, HybridPLCore.hardWitnessVal_inLexDomain, HybridPLCore.not_domainLeq_unencodable, HybridPLCore.hardWitnessVal_defeats_noncovering, HybridPLCore.hardWitnessVal_ne_sampleValSucc}\leanok
+  \uses{def:lexical}
+  \begin{romanlist}
+    \item If $d\sqsubseteq t$, every value of $d$ is the decoding of some spelling accepted by $t$.
+    \item Decoding is \emph{coherent}: two terminals that decode the same spelling decode it to the same value; no terminal decodes a spelling to a token of an opaque datatype.
+    \item $\sigma(d,k)\in d$ for every $k$, and $\sigma(d,k)=\sigma(d,k')$ implies $k=k'$.
+    \item $h(d)\in d$; for every terminal $t$ with $d\not\sqsubseteq t$, no spelling accepted by $t$ decodes to $h(d)$; and $h(d)\neq\sigma(d,k+1)$ for every $k$.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  By case analysis on the domain, the terminal, and the form of the spelling, as in Lean. (i) An identifier is decoded from its bare spelling, which $\code{ID}$ and $\code{STRING}$ accept, a non-identifier string from its quoted spelling ($\code{STRING}$), and an integer from its spelling ($\code{INT}$). (ii) $\code{ID}$ and $\code{STRING}$ decode a bare identifier spelling to the same identifier, every other spelling is decoded by at most one terminal, and decoded values are identifiers, non-identifier strings, or integers. (iii) $\sigma(d,\cdot)$ maps $k$ injectively to the $k$-th element of one kind that $d$ contains. (iv) $h(d)\in d$ by definition. The only terminal not covering $\code{ID}$ is $\code{INT}$, which decodes only to integers, not to the $0$-th identifier. The terminals not covering $\code{String}$ are $\code{ID}$ and $\code{INT}$, which decode to identifiers and integers, not to a non-identifier string. Those not covering $\code{Int}$ are $\code{ID}$ and $\code{STRING}$, which decode to identifiers and strings, not to $0$. No terminal decodes to a token. Finally, $\sigma(d,k+1)$ is the $(k+1)$-th identifier, integer, or token (an identifier for $\code{String}$), so it differs from $h(d)$.
+\end{proof}
+
+Consequently, if no single accepting terminal among \code{ID}, \code{STRING}, and \code{INT} covers a domain $d$, none of them encodes the value $h(d)$. This is why lexical coverage refers to a single terminal.
+
+\begin{definition}[Resolution and addressability]\label{def:addr}
+  \lean{HybridPLCore.inScopeRel, HybridPLCore.ResolvesTo, HybridPLCore.ResolvesUniquelyAtSite, HybridPLCore.SiteAddressed, HybridPLCore.IsRefContextFor}\leanok
+  \uses{def:admissible,def:lexical,lem:lexical}
+  Let $s$ be a reference site for reference $\rho$ with target class $T$, and $\beta$ a binding of $s$ with naming attribute $a$. For $X\in\mathcal X(A)$, the \emph{reference contexts} $\Gamma(X,s)$ are the instances of the owner class of a declared non-containment reference with the identifier of $\rho$. The \emph{intended targets} $T(X,u,s)$ of $u\in\Gamma(X,s)$ are the instances of $T$, independently of their names. The \emph{accepted spellings} $W(s)$ are the spellings accepted by some terminal of $s$. The targets reached by $w\in W(s)$ under $\beta$ are
+  \[
+    \rho_\beta(X,u,s,w)=\{y\in T(X,u,s)\mid y\in\mathrm{scope}_\beta(u),\ y\text{ stores }a\text{ with value }\mathrm{dec}(w)\}.
+  \]
+  Here $\mathrm{dec}(w)$ is the value to which the terminals of $s$ accepting $w$ decode it, which is well defined by coherence (Lemma~\ref{lem:lexical}(ii)). The set $\mathrm{scope}_\beta(u)$ contains every object for a global binding $\beta$, and the children and the siblings of $u$ for a container-local one. We write $\rho(X,u,s,w)$ when $\beta$ is clear. Site $s$ is \emph{addressable under $\beta$} when
+  \begin{equation}\label{eq:addr}
+    \forall X\in\mathcal X(A)\;\forall u\in\Gamma(X,s)\;\forall x\in T(X,u,s)\;\exists w\in W(s):\;\rho(X,u,s,w)=\{x\},
+  \end{equation}
+  and \emph{addressable} when it is addressable under some binding, which is then used for all contexts and targets. Lean states the condition $\rho(X,u,s,w)=\{x\}$ with an explicit terminal $t$ of $s$ that accepts $w$: $t$ decodes $w$ to the value of $x$, and every instance of $T$ in scope that stores this value is $x$. The two forms agree by coherence.
+\end{definition}
+
+\begin{auxlemma}[Binding agreement]\label{lem:agree}
+  \lean{HybridPLCore.wellFormed_bindingsAgree, HybridPLCore.SiteAddressedUnion, HybridPLCore.siteAddressed_iff_union_of_agree, HybridPLCore.siteAddressed_iff_union}\leanok
+  \uses{def:addr,def:wf}
+  Let $L$ be well-formed and $s$ a site of $L$. Then $s$ is addressable if and only if $s$ has a binding and Equation~\eqref{eq:addr} holds with $\rho(X,u,s,w)$ replaced by the union of $\rho_\beta(X,u,s,w)$ over all bindings $\beta$ of $s$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  By well-formedness, all bindings of $s$ agree on scope kind and naming attribute. Hence $\rho_\beta(X,u,s,w)$ does not depend on $\beta$ and equals the union over the bindings of $s$, which exist in both cases.
+\end{proof}
+
+\begin{auxlemma}[Stored targets]\label{lem:stored}
+  \lean{HybridPLCore.siteAddressed_eachStoredTarget}\leanok
+  \uses{def:addr}
+  Let $s$ be a site for reference $\rho$ such that every declaration of $\rho$ targets the target class of $s$. If $s$ is addressable under $\beta$, then for every $X\in\mathcal X(A)$ and $u\in\Gamma(X,s)$, every target stored by $u$ for $\rho$ is an object $x$ of $X$ with $\rho_\beta(X,u,s,w)=\{x\}$ for some $w\in W(s)$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  By admissibility, every target stored by $u$ for $\rho$ is the identity of an object of $X$ that is an instance of the target class of $\rho$, which is the target class of $s$. It is thus an intended target, and Equation~\eqref{eq:addr} applies to it.
+\end{proof}
+
+Addressability is therefore element-wise for multi-valued references: each stored target has its own resolving spelling.
+
+\begin{definition}[Addressability intentions and site modes]\label{def:intentions}
+  \lean{HybridPLCore.SiteWideAddressable, HybridPLCore.semanticSites, HybridPLCore.semanticSites_eq}\leanok
+  \uses{def:addr,def:reach}
+  Let $\iota$ be an addressability intention for reference $\rho$ and $S$ the active sites of $\rho$ in $L$. Then $\iota$ holds in $L$ when $S\neq\varnothing$ if a site is required (\emph{required-site}), and the condition of its mode holds:
+  \begin{itemize}
+    \item \emph{every-site}: every site of $S$ is addressable;
+    \item \emph{some-site}: if $S\neq\varnothing$, some site of $S$ is addressable;
+    \item \emph{target-wise}: if $S\neq\varnothing$, then for every $X\in\mathcal X(A)$, context $u$ of $\rho$, and instance $x$ of the target class of $\rho$, some site of $S$ and some binding of it resolve $x$ uniquely from $u$.
+  \end{itemize}
+\end{definition}
+
+\begin{definition}[Compatible products]\label{def:good}
+  \lean{HybridPLCore.SemanticCompatible, HybridPLCore.SemanticProduct}\leanok
+  \uses{def:validcomp,def:coverage,def:init,def:intentions}
+  $\mathsf{GoodProduct}(c)$, for the fixed family $\mathcal F$, holds when there is $L$ with $\mathsf{ValidComp}(M_c,L)$ that satisfies representational coverage, initialization adequacy, and every addressability intention of $L$. By Lemma~\ref{lem:checked}, this means that checked composition of $M_c$ succeeds and its product $L_c$ satisfies the three properties.
+\end{definition}
+
+\section{Product and Symbolic Analysis}
+\label{sec:symbolic}
+
+\subsection{Product-Based Analysis}
+
+\begin{definition}[Naming contract]\label{def:naming}
+  \lean{HybridPLCore.isAttrForcedPresent, HybridPLCore.BindingDesignOk, HybridPLCore.SiteDesignOk, HybridPLCore.productBindingBodyOk, HybridPLCore.productSiteDesignOk, HybridPLCore.namingDomainSupported}\leanok
+  \uses{def:addr}
+  Let $L$ have abstract syntax $A$. Attribute $a$ has \emph{forced presence} when it is required without default or $A$ has an invariant of its owner class all of whose attributes are $a$, a self-disjunction $\mathsf{present}(a)\lor\dots\lor\mathsf{present}(a)$. A global binding $\beta$ of site $s$ with naming attribute $a$ satisfies the \emph{naming contract} when:
+  \begin{romanlist}
+    \item \emph{declaration}: $a$ is declared, and the target class $T$ of $s$ inherits from the owner of $a$, so that every instance of $T$ has $a$;
+    \item \emph{presence}: $a$ has forced presence;
+    \item \emph{uniqueness}: $a$ is a key; and
+    \item \emph{lexical coverage}: some terminal $t$ of $s$ has $\mathrm{dom}(a)\sqsubseteq t$.
+  \end{romanlist}
+  The positive condition $b_s$ holds when some global binding of $s$ satisfies the naming contract. A binding \emph{names by a supported domain} when its naming attribute is undeclared or has a supported naming domain (Definition~\ref{def:lexical}); an undeclared naming attribute violates the naming contract instead.
+\end{definition}
+
+Without inheritance, the declaration condition states, for a declared target class $T$, that $a$ is declared on $T$. Uniqueness requires a key because the containment structure cannot make names unique: in a realizable schema, no class has at most one instance in every admissible model (Witness Lemma(iii)).
+
+\begin{definition}[Target-wise guarantee]\label{def:tw}
+  \lean{HybridPLCore.TwEligible, HybridPLCore.TwGuaranteed, HybridPLCore.AddrReqDesignOk, HybridPLCore.productTwEligible, HybridPLCore.productTwGuaranteed}\leanok
+  \uses{def:naming,def:intentions}
+  Let $\iota$ be an addressability intention for reference $\rho$ with active sites $S$. An attribute $a$ is \emph{eligible} for $\iota$ when it is a key and some site $s\in S$ has a global binding with naming attribute $a$ such that the target class of $s$ inherits from the owner of $a$ and some terminal of $s$ covers $\mathrm{dom}(a)$. That is, the binding satisfies the naming contract except, possibly, presence. The \emph{target-wise guarantee} $g_\iota$ holds when some eligible attribute is required without default, or some invariant $(C,[a_1,\dots,a_n])$ of $A$, with $C$ inherited by the target class of some site of $S$, lists only eligible attributes. The analysis evaluates $g^{\mathsf s}_\iota$, defined as $g_\iota$ with eligibility restricted to bindings that name by a supported domain. The \emph{design condition} of $\iota$ holds when $S\neq\varnothing$ if a site is required, and the condition of its mode holds: every site of $S$ satisfies $b_s$ (every-site); some site of $S$ satisfies $b_s$ if $S\neq\varnothing$ (some-site); or $g_\iota$ holds if $S\neq\varnothing$ (target-wise).
+\end{definition}
+
+Without inheritance, a class inherited by the target class $T$ is $T$ itself. Then $g_\iota$ states that an eligible key is mandatory without a default or a presence invariant of the target class lists only eligible keys, which is the characterization of the paper. The restricted guarantee $g^{\mathsf s}_\iota$ implies $g_\iota$, and the two coincide when every binding of every site of $S$ names by a supported domain (Lemmas~\ref{lem:positive} and~\ref{lem:negative}).
+
+\begin{definition}[Refuted sites]\label{def:refuted}
+  \lean{HybridPLCore.productSiteIncompat}\leanok
+  \uses{def:naming,def:realizable}
+  A site $s$ is \emph{refuted} when it has no binding, or when $A$ is realizable (Definition~\ref{def:realizable}) and every binding of $s$ is global, names by a supported domain, and violates the naming contract.
+\end{definition}
+
+\begin{definition}[Addressability outcomes]\label{def:addroutcome}
+  \lean{HybridPLCore.productAddrReqIncompat, HybridPLCore.productAddrReqUndeterm, HybridPLCore.productTwBindingsOk, HybridPLCore.productTwIncompat}\leanok
+  \uses{def:naming,def:tw,def:refuted,def:intentions}
+  For an addressability intention $\iota$ with active sites $S$, $\mathsf{Inc}_\iota$ holds when a site is required and $S=\varnothing$, or: some site of $S$ is refuted (every-site); $S\neq\varnothing$ and every site of $S$ is refuted (some-site); or $S\neq\varnothing$, $A$ is realizable, every binding of every site of $S$ is global and names by a supported domain, and $g^{\mathsf s}_\iota$ fails (target-wise). $\mathsf{Und}_\iota$ holds when some site of $S$ fails $b_s$ (every-site), $S\neq\varnothing$ and every site of $S$ fails $b_s$ (some-site), or $S\neq\varnothing$ and $g^{\mathsf s}_\iota$ fails (target-wise).
+\end{definition}
+
+\begin{definition}[Unsupported products and coverage checks]\label{def:checks}
+  \lean{HybridPLCore.scopeOnIntendedSite, HybridPLCore.productUnsupported, HybridPLCore.productRepFail, HybridPLCore.prodReachableClassReps, HybridPLCore.prodReachableAttrReps}\leanok
+  \uses{def:reach,def:naming}
+  A site is \emph{intended} when it is an active site of a reference with an addressability intention of $L$; only the bindings of intended sites can affect an obligation. The flag $u_L$ holds when some binding of an intended site is not global or does not name by a supported domain, or some site of a reachable production accepts an undeclared terminal. The \emph{coverage check} of a representation intention fails when its element has no representation in $L$: for a class, no node or edge mapping represents it and no reachable production has it as semantic type; for an attribute, no node or edge mapping labels it and no reachable production assigns it.
+\end{definition}
+
+\begin{definition}[Initialization checks]\label{def:initcheck}
+  \lean{HybridPLCore.prodReachableConstructors, HybridPLCore.refDrawn, HybridPLCore.productConstructorAdequate, HybridPLCore.productConstrReqFail}\leanok
+  \uses{def:init}
+  A creation operation $o\in O_L(C)$ is \emph{adequate} when $N_L(C)\subseteq J_L(o)$. The \emph{initialization check} of an initialization intention for $C$ fails when no creation operation of $C$ is adequate (at-least-one), or when $C$ has no creation operation or some creation operation of $C$ is not adequate (every-operation).
+\end{definition}
+
+\begin{definition}[Outcome precedence]\label{def:precedence}
+  \lean{HybridPLCore.Outcome, HybridPLCore.combineOutcomes}\leanok
+  For Boolean flags $u$, $i$, and $d$, $\mathsf{comb}(u,i,d)$ is $\outc{I}$ if $i$, else $\outc{U}$ if $u$, else $\outc{D}$ if $d$, else $\outc{C}$.
+\end{definition}
+
+An established incompatibility is thus reported even when unsupported constructs occur elsewhere in the product ($\outc{I}\succ\outc{U}\succ\outc{D}\succ\outc{C}$).
+
+\begin{definition}[Product outcome]\label{def:outcome}
+  \lean{HybridPLCore.analyzeProduct}\leanok
+  \uses{def:checks,def:initcheck,def:addroutcome,def:precedence}
+  The flag $i_L$ holds when the coverage check of some representation intention fails, the initialization check of some initialization intention fails, or $\mathsf{Inc}_\iota$ holds for some addressability intention $\iota$. The flag $d_L$ holds when $\mathsf{Und}_\iota$ holds for some addressability intention $\iota$. The \emph{product outcome} of $L$ is $\mathsf{comb}(u_L,i_L,d_L)$: compatible ($\outc{C}$), incompatible ($\outc{I}$), undetermined ($\outc{D}$), or unsupported ($\outc{U}$).
+\end{definition}
+
+\subsection{Symbolic Analysis}
+
+\begin{definition}[Guarded operations]\label{def:guarded}
+  \lean{HybridPLCore.guardMap, HybridPLCore.symAny, HybridPLCore.symAll, HybridPLCore.symFindOrDefault, HybridPLCore.symDistinctIds}\leanok
+  \uses{def:lifting}
+  On guarded lists, \emph{guarded map}, \emph{filter}, \emph{append}, and \emph{flat map} act on elements and keep or conjoin guards, and \emph{strengthening} conjoins a formula to every guard. For a guarded list $G$ and a family of formulas $\phi_x$, the \emph{symbolic quantifiers} are $\mathsf{any}(G,\phi)=\bigvee_{(g,x)\in G}(g\land\phi_x)$ and $\mathsf{all}(G,\phi)=\bigwedge_{(g,x)\in G}(g\Rightarrow\phi_x)$. \emph{Symbolic lookup} of a key in the guarded refinements is the nested formula ``if the guard of the first refinement on the key holds, use its value, else continue'', ending with the original value. The \emph{symbolic distinctness} of identifiers $[(g_1,k_1),\dots,(g_n,k_n)]$ is $\bigwedge_i\bigl(g_i\Rightarrow\neg\bigvee_{j>i}(g_j\land[k_j=k_i])\bigr)$.
+\end{definition}
+
+\begin{definition}[Symbolic compilation]\label{def:symcompile}
+  \lean{HybridPLCore.specializeLifted, HybridPLCore.symReachable, HybridPLCore.symReachableProds, HybridPLCore.symReachableClassReps, HybridPLCore.symReachableAttrReps, HybridPLCore.symReachableConstructors, HybridPLCore.symConforms, HybridPLCore.symMeets, HybridPLCore.symInherits, HybridPLCore.symMandAttrs, HybridPLCore.symMandRefs, HybridPLCore.symActiveSitesForRef}\leanok
+  \uses{def:guarded,def:reach}
+  For a configuration $c$, $P_c$ denotes the language obtained by filtering $\hatL$ under $c$ and applying refinements by first match. Specializing $\hatL$ under $c$ performs the composition checks on $P_c$ and, if they pass, returns $L_c=P_c$. The analyzer compiles product predicates into formulas over $\hatL$: it replaces each list by its guarded version, each quantifier by its symbolic counterpart, each refinable value by symbolic lookup, and each distinctness check by symbolic distinctness. Reachability is compiled by iteration: with $g_d$ the guard of attachment $d$ and $g_q$ that of production $q$,
+  \[
+    R_0(p)=\bigvee_{d:\,\mathrm{entry}(d)=p}g_d,\qquad R_{k+1}(p)=R_k(p)\lor\bigvee_{q:\,p\in\mathrm{calls}(q)}\bigl(g_q\land R_k(\mathrm{id}(q))\bigr),
+  \]
+  and $\widehat{\mathsf{Reach}}=R_n$ for the number $n$ of guarded productions. The presence condition of a production $q$ is $p_q=g_q\land\widehat{\mathsf{Reach}}(\mathrm{id}(q))$. A site inherits the presence condition $p_s$ of its production, and $p_x$ is the guard of any other declaration $x$. Conformance compiles to $\widehat{\preceq}(c,d)=[c=d]\lor\mathsf{any}(G,\,k\mapsto[\mathrm{id}(k)=c\land d\in\mathrm{supers}(k)])$ over the guarded class declarations $G$, and meeting and inheritance compile from it with symbolic quantifiers over $G$. The \emph{compiled capabilities} are the following guarded lists, each entry guarded by its presence condition: the reachable productions; the class and attribute representations (node mappings, edge mappings, and reachable productions with their semantic types and assignments); the creation operations (creation tools and reachable productions); the mandatory attributes and references of each class $C$; and the active sites of each reference. The guard of a mandatory feature $f$ of $C$ also requires $\widehat{\preceq}(C,\mathrm{owner}(f))$.
+\end{definition}
+
+\begin{definition}[Unsupported and coverage formulas]\label{def:symchecks}
+  \lean{HybridPLCore.symScopeOnIntendedSite, HybridPLCore.symNamingDomainSupported, HybridPLCore.symUnsup, HybridPLCore.symRepFail}\leanok
+  \uses{def:symcompile,def:checks}
+  The \emph{unsupported formula} $\hat u$ compiles the flag $u_L$ of Definition~\ref{def:checks} as the disjunction of two parts. The first ranges over the guarded bindings $(g,\beta)$ and contributes $g\land(\neg\mathrm{global}(\beta)\lor\neg\hat\sigma_\beta)\land\hat\tau_\beta$ for each. Here $\hat\sigma_\beta$ evaluates, by symbolic lookup of the first guarded attribute named by $\beta$ and of its lexical domain, whether $\beta$ names by a supported domain. The formula $\hat\tau_\beta=\mathsf{any}(D,\iota\mapsto\mathsf{any}(S_\iota,s\mapsto[\mathrm{id}(s)=\mathrm{site}(\beta)]))$, over the guarded addressability intentions $D$ and the compiled active sites $S_\iota$ of their reference, states that the site of $\beta$ is intended. The second part ranges over the compiled reachable productions and contributes the conditions under which one of their sites accepts a terminal, after symbolic lookup, that matches no guarded declared terminal. The \emph{coverage failure formula} of a representation intention for element $e$ is $\neg\bigvee_{r\in R(e)}p_r$, where $R(e)$ are the compiled class or attribute representations of $e$.
+\end{definition}
+
+\begin{definition}[Initialization formulas]\label{def:obl-init}
+  \lean{HybridPLCore.symRefDrawn, HybridPLCore.symToolAdequate, HybridPLCore.symConstrReqFail}\leanok
+  \uses{def:symcompile,def:initcheck}
+  For a compiled creation operation $o$ of class $C$, the \emph{adequacy formula} is $A_o=\bigwedge_f(n_f\Rightarrow j_{o,f})$ over the compiled mandatory features $f$ of $C$, where $n_f$ is the guard of $f$ and $j_{o,f}$ is the \emph{footprint condition}. For a tool $o$ and a reference $f$ that it initializes, $j_{o,f}$ states that $f$ can be drawn: it is the formula $\bigvee_{(g_r,r)}\bigl(g_r\land\bigvee_{(g_n,n)}(g_n\land\widehat{\preceq}(\mathrm{class}(n),\mathrm{target}(r)))\bigr)$ over the guarded references $r$ with identifier $f$ and the guarded endpoint node mappings $n$. In every other case, $j_{o,f}$ is true if $f$ lies in the footprint of $o$ and false if not. With $H_o=p_o\land A_o$, the \emph{initialization failure formula} of an initialization intention for $C$ is $\neg\bigvee_oH_o$ (at-least-one) or $\neg\bigvee_op_o\lor\neg\bigwedge_o(p_o\Rightarrow A_o)$ (every-operation), over the compiled creation operations $o$ of $C$.
+\end{definition}
+
+\begin{definition}[Addressability formulas]\label{def:obl-addr}
+  \lean{HybridPLCore.symAttrForcedPresent, HybridPLCore.symMandWalk, HybridPLCore.symRealizable, HybridPLCore.symBindingBodyOk, HybridPLCore.symCheckSiteDesign, HybridPLCore.symSiteIncompat, HybridPLCore.symTwEligible, HybridPLCore.symTwGuaranteed, HybridPLCore.symTwBindingsOk, HybridPLCore.symTwIncompat, HybridPLCore.symAddrReqIncompat, HybridPLCore.symAddrReqUndeterm}\leanok
+  \uses{def:symcompile,def:naming,def:tw,def:refuted,def:addroutcome}
+  The compiled positive condition $b_s$ and the compiled refutation condition of a site $s$ compile Definitions~\ref{def:naming} and~\ref{def:refuted}, including forced presence, supported naming domains, and realizability (Definition~\ref{def:realizable}). They use symbolic lookup of the lexical domain of the naming attribute and of the terminals of $s$, and the compiled conformance, meeting, and inheritance. The acyclicity condition of realizability is compiled by unfolding chains of required containment roles up to the number of classes. The compiled target-wise guarantee $\hat g_\iota$ compiles $g^{\mathsf s}_\iota$ of Definition~\ref{def:tw} in the same way, over the compiled active sites of the reference of $\iota$. The formulas $\widehat{\mathsf{Inc}}_\iota$ and $\widehat{\mathsf{Und}}_\iota$ of an addressability intention compile Definition~\ref{def:addroutcome} over the compiled active sites of its reference, each guarded by its presence condition $p_s$.
+\end{definition}
+
+\paragraph{Obligation form.} For an intention with presence condition $d$, the guarded failure formulas are the negations of the following obligations, provided that the condition of a representation or initialization intention implies the presence condition of its element ($d_e\Rightarrow p_e$ and $d_C\Rightarrow p_C$). This holds whenever composition succeeds, because well-formed products declare the elements of their intentions.
+\begin{align*}
+  (p_e\land d_e)                                  & \Rightarrow \textstyle\bigvee_{r\in R(e)}p_r, \obltag{Coverage}{eq:covlift}                                                                     \\
+  (p_C\land d_C)                                  & \Rightarrow \textstyle\bigvee_{o}H_o, \obltag{At-Least-One}{eq:at-least-one}                                                                    \\
+  (p_C\land d_C)                                  & \Rightarrow \bigl(\textstyle\bigvee_{o}p_o\bigr)\land\textstyle\bigwedge_{o}(p_o\Rightarrow H_o), \obltag{Every-Operation}{eq:every-operation} \\
+  d                                               & \Rightarrow \textstyle\bigwedge_{s\in S}(p_s\Rightarrow b_s), \obltag{Every-Site}{eq:every-site}                                                \\
+  \bigl(d\land\textstyle\bigvee_{s\in S}p_s\bigr) & \Rightarrow \textstyle\bigvee_{s\in S}(p_s\land b_s), \obltag{Some-Site}{eq:some-site}                                                          \\
+  \bigl(d\land\textstyle\bigvee_{s\in S}p_s\bigr) & \Rightarrow \hat g_\iota, \obltag{Target-Wise}{eq:target-wise}                                                                                   \\
+  d                                               & \Rightarrow \textstyle\bigvee_{s\in S}p_s, \obltag{Required-Site}{eq:required-site}
+\end{align*}
+The negations of \obl{eq:every-site}{Every-Site}, \obl{eq:some-site}{Some-Site}, and \obl{eq:target-wise}{Target-Wise} are $d\land\widehat{\mathsf{Und}}_\iota$ for the corresponding modes, and the negation of \obl{eq:required-site}{Required-Site}, stated for intentions that require a site, is the first clause of $d\land\widehat{\mathsf{Inc}}_\iota$.
+
+\begin{definition}[Compiled flags]\label{def:flags}
+  \lean{HybridPLCore.analyzeFamilySym}\leanok
+  \uses{def:symchecks,def:obl-init,def:obl-addr}
+  The compiled flags are $\hat u$, $\hat\imath$, and $\hat d$. The flag $\hat u$ is the unsupported formula of Definition~\ref{def:symchecks}. The flag $\hat\imath$ is the disjunction, over the guarded representation, initialization, and addressability intentions, of their guard conjoined with, respectively, the coverage failure formula, the initialization failure formula, and $\widehat{\mathsf{Inc}}_\iota$. The flag $\hat d$ is the disjunction, over the guarded addressability intentions, of their guard conjoined with $\widehat{\mathsf{Und}}_\iota$.
+\end{definition}
+
+\begin{definition}[Outcome formulas]\label{def:phi}
+  \lean{HybridPLCore.SymOutcomes, HybridPLCore.evalSymOutcomes, HybridPLCore.phiU, HybridPLCore.phiI, HybridPLCore.phiD, HybridPLCore.phiC}\leanok
+  \uses{def:precedence}
+  For formulas $\hat u$, $\hat\imath$, and $\hat d$, the outcome formulas are
+  \[
+    \Phi_{\outc{I}}=\hat\imath,\quad\Phi_{\outc{U}}=\neg\hat\imath\land\hat u,\quad\Phi_{\outc{D}}=\neg\hat u\land\neg\hat\imath\land\hat d,\quad\Phi_{\outc{C}}=\neg\hat u\land\neg\hat\imath\land\neg\hat d.
+  \]
+\end{definition}
+
+\begin{definition}[Composition-failure formula]\label{def:B}
+  \lean{HybridPLCore.compositionConflict, HybridPLCore.symWellFormed}\leanok
+  \uses{def:guarded,def:checked}
+  $B=\widehat{\mathsf{Conflict}}\lor\widehat{\mathsf{Missing}}\lor\neg\widehat{\mathsf{WF}}$, where $\widehat{\mathsf{Conflict}}$ is the disjunction of $g_1\land g_2$ over pairs of lifted refinements with the same key and different values, $\widehat{\mathsf{Missing}}$ is the disjunction of $g\land\neg\bigvee\{g_x\mid x\text{ declares }k\}$ over lifted refinements $(g,k\mapsto v)$, and $\widehat{\mathsf{WF}}$ is the compilation of Definition~\ref{def:wf}.
+\end{definition}
+
+\begin{definition}[Derived constraints]\label{def:restrictions}
+  \lean{HybridPLCore.checkedPhiC, HybridPLCore.checkedExport, HybridPLCore.exportedConstraint}\leanok
+  \uses{def:flags,def:phi,def:B}
+  With the outcome formulas of the compiled flags of $\hatL$, the \emph{conservative constraint} is $\neg B\land\neg\Phi_{\outc{I}}$ and the \emph{strict constraint} is $\neg B\land\Phi_{\outc{C}}$.
+\end{definition}
+
+\subsection{Family-Based Correspondence}
+
+\begin{auxlemma}[Evaluation of guarded operations]\label{lem:guarded}
+  \lean{HybridPLCore.filterGuarded_guardMap, HybridPLCore.filterGuarded_guardFilter, HybridPLCore.filterGuarded_guardAppend, HybridPLCore.filterGuarded_guardStrengthen, HybridPLCore.filterGuarded_guardFlatMap, HybridPLCore.eval_symAny, HybridPLCore.eval_symAll, HybridPLCore.eval_symFindOrDefault, HybridPLCore.eval_symInitDomain, HybridPLCore.eval_symDistinctIds}\leanok
+  \uses{def:guarded}
+  For every configuration $c$:
+  \begin{romanlist}
+    \item $\filt$ commutes with guarded map, filter, append, flat map, and strengthening;
+    \item $c\models\mathsf{any}(G,\phi)$ if and only if some $x$ in $\filt(G)$ has $c\models\phi_x$;
+    \item $c\models\mathsf{all}(G,\phi)$ if and only if every $x$ in $\filt(G)$ has $c\models\phi_x$;
+    \item symbolic lookup evaluates to first-match lookup in the filtered refinements; and
+    \item symbolic distinctness holds if and only if the identifiers of $\filt(G)$ are pairwise distinct.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  Each claim follows by induction on the guarded list. If the head $(g,x)$ has $c\not\models g$, then $\filt$ drops the element, its disjunct $g\land\phi_x$ is false, its conjunct $g\Rightarrow\phi_x$ is true, its lookup branch is skipped, and its distinctness conjunct is true. If $c\models g$, the element is kept and contributes exactly $\phi_x$, its value, or the requirement that no later kept element repeats its identifier.
+\end{proof}
+
+\begin{auxlemma}[Reachability]\label{lem:reach}
+  \lean{HybridPLCore.eval_symReachable_iff_prodReachableBound, HybridPLCore.mem_prodReachableBound_iff_prodReachable, HybridPLCore.mem_prodReachable_iff, HybridPLCore.reachable_iff_mem}\leanok
+  \uses{def:symcompile,def:reach}
+  For every configuration $c$ and production identifier $p$, $c\models\widehat{\mathsf{Reach}}(p)$ if and only if $p\in\mathsf{Reach}(P_c)$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded}
+  Write $P$ for $P_c$. Let $P_0$ be the entries of the attachments of $P$ and $P_{k+1}=P_k\cup\bigcup\{\mathrm{calls}(q)\mid q\text{ a production of }P,\ \mathrm{id}(q)\in P_k\}$. By induction on $k$ and Lemma~\ref{lem:guarded}, $c\models R_k(p)$ if and only if $p\in P_k$, so we must show $P_n=\mathsf{Reach}(P)$. Let $Q_k$ be the productions of $P$ whose identifier lies in $P_k$. For $k\geq1$, if $Q_k=Q_{k-1}$, then $P_{k+1}=P_k\cup\mathrm{calls}(Q_{k-1})=P_k$, and the sequence $(P_k)$ is constant from $k$ on. So if the sequence changes at steps $0,\dots,s-1$ and is stable at $s$, then $Q_0\subsetneq Q_1\subsetneq\dots\subsetneq Q_{s-1}$, and $Q_0\neq\varnothing$ (since $P_0\neq P_1$). Hence $s\leq|Q_{s-1}|$, which is at most the number $n_c\leq n$ of productions of $P$, and $P_n=P_s$. Finally, $P_s=\mathsf{Reach}(P)$: every $P_k$ is contained in $\mathsf{Reach}(P)$ by induction, and $P_s$ contains the entries and is closed under the calls of its productions, so $\mathsf{Reach}(P)\subseteq P_s$ by leastness.
+\end{proof}
+
+\begin{auxlemma}[Composition failure]\label{lem:failure}
+  \lean{HybridPLCore.symRefEdgeTyped, HybridPLCore.symRefEdgeTyped_spec, HybridPLCore.symWellFormed_spec, HybridPLCore.conflict_free_iff, HybridPLCore.symbolic_conflict_iff_failure}\leanok
+  \uses{def:B,def:validcomp}
+  For every configuration $c$, $c\models B$ if and only if checked composition of $M_c$ fails. Hence $B$ characterizes checked composition failure.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:effective,lem:filter,lem:checked}
+  We evaluate the three disjuncts of $B$. The lifted refinements enabled in $c$ are $\mathsf{Eff}(M_c)$ (Lemma~\ref{lem:effective}), so $c\models\widehat{\mathsf{Conflict}}$ if and only if $\mathsf{Eff}(M_c)$ is inconsistent. By Lemmas~\ref{lem:filter} and~\ref{lem:guarded}, $c\models\widehat{\mathsf{Missing}}$ if and only if some key of $\mathsf{Eff}(M_c)$ is not declared by the raw composite of $M_c$. The formula $\widehat{\mathsf{WF}}$ is built from symbolic distinctness, symbolic quantifiers, and symbolic lookup, so $c\models\widehat{\mathsf{WF}}$ if and only if the raw composite of $M_c$ is well-formed (Lemma~\ref{lem:guarded}). Checked composition succeeds exactly when the three conditions hold (Definition~\ref{def:checked}), and its failure means that no $L$ satisfies $\mathsf{ValidComp}(M_c,L)$ (Lemma~\ref{lem:checked}).
+\end{proof}
+
+\begin{auxlemma}[Compiled capabilities]\label{lem:capabilities}
+  \lean{HybridPLCore.eval_symConforms, HybridPLCore.eval_symMeets, HybridPLCore.eval_symInherits, HybridPLCore.filterGuarded_guardRefine, HybridPLCore.filterGuarded_symReachableProds, HybridPLCore.filterGuarded_symReachableClassReps, HybridPLCore.filterGuarded_symReachableAttrReps, HybridPLCore.filterGuarded_symReachableConstructors, HybridPLCore.filterGuarded_symMandAttrs, HybridPLCore.filterGuarded_symMandRefs, HybridPLCore.filterGuarded_symActiveSitesForRef, HybridPLCore.HybridLanguage.withRefEdges, HybridPLCore.extractGraphCap_refEdges, HybridPLCore.extractCap_withRefEdges, HybridPLCore.analyzeProduct_withRefEdges}\leanok
+  \uses{def:symcompile,def:outcome}
+  For every configuration $c$, the compiled conformance, meeting, and inheritance formulas hold in $c$ if and only if the corresponding relations hold in $P_c$. Filtering each compiled capability list under $c$ yields the corresponding list of $P_c$: its reachable productions, its class and attribute representations, its creation operations, the mandatory attributes and references of each class, and the active sites of each reference. Moreover, reference-edge mappings contribute no capability, and replacing the reference-edge mappings of a language leaves its product outcome unchanged.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:reach}
+  The class declarations of $P_c$ are the filtered guarded classes, so Lemma~\ref{lem:guarded} evaluates the compiled conformance, meeting, and inheritance formulas. Each compiled list is built from the guarded lists of $\hatL$ by guarded map, filter, append, flat map, and strengthening by a formula of the element, and the entries contributed by a production $q$ carry its presence condition $p_q$. Filtering commutes with these operations (Lemma~\ref{lem:guarded}), strengthening by $\widehat{\preceq}(C,\mathrm{owner}(f))$ keeps exactly the features that $C$ has in $P_c$, and a production of $P_c$ is kept if and only if it is reachable in $P_c$ (Lemma~\ref{lem:reach}). Refinements of site terminals are applied by first match on both sides. Finally, no capability list and no product check reads the reference-edge mappings: they represent no class or attribute, create nothing, and contain no site, so they only constrain well-formedness.
+\end{proof}
+
+\begin{auxlemma}[Unsupported formula]\label{lem:unsup}
+  \lean{HybridPLCore.eval_symScopeOnIntendedSite, HybridPLCore.eval_symNamingDomainSupported, HybridPLCore.eval_symUnsup}\leanok
+  \uses{def:symchecks}
+  For every configuration $c$, $c\models\hat u$ if and only if $u_{P_c}$ holds.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:capabilities}
+  The bindings, attributes, addressability intentions, and declared terminals of $P_c$ are the filtered guarded lists, and symbolic lookup yields the lexical domains of its attributes and the terminals of its sites. Hence $\hat\sigma_\beta$ holds in $c$ if and only if $\beta$ names by a supported domain in $P_c$. The compiled active sites filter to the active sites of $P_c$ (Lemma~\ref{lem:capabilities}), so $\hat\tau_\beta$ holds in $c$ if and only if the site of $\beta$ is intended in $P_c$. Lemma~\ref{lem:capabilities} also gives the reachable productions, and Lemma~\ref{lem:guarded} evaluates the symbolic quantifiers.
+\end{proof}
+
+\begin{auxlemma}[Coverage formulas]\label{lem:obl-cov}
+  \lean{HybridPLCore.eval_symRepFail, HybridPLCore.eval_symRepFail_iff}\leanok
+  \uses{def:symchecks}
+  For every configuration $c$ and representation intention, the coverage failure formula holds in $c$ if and only if the coverage check of the intention fails in $P_c$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:capabilities}
+  By Lemma~\ref{lem:capabilities}, filtering $R(e)$ yields the representations of $e$ in $P_c$, and by Lemma~\ref{lem:guarded}, $c\models\bigvee_{r\in R(e)}p_r$ if and only if this list is nonempty.
+\end{proof}
+
+\begin{auxlemma}[Initialization formulas]\label{lem:obl-init}
+  \lean{HybridPLCore.eval_symRefDrawn, HybridPLCore.refDrawn_iff, HybridPLCore.eval_symToolAdequate, HybridPLCore.eval_symConstrReqFail}\leanok
+  \uses{def:obl-init}
+  For every configuration $c$ and creation operation $o$ of $P_c$ with class $C$, $c\models A_o$ if and only if $o$ is adequate in $P_c$. Consequently, the initialization failure formula of an initialization intention holds in $c$ if and only if its initialization check fails in $P_c$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:capabilities}
+  By Lemma~\ref{lem:capabilities}, filtering yields the mandatory features $N_{P_c}(C)$ and the creation operations $O_{P_c}(C)$. By Lemmas~\ref{lem:guarded} and~\ref{lem:capabilities}, the footprint condition $j_{o,f}$ of a tool reference holds in $c$ if and only if some reference with identifier $f$ and some endpoint node mapping of a class conforming to its target are kept, that is, if and only if $f$ can be drawn in $P_c$ and hence $f\in J_{P_c}(o)$. The other footprint conditions are constant. Hence $c\models A_o$ if and only if $N_{P_c}(C)\subseteq J_{P_c}(o)$, and Lemma~\ref{lem:guarded} evaluates the quantifiers over creation operations in both modes.
+\end{proof}
+
+\begin{auxlemma}[Addressability formulas]\label{lem:obl-addr}
+  \lean{HybridPLCore.eval_symAttrForcedPresent, HybridPLCore.eval_symMandWalk, HybridPLCore.eval_symWithLength, HybridPLCore.eval_symRealizable, HybridPLCore.eval_symBindingBodyOk, HybridPLCore.eval_symCheckSiteDesign, HybridPLCore.eval_symSiteIncompat, HybridPLCore.eval_symTwEligible, HybridPLCore.eval_symTwGuaranteed, HybridPLCore.eval_symTwBindingsOk, HybridPLCore.eval_symTwIncompat, HybridPLCore.eval_symAddrReqIncompat, HybridPLCore.eval_symAddrReqUndeterm}\leanok
+  \uses{def:obl-addr}
+  For every configuration $c$, the compiled positive condition of a site $s$ of $P_c$ holds in $c$ if and only if $b_s$ holds in $P_c$, and its compiled refutation condition holds if and only if $s$ is refuted in $P_c$. For an addressability intention $\iota$ of $P_c$, $c\models\hat g_\iota$ if and only if $g^{\mathsf s}_\iota$ holds in $P_c$, $c\models\widehat{\mathsf{Inc}}_\iota$ if and only if $\mathsf{Inc}_\iota$ holds in $P_c$, and $c\models\widehat{\mathsf{Und}}_\iota$ if and only if $\mathsf{Und}_\iota$ holds in $P_c$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:guarded,lem:capabilities}
+  Symbolic lookup of the naming attribute, its lexical domain, and the site terminals evaluates to the refined values of $P_c$. Forced presence, realizability, eligibility, and the target-wise guarantee are quantifier formulas over the guarded lists of the abstract syntax and the bindings. Lemma~\ref{lem:guarded} evaluates both. For realizability, the compiled chain formula of length $j$ evaluates to the existence of a chain of $j$ required containment roles in $P_c$ (by induction on $j$), and the number of classes of $P_c$ is obtained by a case distinction over the possible lengths of the filtered class list. Lemma~\ref{lem:capabilities} gives the active sites of the reference and the conformance, meeting, and inheritance formulas.
+\end{proof}
+
+\begin{auxlemma}[Outcome formulas]\label{lem:partition}
+  \lean{HybridPLCore.outcomePartition_exhaustive, HybridPLCore.outcomePartition_pairwise_disjoint, HybridPLCore.evalSymOutcomes_iff_phiU, HybridPLCore.evalSymOutcomes_iff_phiI, HybridPLCore.evalSymOutcomes_iff_phiD, HybridPLCore.evalSymOutcomes_iff_phiC}\leanok
+  \uses{def:phi}
+  For every configuration $c$, exactly one outcome formula holds in $c$, and $c\models\Phi_{\outc{X}}$ if and only if $\mathsf{comb}(u,i,d)=\outc{X}$ for the truth values $u$, $i$, and $d$ of $\hat u$, $\hat\imath$, and $\hat d$ in $c$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  By case analysis on the truth values of $\hat u$, $\hat\imath$, and $\hat d$ in $c$.
+\end{proof}
+
+\begin{theorem}[Family-Based Correspondence]\label{thm:correspondence}
+  \lean{HybridPLCore.evalCheckedFamily, HybridPLCore.evalCheckedFamily_direct, HybridPLCore.eval_analyzeFamilySym_eq_specializeLifted, HybridPLCore.eval_analyzeFamilySym_eq_analyzeProduct}\leanok
+  \uses{def:B,def:flags,def:phi,def:outcome,thm:composition}
+  For every valid configuration $c$, evaluating the symbolic composition and outcome formulas of $\hatL$ agrees with product-based analysis: it reports a composition failure if and only if direct checked composition fails, and otherwise returns the same outcome as product-based analysis of $L_c$.
+\end{theorem}
+\begin{proof}
+  \leanok
+  \uses{lem:failure,lem:unsup,lem:obl-cov,lem:obl-init,lem:obl-addr,lem:partition,lem:guarded,thm:composition}
+  The first claim is Lemma~\ref{lem:failure}. Suppose that composition succeeds; by Theorem~\ref{thm:composition}, $P_c=L_c$. By Lemma~\ref{lem:unsup}, $c\models\hat u$ if and only if $u_{L_c}$. The guarded intention lists of $\hatL$ filter to the intentions of $L_c$, and by Lemmas~\ref{lem:obl-cov}, \ref{lem:obl-init}, and~\ref{lem:obl-addr}, the failure formula of each of them holds in $c$ if and only if the corresponding product check fails in $L_c$. Evaluating the symbolic quantifiers of Definition~\ref{def:flags} with Lemma~\ref{lem:guarded}, $c\models\hat\imath$ if and only if $i_{L_c}$, and $c\models\hat d$ if and only if $d_{L_c}$. By Lemma~\ref{lem:partition}, $c\models\Phi_{\outc{X}}$ if and only if $\mathsf{comb}(u_{L_c},i_{L_c},d_{L_c})=\outc{X}$, which is the product outcome of $L_c$. The argument never uses $c\models F$.
+\end{proof}
+
+In the running example, the representation intention for \code{Transition.guard} yields, by Obligation~\obl{eq:covlift}{Coverage}, $\code{Guards}\Rightarrow\code{TextualTransitions}$, and the every-site intention for the transition reference sites yields, by Obligation~\obl{eq:every-site}{Every-Site}, the constraint
+\[(\code{TextualTransitions}\land\code{UnrestrictedNames})\Rightarrow\code{QuotedReferences},\]
+as stated in the paper.
+
+\section{Realizable Schemas and Bounded Witness Models}
+\label{sec:realizable}
+
+This section defines the realizable abstract syntaxes, for which Lemma~\ref{lem:exact} and the target-wise characterization are exact, constructs the bounded witness models, and proves both results.
+
+\begin{definition}[Realizability]\label{def:realizable}
+  \lean{HybridPLCore.RealizableSchema, HybridPLCore.mandWalk, HybridPLCore.checkRealizable, HybridPLCore.checkRealizable_iff, HybridPLCore.RealizableSchema.disj_witness}\leanok
+  \uses{def:language,def:admissible}
+  An abstract syntax $A$ with $n$ classes is \emph{realizable} when:
+  \begin{romanlist}
+    \item the identifiers of its classes, of its attributes, and of its references are pairwise distinct within each kind;
+    \item every class is concrete and has no superclasses;
+    \item attribute owners and reference endpoints (owner and target) are declared classes;
+    \item every presence invariant $(C,[a_1,\dots,a_m])$ lists at least one attribute, and each $a_i$ is the identifier of a declared attribute owned by $C$;
+    \item no key has an opaque datatype, so keys range over identifiers, strings, or integers;
+    \item required containment roles are acyclic: no chain $r_1,\dots,r_n$ of $n$ required containment roles exists such that $r_1$ is owned by a declared class and each $r_{j+1}$ is owned by the target of $r_j$.
+  \end{romanlist}
+\end{definition}
+
+These are the conditions of the paper. Containment roles may be owned by any class, optional or required, single- or multi-valued, and recursive through optional roles; cross-references may have any multiplicity, and attributes any datatype. By~(ii), conformance is equality and the instances of a class are its objects (Definition~\ref{def:admissible}). Condition~(v) excludes keys over opaque datatypes because the constructions below need arbitrarily many distinct key values, which a finite datatype such as Boolean lacks. Condition~(vi) is acyclicity: a cycle of required containment roles yields chains of every length, and conversely the $n+1$ classes visited by a chain of $n$ roles (its starting class and the targets of its roles, all declared by~(iii)) contain a repetition, which closes a cycle. Lean decides realizability with a Boolean recognizer proved equivalent to the definition.
+
+\begin{definition}[Mandatory completions and model bound]\label{def:bound}
+  \lean{HybridPLCore.Addr, HybridPLCore.addrCls, HybridPLCore.ReqAddr, HybridPLCore.reqRolesOf, HybridPLCore.reqLevel, HybridPLCore.reqWalks, HybridPLCore.compSize, HybridPLCore.maxComp, HybridPLCore.modelBound}\leanok
+  \uses{def:realizable}
+  Let $A$ have $n$ classes. A \emph{required path} from class $c$ is a sequence $r_1\cdots r_m$ of declared required containment roles such that $r_1$ is owned by $c$ and each $r_{j+1}$ is owned by the target of $r_j$; its \emph{class} is $c$ if $m=0$ and the target of $r_m$ otherwise. (Lean stores paths innermost first.) The \emph{mandatory completion size} $k(c)$ is the number of required paths from $c$ of length at most $n$, and $k$, written \code{maxComp} in Lean, is the maximum of $k(C)$ over the declared classes $C$. The \emph{model bound} is
+  \[
+    \beta(A)=(n+1)\,k.
+  \]
+\end{definition}
+
+The required paths from $c$ index the nodes of the tree formed by one object of class $c$ and its recursively required contents, with one child per required containment role: the empty path is the object itself, and path $\sigma r$ is the child through $r$ of the node at $\sigma$. For a declared class $c$ of a realizable schema, all required paths are shorter than $n$ (Lemma~\ref{lem:canon}(i)), so $k(c)$ is the size of this tree and $k$ is the maximum size of a tree formed by one object and its recursively required contents, as in the paper.
+
+\begin{definition}[Positions and tree models]\label{def:tree}
+  \lean{HybridPLCore.Pos, HybridPLCore.posCls, HybridPLCore.PosOk, HybridPLCore.PosSetOk, HybridPLCore.posParent, HybridPLCore.repOid, HybridPLCore.refsForRep, HybridPLCore.FlatPatch, HybridPLCore.patchAttrVal, HybridPLCore.attrsFor, HybridPLCore.PatchOk, HybridPLCore.treeObj, HybridPLCore.treeModel}\leanok
+  \uses{def:bound,def:admissible,def:lexical}
+  A \emph{position} $\gamma=(b,\kappa,\sigma)$ consists of a base class $b$, a copy flag $\kappa\in\{0,1\}$ that distinguishes a second top-level object of the same class, and a required path $\sigma$ from $b$; its class $\mathrm{cls}(\gamma)$ is the class of $\sigma$. A list $P$ of positions is \emph{well formed} when
+  \begin{romanlist}
+    \item it has no duplicates;
+    \item the base of every position is a declared class, and its path is a required path from it;
+    \item it is closed under parents: $(b,\kappa,\sigma r)\in P$ implies $(b,\kappa,\sigma)\in P$;
+    \item it is closed under required containment: if $\gamma=(b,\kappa,\sigma)\in P$ and $r$ is a declared required containment role owned by $\mathrm{cls}(\gamma)$, then $(b,\kappa,\sigma r)\in P$; and
+    \item every declared class is the class of some position.
+  \end{romanlist}
+  Write $\mathrm{id}(\gamma)$ for the index of $\gamma$ in $P$, and $\mathrm{rep}_P(C)$ for the index of the first position of $P$ of class $C$, the \emph{representative} of $C$. An \emph{attribute valuation} $\pi$ assigns to each identity $o$ and attribute $a$ an optional value $\pi(o,a)$. The \emph{tree model} $X_{P,\pi}$ has one object $o_\gamma$ per position $\gamma\in P$, with identity $\mathrm{id}(\gamma)$ and class $\mathrm{cls}(\gamma)$. The object $o_\gamma$ is top-level if $\gamma$ has an empty path, and has the parent link $(\mathrm{id}(b,\kappa,\sigma),r)$ if $\gamma=(b,\kappa,\sigma r)$. It stores $\pi(\mathrm{id}(\gamma),a)$, if defined, for each declared attribute $a$ owned by $\mathrm{cls}(\gamma)$, and no other attribute. It stores exactly one target, $\mathrm{rep}_P(\mathrm{target}(f))$, for each declared non-containment reference $f$ owned by $\mathrm{cls}(\gamma)$, and no other reference. A valuation $\pi$ is \emph{valid} for $P$ when, for all $\gamma\in P$ and declared attributes $a$ owned by $\mathrm{cls}(\gamma)$:
+  \begin{itemize}
+    \item $\pi(\mathrm{id}(\gamma),a)$ is defined if $a$ is required without default;
+    \item every defined value lies in $\mathrm{dom}(a)$;
+    \item every invariant of $\mathrm{cls}(\gamma)$ lists some declared attribute owned by $\mathrm{cls}(\gamma)$ with a defined value at $\mathrm{id}(\gamma)$; and
+    \item if $a$ is a key and two positions $\gamma_1,\gamma_2\in P$ of class $\mathrm{owner}(a)$ have the same defined value for $a$, then $\gamma_1=\gamma_2$.
+  \end{itemize}
+  The \emph{sample valuation} is $\pi_0(o,a)=\sigma(\mathrm{dom}(a),o+1)$.
+\end{definition}
+
+\begin{auxlemma}[Tree models]\label{lem:treeadm}
+  \lean{HybridPLCore.treeModel_admissible, HybridPLCore.treeModel_length, HybridPLCore.treeModel_class_realized, HybridPLCore.treeModel_ref_context, HybridPLCore.treeModel_attrs, HybridPLCore.RealizableSchema.posCls_declared, HybridPLCore.PatchOk.of_uniform}\leanok
+  \uses{def:tree,def:realizable}
+  Let $A$ be realizable, $P$ a well-formed list of positions, and $\pi$ a valid valuation for $P$. Then $X_{P,\pi}\in\mathcal X(A)$ and $X_{P,\pi}$ has $|P|$ objects. Moreover, for every declared class $C$, the object $o_\gamma$ with $\mathrm{id}(\gamma)=\mathrm{rep}_P(C)$ is an object of class $C$; and for every declared non-containment reference $f$, $X_{P,\pi}$ has a reference context of $f$ (an instance of its owner) and an object of its target class.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  Write $X=X_{P,\pi}$. Since $P$ has no duplicates, $\gamma\mapsto\mathrm{id}(\gamma)$ is injective on $P$, so $X$ has $|P|$ objects with pairwise distinct identities. We check the conditions of Definition~\ref{def:admissible}, using that conformance is equality.
+  \begin{romanlist}
+    \item \emph{Classes.} The class of $o_\gamma$ is the base of $\gamma$, which is declared, or the target of the last role of its path, which is declared by realizability~(iii). All classes are concrete by realizability~(ii).
+    \item \emph{Containment.} If $o_\gamma$ has a parent link, then $\gamma=(b,\kappa,\sigma r)$, the parent position $(b,\kappa,\sigma)$ lies in $P$ (closure under parents), and its object has the identity of the link. Since $\sigma r$ is a required path, $r$ is a declared containment role owned by the class of $(b,\kappa,\sigma)$, and $o_\gamma$ has class $\mathrm{target}(r)$. Every object has at most one child through each role, in particular through every role with upper bound one: if $o_{\gamma_1}$ and $o_{\gamma_2}$ have parent links with the same parent identity and a role identifier of $r$, then $\gamma_i=(b_i,\kappa_i,\sigma_i r_i)$ with $r_1=r_2=r$ (role identifiers are distinct) and $(b_1,\kappa_1,\sigma_1)=(b_2,\kappa_2,\sigma_2)$ (injectivity of $\mathrm{id}$), so $\gamma_1=\gamma_2$. If $o_\gamma$ is an instance of the owner of a required containment $r$, then $(b,\kappa,\sigma r)\in P$ (closure under required containment), and its object is a child of $o_\gamma$ through $r$. The length of the path of its position is a rank that decreases from every object to its parent.
+    \item \emph{Attributes.} $o_\gamma$ stores only declared attributes owned by its class, with the values given by $\pi$. Validity gives mandatory presence, domain membership, and the invariants of its class.
+    \item \emph{References.} $o_\gamma$ stores only declared non-containment references owned by its class. For such a reference $f$, the target class is declared, so some position has class $\mathrm{target}(f)$ (condition~(v) of well-formedness), and $\mathrm{rep}_P(\mathrm{target}(f))$ is the identity of the first one, an object of class $\mathrm{target}(f)$. A single target meets every multiplicity: at least one if required, at most one if single-valued.
+    \item \emph{Keys.} If two instances $o_{\gamma_1}$, $o_{\gamma_2}$ of the owner of a key $a$ store the same value for $a$, then $\gamma_1=\gamma_2$ by validity, so they have the same identity.
+  \end{romanlist}
+  For a declared class $C$, the representative position exists by condition~(v) and has class $C$. For a declared non-containment reference $f$, owner and target are declared classes (realizability~(iii)); their representatives are a reference context of $f$ and an object of its target class.
+\end{proof}
+
+\begin{auxlemma}[Canonical position sets]\label{lem:canon}
+  \lean{HybridPLCore.mandWalk_of_reqAddr, HybridPLCore.mem_reqWalks, HybridPLCore.compPos, HybridPLCore.seeds, HybridPLCore.canonPos, HybridPLCore.mem_canonPos, HybridPLCore.canonPos_ok, HybridPLCore.canonical_posSet, HybridPLCore.twoTop_posSet, HybridPLCore.twoTargets_posSet, HybridPLCore.patchOk_none}\leanok
+  \uses{def:tree,def:bound,lem:lexical}
+  Let $A$ be realizable with $n$ classes.
+  \begin{romanlist}
+    \item Every required path from a declared class has length less than $n$.
+    \item For a list $E$ of declared classes, let the \emph{seeds} be the pairs $(C,0)$ for the declared classes $C$ followed by the pairs $(c,1)$ for $c\in E$, and let the \emph{canonical position set} $P_E$ list, without duplicates, the positions $(b,\kappa,\sigma)$ such that $(b,\kappa)$ is a seed and $\sigma$ is a required path from $b$ of length at most $n$. Then $P_E$ is well formed and $|P_E|\leq(n+|E|)\,k$. In particular $|P_{[\,]}|\leq nk\leq\beta(A)$, and, for a declared class $C$, $|P_{[C]}|\leq\beta(A)$ and $P_{[C]}$ contains the distinct positions $(C,0,\varepsilon)$ and $(C,1,\varepsilon)$.
+    \item The sample valuation $\pi_0$ is valid for every well-formed $P$.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:lexical}
+  (i) A required path of length at least $n$ from a declared class $c$ would start with a chain of $n$ required containment roles from $c$, contradicting realizability~(vi).
+
+  (ii) We check the conditions of Definition~\ref{def:tree}. Conditions (i) and (ii) hold by construction: duplicates are removed, seeds are declared classes, and paths are required paths. (iii) If $(b,\kappa,\sigma r)\in P_E$, then $\sigma$ is a required path from $b$, shorter than $\sigma r$, so $(b,\kappa,\sigma)\in P_E$. (iv) Let $\gamma=(b,\kappa,\sigma)\in P_E$ and $r$ a declared required containment role owned by $\mathrm{cls}(\gamma)$. Then $\sigma r$ is a required path from $b$, and $|\sigma|<n$ by part~(i) of the lemma, so $|\sigma r|\leq n$ and $(b,\kappa,\sigma r)\in P_E$. (v) Every declared class $C$ is the class of $(C,0,\varepsilon)$. For the size, before duplicates are removed, each of the $n+|E|$ seeds $(b,\kappa)$ contributes $k(b)\leq k$ positions. The positions $(C,0,\varepsilon)$ and $(C,1,\varepsilon)$ come from the seeds $(C,0)$ and $(C,1)$ and differ in the copy flag.
+
+  (iii) Every attribute has a value, so mandatory presence holds, and so does every invariant, which lists a declared attribute owned by its class (realizability~(iv)). By Lemma~\ref{lem:lexical}(iii), $\sigma(d,o+1)\in d$, and equal key values $\sigma(d,\mathrm{id}(\gamma_1)+1)=\sigma(d,\mathrm{id}(\gamma_2)+1)$ at two positions give $\mathrm{id}(\gamma_1)=\mathrm{id}(\gamma_2)$, hence $\gamma_1=\gamma_2$.
+\end{proof}
+
+\begin{witness}[Bounded Witness Models]\label{lem:realizability}
+  \lean{HybridPLCore.realizable_has_admissible_model, HybridPLCore.every_class_two_instances, HybridPLCore.no_single_instance_class, HybridPLCore.HasRefContext}\leanok
+  \uses{def:realizable,def:bound,def:admissible}
+  Let $A$ be a realizable abstract syntax, $n$ its number of classes, and $k$ the maximum size of a tree formed by one object and its recursively required contents (Definition~\ref{def:bound}).
+  \begin{romanlist}
+    \item $A$ admits a \emph{witness model}, an admissible model of at most $\beta(A)=(n+1)k$ objects realizing every class and reference context: it has an instance of every declared class and a reference context of every declared non-containment reference.
+    \item For each class, some admissible model within the same bound, which also realizes every reference context, contains two distinct instances of that class.
+    \item Consequently, no declared class has at most one instance in every admissible model of $A$.
+  \end{romanlist}
+\end{witness}
+\begin{proof}
+  \leanok
+  \uses{lem:treeadm,lem:canon}
+  (i) Let $X_0=X_{P_{[\,]},\pi_0}$. By Lemma~\ref{lem:canon}, $P_{[\,]}$ is well formed with at most $nk\leq\beta(A)$ positions and $\pi_0$ is valid. By Lemma~\ref{lem:treeadm}, $X_0$ is therefore admissible, has $|P_{[\,]}|$ objects, contains the representative of every declared class, and has a reference context of every declared non-containment reference.
+
+  (ii) Let $C$ be a declared class and $X=X_{P_{[C]},\pi_0}$. By the same two lemmas, $P_{[C]}$ is well formed with at most $(n+1)k=\beta(A)$ positions, so $X$ is admissible and realizes every reference context. The positions $(C,0,\varepsilon)$ and $(C,1,\varepsilon)$ are distinct elements of $P_{[C]}$, so their objects have class $C$ and distinct identities.
+
+  (iii) Immediate from~(ii).
+\end{proof}
+
+The witness model has one top-level object per class, with its required contents, and a second top-level object of the class in~(ii). Attribute values and reference targets derive from object identities. In the running example, no containment role is required, so $n=3$, $k=1$, and $\beta(A)=4$. The witness model has one \code{StateMachine}, one \code{State}, and one \code{Transition} whose \code{source} and \code{target} both store the representative \code{State}, that is, a transition looping on it.
+
+\begin{auxlemma}[Modified witness models]\label{lem:modified}
+  \lean{HybridPLCore.hardWitness_model_admissible, HybridPLCore.ValidPresencePattern, HybridPLCore.admissible_induces_presencePattern, HybridPLCore.presencePattern_realizable, HybridPLCore.unforced_attr_omission_model, HybridPLCore.nonUnique_collision_model}\leanok
+  \uses{lem:treeadm,lem:canon,lem:lexical}
+  Let $A$ be realizable and $a$ a declared attribute with owner $C$.
+  \begin{romanlist}
+    \item \emph{Hard value.} For every well-formed $P$ and identity $o$, the valuation $\pi_h$ that agrees with $\pi_0$ except that $\pi_h(o,a)=h(\mathrm{dom}(a))$ is valid, so $X_{P,\pi_h}\in\mathcal X(A)$.
+    \item \emph{Omission.} If $a$ does not have forced presence, some admissible model of at most $\beta(A)$ objects, realizing every reference context, has an instance of $C$ that stores no value for $a$.
+    \item \emph{Collision.} If $a$ is not a key, some admissible model of at most $\beta(A)$ objects, realizing every reference context, has two instances of $C$ with distinct identities that store the same value for $a$.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:treeadm,lem:canon,lem:lexical}
+  (i) Mandatory presence and the invariants hold as for $\pi_0$ (Lemma~\ref{lem:canon}(iii)), since every attribute has a value, and $h(\mathrm{dom}(a))\in\mathrm{dom}(a)$ by Lemma~\ref{lem:lexical}(iv). For keys, suppose two positions have the same value for a key $b$. If neither value is the overridden one, both are sample values $\sigma(\mathrm{dom}(b),\mathrm{id}(\gamma_i)+1)$, and the positions are equal by injectivity. Otherwise both values are the overridden one, which differs from every sample value $\sigma(\mathrm{dom}(a),j+1)$ (Lemma~\ref{lem:lexical}(iv)). It is stored only for attribute $a$ (attribute identifiers are distinct) at identity $o$, so both positions have identity $o$ and are equal.
+
+  (ii) Let $p$ be the set of declared attributes owned by $C$ other than $a$. It is a valid \emph{presence pattern} for $C$: (1) it contains only declared attributes of $C$; (2) it contains every attribute of $C$ that is required without default, since $a$, lacking forced presence, is not one of them; and (3) every invariant of $C$ lists an attribute of $p$. For (3), the invariant lists some identifier other than $a$ (otherwise $a$ would have forced presence), which is a declared attribute owned by $C$ by realizability~(iv). Take $P=P_{[\,]}$, let $\delta$ be the representative position of $C$, and let $\pi_p$ agree with $\pi_0$ except that $\pi_p(\mathrm{id}(\delta),b)$ is undefined for every $b\notin p$. Then $\pi_p$ is valid: mandatory presence and the invariants hold at $\delta$ by (2) and~(3) and elsewhere as for $\pi_0$, and the defined values are sample values, which lie in their domains and are distinct for keys by injectivity. By Lemmas~\ref{lem:treeadm} and~\ref{lem:canon}, $X_{P,\pi_p}$ is admissible, has at most $nk\leq\beta(A)$ objects, and realizes every reference context. Its object $o_\delta$ has class $C$ and stores no value for $a\notin p$. Conversely, every object of an admissible model induces a valid presence pattern for its class, so presence patterns characterize the possible sets of stored attributes.
+
+  (iii) Take $P=P_{[C]}$ and its distinct positions $\alpha=(C,0,\varepsilon)$ and $\alpha'=(C,1,\varepsilon)$ (Lemma~\ref{lem:canon}(ii)). Let $\pi_c$ agree with $\pi_0$ except that $\pi_c(\mathrm{id}(\alpha'),a)=\sigma(\mathrm{dom}(a),\mathrm{id}(\alpha)+1)$, the value of $a$ at $\alpha$. Then $\pi_c$ is valid: every attribute has a value in its domain, so mandatory presence and the invariants hold, and the values of every key $b$ are those of $\pi_0$ (since $b\neq a$), hence distinct. By Lemmas~\ref{lem:treeadm} and~\ref{lem:canon}, $X_{P,\pi_c}$ is admissible, has at most $\beta(A)$ objects, and realizes every reference context. Its objects $o_\alpha$ and $o_{\alpha'}$ have class $C$, distinct identities, and the same value for $a$.
+\end{proof}
+
+\begin{auxlemma}[Sufficiency of the naming contract]\label{lem:sufficiency}
+  \lean{HybridPLCore.resolves_of_present, HybridPLCore.forcedPresent_implies_isSome, HybridPLCore.conforms_of_inherits_obj, HybridPLCore.bindingDesignOk_implies_resolves, HybridPLCore.siteDesignOk_implies_siteAddressed}\leanok
+  \uses{def:naming,def:addr,lem:lexical}
+  For every abstract syntax $A$, if a global binding $\beta$ of site $s$ satisfies the naming contract, then $s$ satisfies Equation~\eqref{eq:addr} under $\beta$. More generally, if $\beta$ satisfies the naming contract except, possibly, presence, then every intended target that stores the naming attribute is resolved uniquely.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:lexical}
+  Let $X\in\mathcal X(A)$, $u\in\Gamma(X,s)$, and $x\in T(X,u,s)$, an instance of the target class $T$ of $s$. Every instance of $T$ is an instance of the owner of $a$: its class is declared and conforms to $T$, which inherits from that owner (declaration). By forced presence, $x$ stores a value $v$ for $a$ (either $a$ is required without default, or an invariant of its owner listing only $a$ forces it), and $v\in\mathrm{dom}(a)$ by admissibility. By lexical coverage and Lemma~\ref{lem:lexical}(i), some spelling $w$ accepted by a terminal $t$ of $s$ decodes to $v$, so $x\in\rho(X,u,s,w)$ (the scope is global). Every $y\in\rho(X,u,s,w)$ is an instance of $T$, hence of the owner of $a$, and stores $v$ for the key $a$, so it has the identity of $x$ by admissibility. Hence $\rho(X,u,s,w)=\{x\}$. The second claim is the same argument started from a target that stores $a$.
+\end{proof}
+
+\begin{lemma}[Exact Addressability]\label{lem:exact}
+  \lean{HybridPLCore.bindingDesignOk_implies_resolves, HybridPLCore.not_bindingDesignOk_counterexample, HybridPLCore.undeclared_naming_counterexample, HybridPLCore.unforced_naming_counterexample, HybridPLCore.nonUnique_naming_counterexample, HybridPLCore.lexical_mismatch_counterexample, HybridPLCore.collision_precludes_resolution, HybridPLCore.none_attr_precludes_resolution, HybridPLCore.ExactSiteFragment, HybridPLCore.exact_site_addressability, HybridPLCore.bounded_site_counterexample}\leanok
+  \uses{def:realizable,def:addr,def:naming}
+  In a realizable abstract syntax $A$, consider a reference site $s$ for a declared non-containment reference and a global naming binding of $s$ with naming attribute $a$. Under this binding, $s$ satisfies Equation~\eqref{eq:addr} if and only if $a$ satisfies:
+  \begin{romanlist}
+    \item \emph{declaration}: $a$ is declared on the target class;
+    \item \emph{presence}: stored-value presence of $a$ is forced, i.e., $a$ is mandatory without a default or the only attribute listed by a presence invariant of its class;
+    \item \emph{uniqueness}: $a$ is a key; and
+    \item \emph{lexical coverage}: an accepting terminal of $s$ covers the lexical domain of $a$.
+  \end{romanlist}
+  Whenever $s$ fails Equation~\eqref{eq:addr} under this binding, there exists an admissible counterexample model with at most $\beta(A)$ objects.
+\end{lemma}
+\begin{proof}
+  \leanok
+  \uses{lem:sufficiency,lem:realizability,lem:modified,lem:treeadm,lem:canon,lem:lexical}
+  Let $r$ be the declaration of the reference of $s$ (unique by realizability~(i)) and $T$ the target class of $s$. As in every site of a well-formed product, $T$ is the target of $r$ (Remark~\ref{rem:exact-lean}), hence declared by realizability~(iii). Since $A$ has no superclasses and $T$ is declared, ``$T$ inherits from the owner of $a$'' is equivalent to ``$a$ is owned by $T$'', so conditions (i)--(iv) are exactly the naming contract of Definition~\ref{def:naming} for the binding. Sufficiency is Lemma~\ref{lem:sufficiency}.
+
+  For necessity and the bound, suppose that one of (i)--(iv) fails. We construct $X\in\mathcal X(A)$ with at most $\beta(A)$ objects, a context $u\in\Gamma(X,s)$, and a target $x\in T(X,u,s)$ such that no $w\in W(s)$ yields $\rho(X,u,s,w)=\{x\}$. This proves the ``only if'' direction, and also the bound, because a site that fails Equation~\eqref{eq:addr} violates some condition by sufficiency. In each model, $u$ is a reference context of $r$, which exists because the model realizes every reference context. Unique resolution of $x$ fails in one of two ways. (a) If $x$ stores no value for $a$, then $x\notin\rho(X,u,s,w)$ for every $w$. (b) If another instance $y$ of $T$, with a different identity, stores the same value for $a$ as $x$, then every $w$ with $x\in\rho(X,u,s,w)$ decodes to that value, so $y\in\rho(X,u,s,w)$ as well (the scope is global) and $\rho(X,u,s,w)\neq\{x\}$. We distinguish the first failing condition.
+  \begin{romanlist}
+    \item \emph{No declared attribute with identifier $a$ is owned by $T$.} Take the witness model $X_0$ (Witness Lemma(i)), with at most $\beta(A)$ objects, and let $x$ be the representative of $T$. If $x$ stored a value under $a$, admissibility would give a declared attribute with identifier $a$ that the class $T$ of $x$ has, that is, owns. So $x$ stores no value for $a$, and (a) applies.
+    \item \emph{$a$ is declared on $T$ but does not have forced presence.} Lemma~\ref{lem:modified}(ii) gives a model of at most $\beta(A)$ objects with an instance $x$ of $T$ that stores no value for $a$; (a) applies.
+    \item \emph{$a$ is declared on $T$ with forced presence but is not a key.} Lemma~\ref{lem:modified}(iii) gives a model of at most $\beta(A)$ objects with two instances $x,y$ of $T$, with distinct identities, storing the same value for $a$; (b) applies.
+    \item \emph{$a$ is declared on $T$, has forced presence, is a key, and no terminal of $s$ covers $\mathrm{dom}(a)$.} Let $P=P_{[\,]}$, $x$ the object at the representative position of $T$, and $\pi_h$ the valuation of Lemma~\ref{lem:modified}(i) at the identity of $x$. The model $X_{P,\pi_h}$ is admissible, has at most $\beta(A)$ objects, and realizes every reference context (Lemmas~\ref{lem:treeadm} and~\ref{lem:canon}), and $x$ stores $h(\mathrm{dom}(a))$ for $a$, which its class owns. If $x\in\rho(X,u,s,w)$, some terminal $t$ of $s$ would accept $w$ and decode it to $h(\mathrm{dom}(a))$ although $\mathrm{dom}(a)\not\sqsubseteq t$, contradicting Lemma~\ref{lem:lexical}(iv). \qedhere
+  \end{romanlist}
+\end{proof}
+
+In the running example ($\beta(A)=4$), these constructions yield the counterexamples of the paper. When the sites accept only \code{ID}, a 3-object model names its state $h(\code{String})$, a non-identifier string such as \code{Warming up}. When \code{State.name} is made optional without a presence invariant, a 3-object model has a state without a name. When the key is removed, a 4-object model has two distinct states sharing a name.
+
+\begin{remark}[Formal statement in Lean]\label{rem:exact-lean}
+  Lean proves Lemma~\ref{lem:exact} per binding: for a binding \code{sc} of site \code{s} with \code{sc.siteId = s.id} and \code{sc.scope = .global}, in a realizable schema, and for a declared non-containment reference \code{r} with \code{r.id = s.ref}. Conditions (i)--(iv) are \code{BindingDesignOk L s sc}, whose declaration condition reads \code{L.abs.inherits s.targetClass na.owner}. Sufficiency is \code{bindingDesignOk\_implies\_resolves}, which needs no further hypothesis. Necessity with the bound is \code{not\_bindingDesignOk\_counterexample}: if \code{BindingDesignOk L s sc} fails, an admissible model with at most \code{modelBound L.abs} objects has a context and an intended target that the binding does not resolve uniquely.
+
+  The second theorem also assumes \code{r.target = s.targetClass}: the target class of the site is the target class of its reference. The paper's lemma leaves this hypothesis implicit. It holds for every site of a well-formed product (Definition~\ref{def:wf}), which is how Lemma~\ref{lem:exact} is used, and the proof above relies on it. Without it, the ``only if'' direction can fail vacuously, e.g., for a site whose target class is not declared, which has no intended targets. Under this hypothesis, the two theorems give the paper's statement.
+
+  The two per-binding theorems yield the site-level forms. A site all of whose bindings are global (\code{ExactSiteFragment}) is addressable if and only if $b_s$ holds (\code{exact\_site\_addressability}), and any binding of a site that is not addressable has a bounded counterexample (\code{bounded\_site\_counterexample}).
+\end{remark}
+
+\begin{auxlemma}[Exact target-wise addressability]\label{lem:targetwise}
+  \lean{HybridPLCore.twGuaranteed_sound, HybridPLCore.wellFormed_activeSite_target, HybridPLCore.twAssign, HybridPLCore.targetWise_counterexample, HybridPLCore.exact_targetWise_addressability, HybridPLCore.wellFormed_activeSite_in_exactFragment, HybridPLCore.exact_addrReq_addressability}\leanok
+  \uses{def:tw,def:intentions,def:realizable}
+  Let $\iota$ be an addressability intention for reference $\rho$ with active sites $S$ in a language $L$ with abstract syntax $A$, whose sites of $S$ all have the target class $T$ of $\rho$, as in well-formed languages.
+  \begin{romanlist}
+    \item \emph{Sufficiency.} If $g_\iota$ holds, then for every $X\in\mathcal X(A)$, context $u$ of $\rho$, and instance $x$ of $T$, some site of $S$ and some binding of it resolve $x$ uniquely from $u$.
+    \item \emph{Necessity.} If $L$ is well-formed, $A$ is realizable, $S\neq\varnothing$, every binding of every site of $S$ is global, and $g_\iota$ fails, then some admissible model with at most $\beta(A)$ objects has a context $u$ of $\rho$ and an instance $x$ of $T$ that no site of $S$ resolves uniquely from $u$ through any of its bindings.
+    \item \emph{Characterization.} Under the hypotheses of~(ii) other than the failure of $g_\iota$, the target-wise intention holds if and only if $g_\iota$ holds, that is, if and only if an eligible key is mandatory without a default or a presence invariant of the target class lists only eligible keys.
+    \item \emph{Intention-level exactness.} If $L$ is well-formed, $A$ is realizable, and every binding of $L$ is global, then every addressability intention of $L$ holds if and only if its design condition holds (Definition~\ref{def:tw}).
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:sufficiency,lem:realizability,lem:treeadm,lem:canon,lem:lexical,lem:exact}
+  (i) Let $x$ be an instance of $T$. It suffices that $x$ stores some eligible attribute $a$: the global binding through which $a$ is eligible, at a site $s\in S$, satisfies the naming contract except presence, and $x$ is an intended target at $s$, so the second claim of Lemma~\ref{lem:sufficiency} applies. If an eligible attribute $a$ is required without default, $x$ stores it: the target class of the site through which $a$ is eligible is $T$, which inherits from the owner of $a$, so $x$ is an instance of that owner. Otherwise, some invariant $(C,[a_1,\dots,a_m])$ with $C$ inherited by $T$ lists only eligible attributes, and $x$, an instance of $C$, stores some $a_i$.
+
+  (ii) Since $A$ has no superclasses and $T$ is declared, a class inherited by $T$ is $T$. The failure of $g_\iota$ thus means that (1) no eligible attribute is required without default, and (2) every invariant of $T$ lists an identifier that names no eligible attribute. Let $P=P_{[T]}$ (Lemma~\ref{lem:canon}(ii)), let $x$ be the object at the representative position of $T$, with identity $o_x$, and let $y$ be the object at another position of $P$ of class $T$ (one of $(T,0,\varepsilon)$ and $(T,1,\varepsilon)$ is not the representative). Define the valuation $\pi_\iota$ as follows. At identity $o_x$, an attribute $b$ owned by $T$ is undefined if $b$ is eligible, has the hard value $h(\mathrm{dom}(b))$ if $b$ is a non-eligible key, and has the shared value $\sigma(\mathrm{dom}(b),0)$ if $b$ is a non-eligible non-key. At every other identity $o$, a key $b$ has the value $\sigma(\mathrm{dom}(b),o+1)$ and a non-key the shared value $\sigma(\mathrm{dom}(b),0)$.
+
+  The valuation is valid. By~(1), mandatory attributes are not eligible and have values at every identity, and all values lie in their domains (Lemma~\ref{lem:lexical}). At $o_x$, every invariant of $T$ lists a non-eligible attribute by~(2), which is declared on $T$ by realizability~(iv) and has a value; every other invariant lists some declared attribute of its class, which has a value. Key values are pairwise distinct, because they are $h(d)$ at $o_x$ and $\sigma(d,o+1)\neq h(d)$ at other identities (Lemma~\ref{lem:lexical}(iv)). By Lemmas~\ref{lem:treeadm} and~\ref{lem:canon}, $X=X_{P,\pi_\iota}$ is admissible and has at most $\beta(A)$ objects. It has a reference context $u$ of $\rho$, because $S\neq\varnothing$ and the reference of an active site is a declared non-containment reference by well-formedness.
+
+  No site of $S$ resolves $x$ uniquely from $u$. Let $s\in S$ and $\beta$ a binding of $s$ with naming attribute $a$; $\beta$ is global, and $s$ has target class $T$. If $x$ stores no value for $a$, no spelling reaches $x$. Otherwise, by admissibility, $a$ is the identifier of a declared attribute owned by $T$ that $x$ stores, so it is not eligible. Since $s$ is active and $\beta$ is a global binding of $s$ with naming attribute $a$, non-eligibility means that $a$ is not a key or no terminal of $s$ covers $\mathrm{dom}(a)$. If $a$ is a key, then no terminal of $s$ covers $\mathrm{dom}(a)$ and $x$ stores $h(\mathrm{dom}(a))$, to which no spelling accepted at $s$ decodes (Lemma~\ref{lem:lexical}(iv)). If $a$ is not a key, $x$ stores the shared value $\sigma(\mathrm{dom}(a),0)$, and so does $y$, an instance of $T$ with a different identity, so every spelling that reaches $x$ also reaches $y$.
+
+  (iii) Sufficiency is~(i). Conversely, if $g_\iota$ failed, the model of~(ii) would violate the target-wise intention. Without inheritance, the two disjuncts of $g_\iota$ are the characterization of the paper, since eligible attributes are keys.
+
+  (iv) The required-site clause is common to the intention and its design condition. For every-site and some-site intentions, every active site $s$ lies in the setting of Lemma~\ref{lem:exact} by well-formedness: its reference is declared, non-containment, and targets the target class of $s$. If $s$ is addressable under a binding, the binding is global and thus satisfies the naming contract (Lemma~\ref{lem:exact}), so $b_s$ holds; conversely, $b_s$ gives addressability (Lemma~\ref{lem:sufficiency}). Hence these intentions hold if and only if their design conditions hold. For target-wise intentions with $S\neq\varnothing$, (iii) applies.
+\end{proof}
+
+In the target-wise example of the paper, states have two optional identifier-valued keys and a presence invariant requiring one of them, and two global sites accepting \code{ID} each bind one key. Both keys are eligible, so the invariant lists only eligible keys and the intention holds, although neither site alone addresses every admissible state.
+
+\section{Semantic Soundness and Restricted Exactness}
+\label{sec:semantic}
+
+\begin{definition}[Exact fragment]\label{def:exact}
+  \lean{HybridPLCore.ExactFragment, HybridPLCore.InExactFragment, HybridPLCore.symExactFragment, HybridPLCore.symExactFragment_spec}\leanok
+  \uses{def:realizable,def:intentions,def:checks}
+  A valid configuration $c$ lies in the \emph{exact fragment} if, whenever composition succeeds, all reference-site terminals are declared and the sites subject to addressability intentions have global scope bindings over identifier- or string-valued naming attributes. If the product has addressability intentions, its abstract syntax must also be realizable (Definition~\ref{def:realizable}).
+\end{definition}
+
+The sites subject to addressability intentions are the intended sites of Definition~\ref{def:checks}, and a binding over an identifier- or string-valued naming attribute names by a supported domain. The fragment restricts neither the site modes nor the number of bindings per site, and an unbound site fails as defined, independently of object-graph counterexamples. Lean's \code{ExactFragment} also requires the product to be well-formed, which every successfully composed product is. Membership in the exact fragment compiles to a formula over $\hatL$ that holds in $c$ if and only if $P_c$ lies in the fragment.
+
+\begin{auxlemma}[Coverage and initialization checks]\label{lem:checks-pass}
+  \lean{HybridPLCore.rep_pass_iff, HybridPLCore.init_pass_iff, HybridPLCore.constructor_mem_iff}\leanok
+  \uses{def:checks,def:coverage,def:initcheck,def:init}
+  Let $L$ be well-formed. For every representation intention of $L$, its coverage check passes if and only if its element is represented in $L$. For every initialization intention of $L$, its initialization check passes if and only if $L$ meets the mode of the intention as required by initialization adequacy.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \emph{Coverage.} For a class, both conditions state that some node or edge mapping represents it or some reachable production has it as semantic type. For an attribute, the check passes when some mapping labels it or some reachable production assigns it. This is representation, because the class of the intention has the attribute by well-formedness.
+
+  \emph{Initialization.} The list of creation operations of $L$ contains exactly the creation tools and the reachable productions, so its members of class $C$ are $O_L(C)$. Both conditions quantify over $O_L(C)$ with the same adequacy condition $N_L(C)\subseteq J_L(o)$, where the executable check of a tool tests that each mandatory reference is initialized and can be drawn. Hence the check fails exactly when the mode is violated. This part does not need well-formedness.
+\end{proof}
+
+\begin{auxlemma}[Positive addressability]\label{lem:positive}
+  \lean{HybridPLCore.derivedGoodAddr_sound, HybridPLCore.siteDesignOk_implies_siteAddressed, HybridPLCore.productSiteDesignOk_implies_siteDesignOk, HybridPLCore.productTwGuaranteed_sound, HybridPLCore.productTwEligible_sound}\leanok
+  \uses{def:addroutcome,def:intentions}
+  Let $L$ be well-formed and $\iota$ an addressability intention of $L$ for which neither $\mathsf{Inc}_\iota$ nor $\mathsf{Und}_\iota$ holds. Then $\iota$ holds in $L$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:sufficiency,lem:targetwise}
+  Let $S$ be the active sites. Since $\mathsf{Inc}_\iota$ fails, $S\neq\varnothing$ if a site is required. Every site $s\in S$ with $b_s$ is addressable by Lemma~\ref{lem:sufficiency}. Since $\mathsf{Und}_\iota$ also fails, the mode of $\iota$ is met in each case. Every-site: every site of $S$ satisfies $b_s$. Some-site: if $S\neq\varnothing$, some site of $S$ satisfies $b_s$. Target-wise: if $S\neq\varnothing$, then $g^{\mathsf s}_\iota$ holds, hence $g_\iota$, since restricting eligibility only removes eligible attributes. By well-formedness, every site of $S$ has the target class of the reference, so Lemma~\ref{lem:targetwise}(i) resolves every instance of that class from every context at some site of $S$.
+\end{proof}
+
+\begin{auxlemma}[Negative addressability]\label{lem:negative}
+  \lean{HybridPLCore.addr_incompat_sound, HybridPLCore.productSiteIncompat_refutes_siteAddressed, HybridPLCore.productTwGuaranteed_complete, HybridPLCore.productTwEligible_complete, HybridPLCore.productTwBindingsOk_iff, HybridPLCore.productTwIncompat_counterexample}\leanok
+  \uses{def:refuted,def:addroutcome,def:intentions}
+  Let $L$ be well-formed. A refuted active site is not addressable, and if $\mathsf{Inc}_\iota$ holds, then $\iota$ does not hold in $L$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:exact,lem:targetwise}
+  \emph{Refuted sites.} Let $s$ be a refuted active site. If $s$ has no binding, it is not addressable by definition. Otherwise, the abstract syntax is realizable and every binding $\beta$ of $s$ is global, names by a supported domain, and violates the naming contract. By well-formedness, $s$ refers to a declared non-containment reference with the target class of $s$, so Lemma~\ref{lem:exact} provides, for each $\beta$, a model violating Equation~\eqref{eq:addr} under $\beta$. Different bindings may need different models, which suffices because addressability selects one binding for all models. Hence $s$ is not addressable.
+
+  \emph{Intentions.} Suppose $\mathsf{Inc}_\iota$ holds. If a site is required and $S=\varnothing$, $\iota$ fails. For every-site, some active site is refuted and hence not addressable. For some-site, $S\neq\varnothing$ and no site of $S$ is addressable. For target-wise, $S\neq\varnothing$, the schema is realizable, and every binding of every site of $S$ is global and names by a supported domain, so $g^{\mathsf s}_\iota$ and $g_\iota$ coincide and $g_\iota$ fails. By well-formedness, every site of $S$ has the target class of the reference, and Lemma~\ref{lem:targetwise}(ii) provides a single model with a context and a target that no site of $S$ resolves uniquely through any binding.
+\end{proof}
+
+\begin{auxlemma}[Product outcomes]\label{lem:product-sound}
+  \lean{HybridPLCore.compatible_sound, HybridPLCore.incompatible_sound, HybridPLCore.SemanticCompatible}\leanok
+  \uses{def:outcome,def:coverage,def:init,def:intentions}
+  \begin{romanlist}
+    \item If $L$ is well-formed with product outcome $\outc{C}$, then $L$ satisfies representational coverage, initialization adequacy, and every addressability intention of $L$.
+    \item If $L$ has product outcome $\outc{I}$, then $L$ is not well-formed, or it violates representational coverage, initialization adequacy, or some addressability intention of $L$; that is, $L$ is not compatible.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{lem:checks-pass,lem:positive,lem:negative}
+  (i) Outcome $\outc{C}$ means that $u_L$, $i_L$, and $d_L$ are false. Since $i_L$ is false, every coverage and initialization check passes, so $L$ satisfies representational coverage and initialization adequacy (Lemma~\ref{lem:checks-pass}). For every addressability intention $\iota$, $\mathsf{Inc}_\iota$ and $\mathsf{Und}_\iota$ fail, so $\iota$ holds (Lemma~\ref{lem:positive}).
+
+  (ii) Suppose $L$ is well-formed. Outcome $\outc{I}$ means that $i_L$ holds, whatever $u_L$ and $d_L$ are: the coverage check of some representation intention fails, the initialization check of some initialization intention fails, or $\mathsf{Inc}_\iota$ holds for some addressability intention $\iota$. Then, respectively, representational coverage fails or initialization adequacy fails (Lemma~\ref{lem:checks-pass}), or $\iota$ does not hold in $L$ (Lemma~\ref{lem:negative}).
+\end{proof}
+
+\begin{auxlemma}[Outcome dichotomy]\label{lem:dichotomy}
+  \lean{HybridPLCore.exactFragment_undeterm_implies_incompat, HybridPLCore.not_productSiteDesignOk_implies_incompat, HybridPLCore.exactFragment_outcome_dichotomy}\leanok
+  \uses{def:exact,def:outcome}
+  If $c$ lies in the exact fragment and composition succeeds, the product outcome of $L_c$ is $\outc{C}$ or $\outc{I}$.
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  The bindings of intended sites are global and name by supported domains, and all site terminals are declared, so $u_{L_c}$ is false. We show that $\mathsf{Und}_\iota$ implies $\mathsf{Inc}_\iota$ for every addressability intention $\iota$, so that $d_{L_c}$ implies $i_{L_c}$. Suppose $\mathsf{Und}_\iota$ holds. The schema is realizable, and the bindings of the active sites of $\iota$, which are intended, are global and name by supported domains. For every-site and some-site intentions, an active site $s$ failing $b_s$ either has no binding, or has only such bindings, none of which satisfies the naming contract; in both cases it is refuted, so $\mathsf{Inc}_\iota$ holds. For a target-wise intention, $\mathsf{Und}_\iota$ states that $S\neq\varnothing$ and $g^{\mathsf s}_\iota$ fails, and the remaining conditions of $\mathsf{Inc}_\iota$ hold. With $u_{L_c}$ false, the outcome is therefore $\outc{I}$ if $i_{L_c}$ holds and $\outc{C}$ otherwise.
+\end{proof}
+
+Recall that $\mathsf{GoodProduct}(c)$ holds when checked composition of $M_c$ succeeds and its product satisfies the three compatibility properties (Definition~\ref{def:good}); addressability is evaluated over all admissible models according to the active intentions and their site modes.
+
+\begin{theorem}[Semantic Soundness and Restricted Exactness]\label{thm:semantic}
+  \lean{HybridPLCore.checked_positive, HybridPLCore.checked_export_never_excludes, HybridPLCore.checked_exact, HybridPLCore.checked_weakest_restriction, HybridPLCore.SufficientRestriction, HybridPLCore.symbolic_conflict_iff_failure, HybridPLCore.exact_semantic, HybridPLCore.semantic_export, HybridPLCore.phiC_semantic, HybridPLCore.weakest_semantic_constraint}\leanok
+  \uses{def:good,def:exact,def:restrictions}
+  For every valid configuration $c$, the following hold.
+  \begin{romanlist}
+    \item \emph{Soundness.}
+    \begin{equation}\label{eq:formal-guarantees}
+      \bigl(c\models(\neg B\land\Phi_{\outc{C}})\bigr)\Rightarrow\mathsf{GoodProduct}(c)\Rightarrow\bigl(c\models(\neg B\land\neg\Phi_{\outc{I}})\bigr).
+    \end{equation}
+    \item \emph{Restricted exactness.} If $c$ lies in the exact fragment, then
+    \[c\models(\neg B\land\Phi_{\outc{C}})\quad\Longleftrightarrow\quad\mathsf{GoodProduct}(c).\]
+    Both constraints exclude configurations for which checked composition fails.
+    \item \emph{Weakest sufficient restriction.} On the valid configurations in the exact fragment, $\neg B\land\Phi_{\outc{C}}$ is logically weakest among sufficient restrictions (with respect to implication, not formula size). If every valid configuration lies in the exact fragment, this holds over the whole family relative to $F$.
+  \end{romanlist}
+\end{theorem}
+\begin{proof}
+  \leanok
+  \uses{thm:correspondence,lem:failure,lem:checked,lem:product-sound,lem:dichotomy}
+  By Lemma~\ref{lem:failure}, $c\models\neg B$ if and only if checked composition of $M_c$ succeeds; by Lemma~\ref{lem:checked}, this holds if and only if some $L$ satisfies $\mathsf{ValidComp}(M_c,L)$, and then $L=L_c$ is unique and well-formed. By Theorem~\ref{thm:correspondence}, if composition succeeds, $c\models\Phi_{\outc{X}}$ if and only if the product outcome of $L_c$ is $\outc{X}$.
+  \begin{romanlist}
+    \item Suppose $c\models\neg B\land\Phi_{\outc{C}}$. Then $L_c$ exists, is well-formed, and has outcome $\outc{C}$, so it satisfies representational coverage, initialization adequacy, and every addressability intention (Lemma~\ref{lem:product-sound}(i)); hence $\mathsf{GoodProduct}(c)$. Conversely, suppose $\mathsf{GoodProduct}(c)$. Then $L_c$ exists, so $c\models\neg B$. If $c\models\Phi_{\outc{I}}$, the outcome of $L_c$ would be $\outc{I}$, and Lemma~\ref{lem:product-sound}(ii) would contradict $\mathsf{GoodProduct}(c)$. Hence $c\models\neg\Phi_{\outc{I}}$, which establishes Equation~\eqref{eq:formal-guarantees}. Negative outcomes thus arise only from failed obligations or the counterexamples of Lemmas~\ref{lem:exact} and~\ref{lem:targetwise}, and composition failures are captured by $B$.
+    \item If composition fails, then $c\models B$ and no $L$ satisfies $\mathsf{ValidComp}(M_c,L)$, so both sides are false. Otherwise, by Lemma~\ref{lem:dichotomy}, the outcome of $L_c$ is $\outc{C}$ or $\outc{I}$. The forward direction is (i). For the backward direction, (i) gives $c\models\neg\Phi_{\outc{I}}$, so the outcome is not $\outc{I}$; hence it is $\outc{C}$ and $c\models\neg B\land\Phi_{\outc{C}}$. Finally, the conservative constraint $\neg B\land\neg\Phi_{\outc{I}}$ and the strict constraint $\neg B\land\Phi_{\outc{C}}$ both have the conjunct $\neg B$, which is false exactly at the configurations for which checked composition fails (Lemma~\ref{lem:failure}). So both constraints exclude them.
+    \item By (i), $\neg B\land\Phi_{\outc{C}}$ is itself a sufficient compatibility restriction. Let $\psi$ be any formula such that $c\models\psi$ implies $\mathsf{GoodProduct}(c)$ for every valid $c$ in the exact fragment. For such $c$, $\mathsf{GoodProduct}(c)$ implies $c\models\neg B\land\Phi_{\outc{C}}$ by (ii). Thus $\psi$ implies $\neg B\land\Phi_{\outc{C}}$ on these configurations, which is logical weakness, a statement about implication rather than about the size of formulas. If every valid configuration lies in the exact fragment, the implication holds relative to $F$. \qedhere
+  \end{romanlist}
+\end{proof}
+
+The configurations in the exact fragment that the strict constraint excludes come with explicit witnesses.
+
+\begin{auxlemma}[Failure witnesses]\label{lem:witness}
+  \lean{HybridPLCore.checkedPhiC_failure_witness, HybridPLCore.alternative_sites_bounded_counterexamples}\leanok
+  \uses{thm:semantic,def:exact}
+  Let $c$ be a configuration in the exact fragment with $c\not\models\neg B\land\Phi_{\outc{C}}$. Then checked composition of $M_c$ fails, or its product $L_c$ violates representational coverage or initialization adequacy, or $L_c$ has an addressability intention $\iota$, with active sites $S$, for which one of the following holds:
+  \begin{romanlist}
+    \item $\iota$ requires a site and $S=\varnothing$, or some site of $S$ has no binding;
+    \item $\iota$ does not hold, and for some site $s\in S$ and binding $\beta$ of $s$, an admissible model with at most $\beta(A)$ objects violates Equation~\eqref{eq:addr} under $\beta$; or
+    \item $\iota$ is target-wise and does not hold, and an admissible model with at most $\beta(A)$ objects has a context $u$ of the reference of $\iota$ and an instance $x$ of its target class that no site of $S$ resolves uniquely from $u$ through any of its bindings.
+  \end{romanlist}
+\end{auxlemma}
+\begin{proof}
+  \leanok
+  \uses{thm:semantic,lem:failure,lem:checked,lem:dichotomy,lem:product-sound,lem:checks-pass,lem:negative,lem:exact,lem:targetwise}
+  If $c\models B$, composition fails by Lemma~\ref{lem:failure}. Otherwise, $L_c$ exists, lies in the exact fragment, and, by Theorem~\ref{thm:semantic}(ii), is not compatible. Suppose that $L_c$ satisfies representational coverage and initialization adequacy. By Lemma~\ref{lem:dichotomy} and Lemma~\ref{lem:product-sound}(i), its outcome is $\outc{I}$, and since every coverage and initialization check passes (Lemma~\ref{lem:checks-pass}), $\mathsf{Inc}_\iota$ holds for some addressability intention $\iota$, which then does not hold by Lemma~\ref{lem:negative}. If the first clause of $\mathsf{Inc}_\iota$ holds, (i) follows. If $\iota$ is target-wise, Lemma~\ref{lem:targetwise}(ii) yields (iii), as in Lemma~\ref{lem:negative}. Otherwise, some site $s\in S$ is refuted. If $s$ has no binding, (i) follows; otherwise $s$ is not addressable by Lemma~\ref{lem:negative}, and for any binding $\beta$ of $s$, which is global, Lemma~\ref{lem:exact} yields (ii).
+\end{proof}

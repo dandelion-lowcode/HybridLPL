@@ -1,0 +1,30 @@
+[
+ {
+  "key": "merlin-a/StateMachines",
+  "valid_configurations": 122880,
+  "module_sets": 80640,
+  "distinct_compatible": 16128,
+  "exhaustive": true
+ },
+ {
+  "key": "capone-pl/Automata",
+  "valid_configurations": 14400,
+  "module_sets": 14400,
+  "distinct_compatible": 0,
+  "exhaustive": true
+ },
+ {
+  "key": "merlin-a/Relational",
+  "valid_configurations": 5760,
+  "module_sets": 5632,
+  "distinct_compatible": 160,
+  "exhaustive": true
+ },
+ {
+  "key": "merlin-tse/RoleBasedModelling",
+  "valid_configurations": 320993280,
+  "module_sets": null,
+  "distinct_compatible": null,
+  "exhaustive": true
+ }
+]

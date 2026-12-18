@@ -1,0 +1,7 @@
+Module Capacity {
+	metamodel 'modules/Places/Capacity/Capacity.ecore'
+	extends.optional Places
+	rules 'modules/Places/Capacity/CapacitySim.henshin' {
+		Capacity_enable extends PetriNets.enable
+	}
+}

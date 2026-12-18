@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="analysis" nsURI="https://hlpl.org/ecore/analysis/1.0" nsPrefix="ana" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="OutcomeKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="COMPATIBLE"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="INCOMPATIBLE" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="UNDETERMINED" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="UNSUPPORTED" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Obligation">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="category" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="applicability" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="passCondition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="failCondition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="unknownCondition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="unsupportedCondition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="explanation" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="origins" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EObject" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="OutcomeRegion">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="outcome" eType="#//OutcomeKind" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="condition" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isSatisfiable" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="solverStatus" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="DerivedConstraint">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="formula" lowerBound="1">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="uvlText" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="origins" eType="#//Obligation" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Diagnostic">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="severity" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="category" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="message" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="condition">
+      <eType href="variability.ecore#//BooleanExpression" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="element" eType="ecore:EClass http://www.eclipse.org/emf/2002/Ecore#//EObject"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="CompatibilityModel">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="family" lowerBound="1">
+      <eType href="family.ecore#//LanguageFamily" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="expressionPool" lowerBound="1">
+      <eType href="variability.ecore#//ExpressionPool" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="obligations" eType="#//Obligation" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="outcomeRegions" eType="#//OutcomeRegion" upperBound="4" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="derivedConstraints" eType="#//DerivedConstraint" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="diagnostics" eType="#//Diagnostic" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="traces" upperBound="-1" containment="true">
+      <eType href="lifted.ecore#//TraceLink" xsi:type="ecore:EClass"/>
+    </eStructuralFeatures>
+  </eClassifiers>
+</ecore:EPackage>

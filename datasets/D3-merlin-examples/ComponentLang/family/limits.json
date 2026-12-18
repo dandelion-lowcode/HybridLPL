@@ -1,0 +1,47 @@
+[
+ {
+  "class": "Arquitecture",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "State",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "State",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "State",
+  "feature": "isInitial",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Transition",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "JavaExpression",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "JavaExpression",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "JavaExpression",
+  "feature": "expression",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "JavaExpression",
+  "feature": "returnType",
+  "kind": "unlabeled_attribute"
+ }
+]

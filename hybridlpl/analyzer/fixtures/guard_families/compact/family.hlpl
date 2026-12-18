@@ -1,0 +1,81 @@
+// Compact form of the two-feature guard family (Guards, GuardInput): mutually exclusive modules reuse
+// names. The guarded variants keep the production name `Transition` (and so its site ids), and
+// `create transition_edge` appears in two exclusive modules, so the edge mapping, the scopes, and the
+// QuotedReferences module are written once. Identity is resolved per configuration (Lean:
+// declarationGroups per product), so it gives the same outcomes as ../distinct/.
+family statemachine
+metamodel "base.ecore"
+features "family.uvl"
+represent State, State.name, Transition
+initialize State by at least one operation
+initialize Transition by every operation
+address Transition.source, Transition.target at every site
+
+module mod_domain_guards {
+  import classifiers TransitionExt_0 from "ext_mod_domain_guards.ecore"
+  extend Transition from TransitionExt_0.guard
+  represent Transition.guard
+}
+
+module mod_graphical_states {
+  node state_node for State in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create state_node { .name from input STRING }
+  edit state_node.name from input STRING
+  delete state_node
+}
+
+module mod_graphical_transitions {
+  edge transition_edge for Transition in StateMachine.transitions {
+    .source -> .target
+  }
+  delete transition_edge
+}
+
+module mod_edge_tool {
+  create transition_edge {
+    .source -> .target
+  }
+}
+
+module mod_guarded_edge_tool {
+  create transition_edge {
+    .source -> .target
+    .guard from input STRING
+  }
+}
+
+module mod_textual_states {
+  grammar "mod_textual_states.langium"
+}
+
+module mod_textual_transitions {
+  grammar "mod_textual_transitions.langium"
+}
+
+module mod_textual_guarded_transitions {
+  grammar "mod_textual_guarded_transitions_compact.langium"
+}
+
+module mod_identifier_names {
+  restrict State.name to ID
+}
+
+module mod_quoted_references {
+  replace terminal Transition.source with STRING
+  replace terminal Transition.target with STRING
+}
+
+activate mod_domain_guards when Guards
+activate mod_graphical_states when Graphical
+activate mod_graphical_transitions when GraphicalTransitions
+activate mod_edge_tool when GraphicalTransitions & !GuardInput
+activate mod_guarded_edge_tool when GuardInput
+activate mod_textual_states when TextualStates
+activate mod_textual_transitions when TextualTransitions & !Guards
+activate mod_textual_guarded_transitions when TextualTransitions & Guards
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences

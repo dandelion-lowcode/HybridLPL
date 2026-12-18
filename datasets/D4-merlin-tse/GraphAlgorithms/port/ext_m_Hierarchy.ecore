@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="graphs_m_Hierarchy" nsURI="http://Graphs/PL/m_Hierarchy" nsPrefix="gpl_m_Hierarchy">
+  <eClassifiers xsi:type="ecore:EClass" name="CompositeNode" eSuperTypes="base.ecore#//Node">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="subGraph" eType="ecore:EClass base.ecore#//Graph" containment="true" />
+  </eClassifiers>
+</ecore:EPackage>

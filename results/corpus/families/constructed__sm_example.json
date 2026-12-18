@@ -1,0 +1,3189 @@
+{
+ "key": "constructed/sm_example",
+ "source": "constructed",
+ "sid": "D6",
+ "label": "sm_example",
+ "display": "Running example",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 12,
+ "classes": 3,
+ "symbolic_seconds": 0.08,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": false,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.26,
+ "clauses": {
+  "total": 6,
+  "by_origin": {
+   "constructed": 6
+  },
+  "items": {
+   "constructed": [
+    "!GuardInput | Guards",
+    "!TextualTransitions | !UnrestrictedNames | QuotedReferences",
+    "Graphical | TextualStates",
+    "GraphicalTransitions | TextualTransitions",
+    "!Guards | TextualTransitions",
+    "!GraphicalTransitions | !Guards | GuardInput"
+   ]
+  }
+ },
+ "valid_configurations": 92,
+ "evaluated_configurations": 92,
+ "module_sets": 92,
+ "ill_formed": 12,
+ "well_formed": 80,
+ "exact": 80,
+ "exact_outside_reasons": {
+  "structural failure": 12
+ },
+ "outcomes": {
+  "INCOMPATIBLE": 58,
+  "COMPATIBLE": 34
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 58,
+  "COMPATIBLE": 34
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage+initialization+addressability": 2,
+  "coverage+initialization": 22,
+  "addressability": 10,
+  "none": 34,
+  "initialization+addressability": 2,
+  "initialization": 6,
+  "coverage": 4
+ },
+ "addressability_kinds": {
+  "lexical": 14
+ },
+ "addressability_kinds_undetermined": {},
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "Domain",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "modules": [
+    "Base",
+    "mod_textual_transitions"
+   ],
+   "findings": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {
+  "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'": 12
+ },
+ "structural_examples": {
+  "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'": [
+   "Domain",
+   "Graphical",
+   "GraphicalTransitions",
+   "GuardInput",
+   "Notation",
+   "StateMachine",
+   "UnrestrictedNames"
+  ]
+ },
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 34,
+  "distinct_compatible": 34,
+  "domain": {
+   "source_configurations": 92,
+   "module_sets": 92,
+   "ill_formed_configurations": 12,
+   "ill_formed_messages": {
+    "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'": 12
+   },
+   "ill_formed_examples": {
+    "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'": [
+     "Domain",
+     "Graphical",
+     "GraphicalTransitions",
+     "GuardInput",
+     "Notation",
+     "StateMachine",
+     "UnrestrictedNames"
+    ]
+   },
+   "distinct_domain_products": 4,
+   "modular": 11,
+   "separate": 40,
+   "reduction": 0.725
+  },
+  "notation": {
+   "modular": 46,
+   "separate": 703,
+   "reduction": 0.9346
+  },
+  "total": {
+   "modular_units": 57,
+   "overhead": 25,
+   "overhead_breakdown": {
+    "VO1": 12,
+    "VO2": 0,
+    "VO3": 10,
+    "VO4": 0,
+    "VO5": 2,
+    "VO6": 1
+   },
+   "modular_intentions": 8,
+   "modular": 90,
+   "separate_units": 1046,
+   "separate_intentions": 253,
+   "separate": 1299,
+   "reduction": 0.9307
+  },
+  "all_valid": {
+   "modular": 90,
+   "separate": 3306
+  },
+  "shared": {
+   "units_shared": 57,
+   "units_authored": 57,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 34,
+   "generated": 34,
+   "within_runtime_limits": 34,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [
+   "Base",
+   "mod_domain_guards",
+   "mod_edge_tool",
+   "mod_graphical_states",
+   "mod_graphical_transitions",
+   "mod_guarded_edge_tool",
+   "mod_identifier_names",
+   "mod_quoted_references",
+   "mod_textual_guarded_transitions",
+   "mod_textual_states",
+   "mod_textual_transitions"
+  ],
+  "categories_modular": {
+   "AS1": 3,
+   "AS2": 2,
+   "AS3": 4,
+   "AS4": 2,
+   "GR1": 1,
+   "GR2": 1,
+   "GR3": 1,
+   "GR4": 6,
+   "GR5": 6,
+   "TX1": 3,
+   "TX2": 2,
+   "TX3": 4,
+   "TX4": 0,
+   "TX5": 9,
+   "TX6": 6,
+   "IN1": 3,
+   "IN2": 4,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 102,
+   "AS2": 49,
+   "AS3": 136,
+   "AS4": 56,
+   "GR1": 28,
+   "GR2": 16,
+   "GR3": 28,
+   "GR4": 116,
+   "GR5": 66,
+   "TX1": 50,
+   "TX2": 35,
+   "TX3": 60,
+   "TX4": 0,
+   "TX5": 140,
+   "TX6": 54,
+   "IN1": 50,
+   "IN2": 60,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "a6e8f0a10382a980a1fb7538d8887259aa0296b7571d9a7e88c1f1b820f925b0": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "b0cd5bf62cfa05e791347a93f6666733b381167c935cd25e9b648b0717d5687c": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "9ee4bd610daf406185a037da791c9c730ba5513a6cd0e29f75c88b691bd539fa": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "e7205f12e3c2f14cc1325a45eac4ac08bea0445e9f97e0f5291e0f3f13e0c554": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "ab92df0f43edc6969fb93c49a043759352fec6cf5a8ad6975fa196034af238cb": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "2a4d1dbb84afe5cccee0bd5e643e8883a5cc7a3dab9d59c1a8bb385e5427a5c7": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "961c5ff6f712f0c4fb13a54bd558ac3ceb524e11e57a4491078fc3b3bbccab47": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "706b6833dfa717e313e62a4ab257c422a4f9869b297097da5034ab17099a7a84": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "a4dff0c763bd79ddbd6a584e3f1590c91f0cf22663870a4c829fe504b53b79ec": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "026fb7d9d941c68f9b0a87186f427127687002dde75d721ecb52d27e35052b8e": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "0804371782af7ebed781d8236f94bb8207d032ac0811b9727ce8da5720f6e598": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "d22388aa950cc0060c7353b8e2cde48726543d30c7ad8d2294acd97a19426339": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G8"
+   ],
+   "editor_error": null
+  },
+  "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G8"
+   ],
+   "editor_error": null
+  },
+  "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "ff167111513e4e4dd22842bdee58ed892fa7d9074391ee82b20c5e636d920028": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "8cdb21197b9778344cc33b48f0e5ba552c53c8abc25657d5107715cfdcb3c674": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0"
+   ],
+   "editor_error": null
+  },
+  "96dc91546a15ee443de29428b7613d4d3ff556d753ec584bda4dfae25c4c7660": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "a4d25d72cc04510de30a319d108a27b669ac20810f22b50d93625b9ebaea62ac": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "11a93b4d237fed69c7f505187b3e6a5f322a21f11d7a760b8e87633a74f63214": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "b0728e0f1e110ff8fa9b3ce7892cd5163726aa9847ee245b47e614b71b959482": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "d2bceffaa22d0b191aa9c1d16b057426dbccb44f7137457eb2d7a20df9260cb2": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "90ee54f0ab9404018737abb0760f9b61ab2f5bb3aee546bfb5dcede4e75493be": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "0cdbf8f07c20377a6a058530cc058e3213fd367249b7dad92841d5519e5eb0f0"
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "6598a4204ee2571cc59a44ecb56b0d0ac89ff2c0163923000e528e9f9540ef00"
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a6e8f0a10382a980a1fb7538d8887259aa0296b7571d9a7e88c1f1b820f925b0"
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "b0cd5bf62cfa05e791347a93f6666733b381167c935cd25e9b648b0717d5687c"
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "9ee4bd610daf406185a037da791c9c730ba5513a6cd0e29f75c88b691bd539fa"
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "e7205f12e3c2f14cc1325a45eac4ac08bea0445e9f97e0f5291e0f3f13e0c554"
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "mod_graphical_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "73573456f38a95e2cc0741331274e72aab32ddfd92b47ac2a50ecd9793895556"
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "47dff3903076399f13db1ae6238ac3a3e7d6fe0ff6b3951fa182edb6b8f21dcc"
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "25851ff84fb0eae8db23c044839353c8e1f728b7dd8197d90bada9dca7acaab5"
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "0577d6461df4b8d9676405fdc32c77cf5805f3f8f7e34f205ceca68db566558c"
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "ab92df0f43edc6969fb93c49a043759352fec6cf5a8ad6975fa196034af238cb"
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "2a4d1dbb84afe5cccee0bd5e643e8883a5cc7a3dab9d59c1a8bb385e5427a5c7"
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "961c5ff6f712f0c4fb13a54bd558ac3ceb524e11e57a4491078fc3b3bbccab47"
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "706b6833dfa717e313e62a4ab257c422a4f9869b297097da5034ab17099a7a84"
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a4dff0c763bd79ddbd6a584e3f1590c91f0cf22663870a4c829fe504b53b79ec"
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "026fb7d9d941c68f9b0a87186f427127687002dde75d721ecb52d27e35052b8e"
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "0804371782af7ebed781d8236f94bb8207d032ac0811b9727ce8da5720f6e598"
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "d22388aa950cc0060c7353b8e2cde48726543d30c7ad8d2294acd97a19426339"
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a44476b092954edceba8f9930c143bde69b8eb6db1deaa47e3f3fb9c21ee226d"
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "561a0b7cdf3ad4261178f036e85fc0bc608e48c024a24d05fecf28b47c8ca434"
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 48,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "5fd24c5f28240b921e99cb95ac359c85e797092b120224f7d81cc955c2eb3800"
+  },
+  {
+   "group": 49,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "220330595f0e08bf6fd586a1ecff782628f33b1668174b77c9737f700884a2fe"
+  },
+  {
+   "group": 50,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "9e4417b5e2239f19a014eacba806642cc81da48219c1ecac78832c2c79de4b61"
+  },
+  {
+   "group": 51,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "ad06c11900ed69f4ae087bd5ee50d43d00d2fc45df0f4d14112328cc32debbd2"
+  },
+  {
+   "group": 52,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "8b7e61bd886b431da82878556a29519a010bac875cc69234c414a8e3b889996f"
+  },
+  {
+   "group": 53,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "99b6235ef5359af2a5bfcc9a84061155f3a266bbd63ce91849b96df7867ec215"
+  },
+  {
+   "group": 54,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "ff167111513e4e4dd22842bdee58ed892fa7d9074391ee82b20c5e636d920028"
+  },
+  {
+   "group": 55,
+   "modules": [
+    "Base",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "8cdb21197b9778344cc33b48f0e5ba552c53c8abc25657d5107715cfdcb3c674"
+  },
+  {
+   "group": 56,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 57,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 58,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 59,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 60,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 61,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 62,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 63,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 64,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 65,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 66,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 67,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_edge_tool",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 68,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 69,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 70,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 71,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 72,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 73,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 74,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 75,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 76,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 77,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 78,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 79,
+   "modules": [
+    "Base",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_states",
+    "mod_textual_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": false,
+   "exact": false
+  },
+  {
+   "group": 80,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 81,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 82,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 83,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 84,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "96dc91546a15ee443de29428b7613d4d3ff556d753ec584bda4dfae25c4c7660"
+  },
+  {
+   "group": 85,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions",
+    "UnrestrictedNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a4d25d72cc04510de30a319d108a27b669ac20810f22b50d93625b9ebaea62ac"
+  },
+  {
+   "group": 86,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 87,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "11a93b4d237fed69c7f505187b3e6a5f322a21f11d7a760b8e87633a74f63214"
+  },
+  {
+   "group": 88,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 89,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "b0728e0f1e110ff8fa9b3ce7892cd5163726aa9847ee245b47e614b71b959482"
+  },
+  {
+   "group": 90,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "d2bceffaa22d0b191aa9c1d16b057426dbccb44f7137457eb2d7a20df9260cb2"
+  },
+  {
+   "group": 91,
+   "modules": [
+    "Base",
+    "mod_domain_guards",
+    "mod_graphical_states",
+    "mod_graphical_transitions",
+    "mod_guarded_edge_tool",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_guarded_transitions",
+    "mod_textual_states"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Domain",
+    "Graphical",
+    "GraphicalTransitions",
+    "GuardInput",
+    "Guards",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachine",
+    "Textual",
+    "TextualStates",
+    "TextualTransitions"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "90ee54f0ab9404018737abb0760f9b61ab2f5bb3aee546bfb5dcede4e75493be"
+  }
+ ],
+ "seconds": 5.2
+}

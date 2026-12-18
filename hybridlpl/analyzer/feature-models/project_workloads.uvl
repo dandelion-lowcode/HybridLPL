@@ -1,0 +1,13 @@
+features
+    ProjectWorkloads
+        optional
+            GraphicalPeopleTasks
+            TextualPeopleTasks
+            GraphicalEfforts
+            TextualEfforts
+            IdentifierNames
+            QuotedReferences
+
+constraints
+    GraphicalEfforts => GraphicalPeopleTasks
+    QuotedReferences => TextualEfforts

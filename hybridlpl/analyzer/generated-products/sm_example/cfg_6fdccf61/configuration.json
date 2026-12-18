@@ -1,0 +1,20 @@
+{
+  "id": "cfg_6fdccf61",
+  "family_id": "sm_example",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "Domain": true,
+    "Graphical": true,
+    "GraphicalTransitions": true,
+    "GuardInput": false,
+    "Guards": false,
+    "IdentifierNames": true,
+    "Notation": true,
+    "QuotedReferences": false,
+    "StateMachine": true,
+    "Textual": false,
+    "TextualStates": false,
+    "TextualTransitions": false,
+    "UnrestrictedNames": false
+  }
+}

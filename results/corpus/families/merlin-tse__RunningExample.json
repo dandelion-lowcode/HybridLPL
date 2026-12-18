@@ -1,0 +1,2211 @@
+{
+ "key": "merlin-tse/RunningExample",
+ "source": "merlin-tse",
+ "sid": "D4",
+ "label": "RunningExample",
+ "display": "RunningExample",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 7,
+ "classes": 4,
+ "symbolic_seconds": 0.13,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": true,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.04,
+ "clauses": {
+  "total": 1,
+  "by_origin": {
+   "source_and_port": 1
+  },
+  "items": {
+   "source_and_port": [
+    "!StateMachine | TextualCore"
+   ]
+  },
+  "by_cause": {
+   "limit": 1,
+   "port": 0,
+   "source": 0,
+   "none": 0
+  },
+  "items_by_cause": {
+   "limit": [
+    "!StateMachine | TextualCore"
+   ],
+   "port": [],
+   "source": [],
+   "none": []
+  }
+ },
+ "valid_configurations": 160,
+ "evaluated_configurations": 160,
+ "module_sets": 40,
+ "ill_formed": 0,
+ "well_formed": 160,
+ "exact": 0,
+ "exact_outside_reasons": {
+  "schema not realizable: class 'Transition' uses inheritance": 160
+ },
+ "outcomes": {
+  "COMPATIBLE": 112,
+  "UNDETERMINED": 32,
+  "INCOMPATIBLE": 16
+ },
+ "outcomes_module_sets": {
+  "COMPATIBLE": 28,
+  "UNDETERMINED": 8,
+  "INCOMPATIBLE": 4
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "none": 144,
+  "initialization": 16
+ },
+ "addressability_kinds": {},
+ "addressability_kinds_undetermined": {
+  "lexical": 32
+ },
+ "addressability_examples": {
+  "undetermined_lexical": {
+   "representative": [
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "findings": [
+    "site 'Transition_m_c1.ins#1': site 'Transition_m_c1.ins#1' accepts 'ID' but 'Place.name' admits 'STRING'",
+    "site 'Transition_m_c1.ins#2': site 'Transition_m_c1.ins#2' accepts 'ID' but 'Place.name' admits 'STRING'",
+    "site 'Transition_m_c1.outs#3': site 'Transition_m_c1.outs#3' accepts 'ID' but 'Place.name' admits 'STRING'",
+    "site 'Transition_m_c1.outs#4': site 'Transition_m_c1.outs#4' accepts 'ID' but 'Place.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 112,
+  "distinct_compatible": 28,
+  "domain": {
+   "source_configurations": 16,
+   "module_sets": 4,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 2,
+   "modular": 14,
+   "separate": 21,
+   "reduction": 0.3333
+  },
+  "notation": {
+   "modular": 90,
+   "separate": 1168,
+   "reduction": 0.9229
+  },
+  "total": {
+   "modular_units": 105,
+   "overhead": 45,
+   "overhead_breakdown": {
+    "VO1": 12,
+    "VO2": 1,
+    "VO3": 22,
+    "VO4": 0,
+    "VO5": 6,
+    "VO6": 4
+   },
+   "modular_intentions": 8,
+   "modular": 158,
+   "separate_units": 1480,
+   "separate_intentions": 196,
+   "separate": 1676,
+   "reduction": 0.9057
+  },
+  "all_valid": {
+   "modular": 158,
+   "separate": 9280
+  },
+  "shared": {
+   "units_shared": 105,
+   "units_authored": 105,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 28,
+   "generated": 28,
+   "within_runtime_limits": 4,
+   "runtime_limit_examples": [
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'",
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ]
+  },
+  "relevant_modules": [
+   "Base",
+   "cre_Base_only",
+   "cre_m_Simple",
+   "gra_Base",
+   "gra_m_Object",
+   "gra_m_Simple",
+   "gra_m_StateMachine",
+   "gra_m_c1",
+   "ids_Base",
+   "int_m_Object",
+   "int_m_StateMachine",
+   "int_m_c1",
+   "m_Object",
+   "m_Simple",
+   "m_StateMachine",
+   "m_c1",
+   "quo_m_StateMachine",
+   "quo_m_c1",
+   "txt_Base",
+   "txt_m_Object",
+   "txt_m_Simple",
+   "txt_m_StateMachine",
+   "txt_m_c1"
+  ],
+  "categories_modular": {
+   "AS1": 4,
+   "AS2": 2,
+   "AS3": 7,
+   "AS4": 2,
+   "GR1": 4,
+   "GR2": 4,
+   "GR3": 2,
+   "GR4": 17,
+   "GR5": 3,
+   "TX1": 7,
+   "TX2": 3,
+   "TX3": 4,
+   "TX4": 0,
+   "TX5": 28,
+   "TX6": 7,
+   "IN1": 7,
+   "IN2": 4,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 98,
+   "AS2": 42,
+   "AS3": 126,
+   "AS4": 46,
+   "GR1": 40,
+   "GR2": 32,
+   "GR3": 24,
+   "GR4": 168,
+   "GR5": 24,
+   "TX1": 120,
+   "TX2": 48,
+   "TX3": 48,
+   "TX4": 0,
+   "TX5": 444,
+   "TX6": 52,
+   "IN1": 120,
+   "IN2": 48,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "7dcd8173a1a9ed951f5862030b8fce4790a195d9d622fd57a468cf84d148a516": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "2fcf3a475f1cecc0537bc591220f32b40444d74ea3972a756fb4d2f02703df3b": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "7d86c60393ba3d6581a61153c4124601b1c86020f5e661a79d732b6f531f5302": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "b28cec1937f9559d5d41feb8e1f2fb7469b6edbcfa7dd0fe2526a4dfc75a9b29": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "1dd5c54219357efaf5be2a347527fd97d9a273a39d08ddeef543197026e6e2e5": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "4580d84d85534dc8d55290674ec3142ab06f8e889a503c0e78e5b423c6da4d4f": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "62734bae776c3730ed0dd4ab698fe94dd3797fc3d6abfe371c1c6548d8f896a7": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "4e3d715b7d46ad24b92ac609404352702a831e1db7cb562ebe62179898f5a1a5": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "0f4535c576f1e134dcb6daa3e53d826acf1ddb2b5f58f114f793d461977589e8": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "10a4c98bf7470ea005a5459577bff26ac62b3a8f4a672ff5fc44235990cca8c7": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G6",
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "4ab33aadd7d88d0f189dc6b517c4b723daa504cef99a5e145f0a8748dddd3dd6": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G6",
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "f15ec3f4a86934473eb8dc6def04c28cb35178e15eab7038b3f3152ebd50c290": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "b47dc26dec0d81aec63b0c7cf9f4013cd3052c72150fcb8ec4216e1055344e57": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G6",
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "e56a7897905df710354cd8cc3b1eafce52f3ddb1be30c8259a1313bc945f108c": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Place'",
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G6",
+    "G7"
+   ],
+   "editor_error": null
+  },
+  "e5d194de88ae414a79c46bdd3d983eff06b9350b75312a60be198bcfe0d076aa": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "912ade201f216242160caa085a962d4f5559d5b8d472b737ca44acac8d459e08": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "f87a4126a888237d6a14e44c1d29b089bf835536fa856dfecda10dbee4f30c62": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G8",
+    "G9",
+    "G10"
+   ],
+   "editor_error": null
+  },
+  "104a004456ebc028d9b185474b9f549367ce062d4dc3884d9f6076c1f4b5114d": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G11",
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "8a5d1089fc885c14c02ba6823e19860a7ab0cebafdfa8eb08c3642f7cd78c95d": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G11",
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "97e08d25d345a9060d8c9f076942dc12f70139400b992b3c73c4461599b7d2a2": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G8",
+    "G9",
+    "G10"
+   ],
+   "editor_error": null
+  },
+  "22cbf45a7d36448a30856c0b19a37316728d23c36a70eccfdf3cc20dc19176b1": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G11",
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "a3ad5209f4cbe16aa8877e779740c2fe2e47f60a8fb3970518fea6e5254dd9dd": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'",
+    "2 reference sites for 'Transition.ins'",
+    "2 reference sites for 'Transition.outs'"
+   ],
+   "grammars": [
+    "G11",
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "4ade6d38302973d39172fe2c1fc5085a173e1a51d6a1a9558cfde2a4e299f82f": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G14",
+    "G15",
+    "G16"
+   ],
+   "editor_error": null
+  },
+  "e132fa2db2cfaee183c1b87cbea2eeb577639f44320457d160028667b05b2043": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "958b7369f27e3285f5efcf0217d65fad06af2c63bbe64e61069997f469475474": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "a4c679fc8d9901022168672911d5f26d4251dfa4cff66df1654caea119ed8d45": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G14",
+    "G15",
+    "G16"
+   ],
+   "editor_error": null
+  },
+  "509886234d0bf2cbd1d13f2f1238319391bf7be679cdf56c099dc74cf8000932": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "91698b974686d4e73851f5dc64b0eb6f2a3ead6d6d17228d947a450877b5eb7b": {
+   "intentions": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Transition'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "7dcd8173a1a9ed951f5862030b8fce4790a195d9d622fd57a468cf84d148a516"
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "2fcf3a475f1cecc0537bc591220f32b40444d74ea3972a756fb4d2f02703df3b"
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "7d86c60393ba3d6581a61153c4124601b1c86020f5e661a79d732b6f531f5302"
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "b28cec1937f9559d5d41feb8e1f2fb7469b6edbcfa7dd0fe2526a4dfc75a9b29"
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "1dd5c54219357efaf5be2a347527fd97d9a273a39d08ddeef543197026e6e2e5"
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "4580d84d85534dc8d55290674ec3142ab06f8e889a503c0e78e5b423c6da4d4f"
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "62734bae776c3730ed0dd4ab698fe94dd3797fc3d6abfe371c1c6548d8f896a7"
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_c1",
+    "m_Simple",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "4e3d715b7d46ad24b92ac609404352702a831e1db7cb562ebe62179898f5a1a5"
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "Tokens"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "Tokens"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "0f4535c576f1e134dcb6daa3e53d826acf1ddb2b5f58f114f793d461977589e8"
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "10a4c98bf7470ea005a5459577bff26ac62b3a8f4a672ff5fc44235990cca8c7"
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "4ab33aadd7d88d0f189dc6b517c4b723daa504cef99a5e145f0a8748dddd3dd6"
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "f15ec3f4a86934473eb8dc6def04c28cb35178e15eab7038b3f3152ebd50c290"
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "b47dc26dec0d81aec63b0c7cf9f4013cd3052c72150fcb8ec4216e1055344e57"
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "cre_m_Simple",
+    "gra_Base",
+    "gra_m_Simple",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_StateMachine",
+    "m_Simple",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Simple",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "PetriNets",
+    "QuotedReferences",
+    "Simple",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "e56a7897905df710354cd8cc3b1eafce52f3ddb1be30c8259a1313bc945f108c"
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "e5d194de88ae414a79c46bdd3d983eff06b9350b75312a60be198bcfe0d076aa"
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "912ade201f216242160caa085a962d4f5559d5b8d472b737ca44acac8d459e08"
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "Object",
+    "PetriNets",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "f87a4126a888237d6a14e44c1d29b089bf835536fa856dfecda10dbee4f30c62"
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "104a004456ebc028d9b185474b9f549367ce062d4dc3884d9f6076c1f4b5114d"
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "8a5d1089fc885c14c02ba6823e19860a7ab0cebafdfa8eb08c3642f7cd78c95d"
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "97e08d25d345a9060d8c9f076942dc12f70139400b992b3c73c4461599b7d2a2"
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "22cbf45a7d36448a30856c0b19a37316728d23c36a70eccfdf3cc20dc19176b1"
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_c1",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_c1",
+    "m_Object",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_c1"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "a3ad5209f4cbe16aa8877e779740c2fe2e47f60a8fb3970518fea6e5254dd9dd"
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "Tokens"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "Tokens"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "4ade6d38302973d39172fe2c1fc5085a173e1a51d6a1a9558cfde2a4e299f82f"
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "e132fa2db2cfaee183c1b87cbea2eeb577639f44320457d160028667b05b2043"
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "958b7369f27e3285f5efcf0217d65fad06af2c63bbe64e61069997f469475474"
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "a4c679fc8d9901022168672911d5f26d4251dfa4cff66df1654caea119ed8d45"
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "509886234d0bf2cbd1d13f2f1238319391bf7be679cdf56c099dc74cf8000932"
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "gra_Base",
+    "gra_m_Object",
+    "gra_m_StateMachine",
+    "ids_Base",
+    "int_m_Object",
+    "int_m_StateMachine",
+    "m_Object",
+    "m_StateMachine",
+    "quo_m_StateMachine",
+    "txt_Base",
+    "txt_m_Object",
+    "txt_m_StateMachine"
+   ],
+   "configurations": 4,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "Object",
+    "PetriNets",
+    "QuotedReferences",
+    "StateMachine",
+    "Structure",
+    "TextualCore",
+    "Tokens"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "91698b974686d4e73851f5dc64b0eb6f2a3ead6d6d17228d947a450877b5eb7b"
+  }
+ ],
+ "seconds": 3.3
+}

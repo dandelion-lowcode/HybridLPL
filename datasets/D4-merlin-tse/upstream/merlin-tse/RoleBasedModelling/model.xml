@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<featureModel>
+    <properties/>
+    <struct>
+        <and abstract="true" mandatory="true" name="RMLFeatureModel">
+            <and abstract="true" mandatory="true" name="RoleTypes">
+                <or abstract="true" name="RoleStructure">
+                    <feature name="RoleProperties"/>
+                    <feature name="RoleBehavior"/>
+                    <feature name="RoleInheritance"/>
+                </or>
+                <and abstract="true" mandatory="true" name="Playable">
+                    <and abstract="true" mandatory="true" name="Players">
+                        <feature mandatory="true" name="Objects"/>
+                        <feature name="Roles"/>
+                        <feature name="Compartments"/>
+                    </and>
+                    <feature name="RoleDependentPlayerFeatures"/>
+                    <feature name="DifferentRolesSimultaneously"/>
+                    <feature name="SameRoleTypeSeveralTimes"/>
+                    <feature name="ByUnrelatedPlayers"/>
+                    <and name="Dynamically">
+                        <feature name="TransferableBetweenPlayers"/>
+                        <feature name="RoleDependentPlayerState"/>
+                        <feature name="RestrictAccess"/>
+                    </and>
+                </and>
+                <or abstract="true" name="Dependent">
+                    <feature name="OnCompartments"/>
+                    <feature name="OnRelationships"/>
+                </or>
+                <or abstract="true" name="RoleConstraints">
+                    <feature name="RoleImplication"/>
+                    <feature name="RoleProhibition"/>
+                    <feature name="RoleEquivalence"/>
+                    <feature name="GroupConstraints"/>
+                </or>
+                <alt abstract="true" mandatory="true" name="RoleIdentity">
+                    <feature name="SharedIdentity"/>
+                    <feature name="OwnedRoleIdentity"/>
+                </alt>
+            </and>
+            <and name="Relationships">
+                <or abstract="true" name="RelationshipConstraints">
+                    <feature name="RelationshipCardinality"/>
+                    <feature name="IntraRelationshipConstraints"/>
+                    <feature name="InterRelationshipConstraints"/>
+                </or>
+            </and>
+            <and name="CompartmentTypes">
+                <or abstract="true" name="CompartmentStructure">
+                    <feature name="CompartmentProperties"/>
+                    <feature name="CompartmentBehavior"/>
+                    <feature name="CompartmentInheritance"/>
+                </or>
+                <and abstract="true" mandatory="true" name="Participants">
+                    <feature mandatory="true" name="ContainsRoles"/>
+                    <feature name="ContainsCompartments"/>
+                    <feature name="CanBelongToManyCompartments"/>
+                    <feature name="PlayableByDefiningCompartment"/>
+                </and>
+                <alt abstract="true" mandatory="true" name="CompartmentIdentity">
+                    <feature name="CompositeIdentity"/>
+                    <feature name="OwnCompartmentIdentity"/>
+                </alt>
+            </and>
+        </and>
+    </struct>
+    <constraints>
+        <rule>
+            <imp>
+                <var>Compartments</var>
+                <var>CompartmentTypes</var>
+            </imp>
+        </rule>
+        <rule>
+            <eq>
+                <var>OnRelationships</var>
+                <var>Relationships</var>
+            </eq>
+        </rule>
+        <rule>
+            <eq>
+                <var>OnCompartments</var>
+                <var>CompartmentTypes</var>
+            </eq>
+        </rule>
+        <rule>
+            <imp>
+                <var>RoleImplication</var>
+                <var>RoleEquivalence</var>
+            </imp>
+        </rule>
+        <rule>
+            <eq>
+                <var>RoleBehavior</var>
+                <var>RoleProperties</var>
+            </eq>
+        </rule>
+        <rule>
+            <eq>
+                <var>CompartmentBehavior</var>
+                <var>CompartmentProperties</var>
+            </eq>
+        </rule>
+    </constraints>
+    <calculations Auto="true" Constraints="true" Features="true" Redundant="true" Tautology="true"/>
+    <comments/>
+    <featureOrder userDefined="false"/>
+</featureModel>

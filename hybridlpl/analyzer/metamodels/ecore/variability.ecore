@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ecore:EPackage xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="variability" nsURI="https://hlpl.org/ecore/variability/1.0" nsPrefix="var" xmi:version="2.0">
+  <eClassifiers xsi:type="ecore:EEnum" name="GroupKind">
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="MANDATORY"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="OPTIONAL" value="1"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="ALTERNATIVE" value="2"/>
+    <eLiterals xsi:type="ecore:EEnumLiteral" name="OR" value="3"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Feature">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="isRoot" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureGroup">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="kind" eType="#//GroupKind" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="parent" eType="#//Feature" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="children" eType="#//Feature" lowerBound="1" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="BooleanExpression" abstract="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="Constant">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="value" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="FeatureRef">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="feature" eType="#//Feature" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="Not">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="operand" eType="#//BooleanExpression" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="And">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="operands" eType="#//BooleanExpression" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="Or">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="operands" eType="#//BooleanExpression" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="Implies">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="left" eType="#//BooleanExpression" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="right" eType="#//BooleanExpression" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" eSuperTypes="#//BooleanExpression" name="Iff">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="left" eType="#//BooleanExpression" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="right" eType="#//BooleanExpression" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ExpressionPool">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="expressions" eType="#//BooleanExpression" upperBound="-1" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureModel">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="uvlPath" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="features" eType="#//Feature" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="groups" eType="#//FeatureGroup" upperBound="-1" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="constraints" eType="#//BooleanExpression" upperBound="-1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureSelection">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="feature" eType="#//Feature" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="selected" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EBoolean" lowerBound="1"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FeatureConfiguration">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="id" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="featureModel" eType="#//FeatureModel" lowerBound="1"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="selections" eType="#//FeatureSelection" upperBound="-1" containment="true"/>
+  </eClassifiers>
+</ecore:EPackage>

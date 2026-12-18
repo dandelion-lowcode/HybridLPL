@@ -1,0 +1,8 @@
+Module Final {
+	extends.optional States
+	metamodel 'modules/Memory/States/Final/Final.ecore'
+	rules 'modules/Memory/States/Final/Final.henshin' {
+		accept_final extends Automata.accept,
+		reject_final extends Automata.reject
+	}
+}

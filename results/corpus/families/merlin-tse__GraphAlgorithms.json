@@ -1,0 +1,10773 @@
+{
+ "key": "merlin-tse/GraphAlgorithms",
+ "source": "merlin-tse",
+ "sid": "D4",
+ "label": "GraphAlgorithms",
+ "display": "GraphAlgorithms",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 14,
+ "classes": 4,
+ "symbolic_seconds": 0.23,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": true,
+  "COMPATIBLE": false
+ },
+ "export_seconds": 0.29,
+ "clauses": {
+  "total": 4,
+  "by_origin": {
+   "port_only": 1,
+   "source_only": 3
+  },
+  "items": {
+   "port_only": [
+    "TextualCore"
+   ],
+   "source_only": [
+    "!Weights",
+    "Identified",
+    "Hierarchy"
+   ]
+  },
+  "by_cause": {
+   "limit": 4,
+   "port": 0,
+   "source": 0,
+   "none": 0
+  },
+  "items_by_cause": {
+   "limit": [
+    "TextualCore",
+    "!Weights",
+    "Identified",
+    "Hierarchy"
+   ],
+   "port": [],
+   "source": [],
+   "none": []
+  }
+ },
+ "valid_configurations": 1920,
+ "evaluated_configurations": 1920,
+ "module_sets": 240,
+ "ill_formed": 0,
+ "well_formed": 1920,
+ "exact": 960,
+ "exact_outside_reasons": {
+  "schema not realizable: class 'CompositeNode' uses inheritance": 960
+ },
+ "outcomes": {
+  "INCOMPATIBLE": 1728,
+  "UNDETERMINED": 192
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 208,
+  "UNDETERMINED": 32
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage+initialization": 192,
+  "addressability": 576,
+  "initialization+addressability": 576,
+  "initialization": 384,
+  "none": 192
+ },
+ "addressability_kinds": {
+  "unbound": 768,
+  "ambiguity": 384
+ },
+ "addressability_kinds_undetermined": {
+  "ambiguity": 384
+ },
+ "addressability_examples": {
+  "unbound": {
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c3"
+   ],
+   "findings": [
+    "site 'Edge_m_c3.ends#1': no ScopeBinding for active site 'Edge_m_c3.ends#1'",
+    "site 'Edge_m_c3.ends#2': no ScopeBinding for active site 'Edge_m_c3.ends#2'"
+   ]
+  },
+  "ambiguity": {
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "findings": [
+    "site 'Edge_m_c3.ends#1': missing global uniqueness on 'Node.name'; site 'Edge_m_c3.ends#1' accepts 'ID' but 'Node.name' admits 'STRING'",
+    "site 'Edge_m_c3.ends#2': missing global uniqueness on 'Node.name'; site 'Edge_m_c3.ends#2' accepts 'ID' but 'Node.name' admits 'STRING'"
+   ]
+  },
+  "undetermined_ambiguity": {
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "findings": [
+    "site 'Edge_m_c3.ends#1': missing global uniqueness on 'Node.name'; site 'Edge_m_c3.ends#1' accepts 'ID' but 'Node.name' admits 'STRING'",
+    "site 'Edge_m_c3.ends#2': missing global uniqueness on 'Node.name'; site 'Edge_m_c3.ends#2' accepts 'ID' but 'Node.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 0,
+  "distinct_compatible": 0,
+  "domain": {
+   "source_configurations": 192,
+   "module_sets": 32,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 16,
+   "modular": 15,
+   "separate": 136,
+   "reduction": 0.8897
+  },
+  "notation": {
+   "modular": 0,
+   "separate": 0,
+   "reduction": null
+  },
+  "total": {
+   "modular_units": 0,
+   "overhead": 85,
+   "overhead_breakdown": {
+    "VO1": 19,
+    "VO2": 1,
+    "VO3": 49,
+    "VO4": 0,
+    "VO5": 10,
+    "VO6": 6
+   },
+   "modular_intentions": 11,
+   "modular": 96,
+   "separate_units": 0,
+   "separate_intentions": 0,
+   "separate": 0,
+   "reduction": null
+  },
+  "all_valid": {
+   "modular": 265,
+   "separate": 110880
+  },
+  "shared": {
+   "units_shared": 0,
+   "units_authored": 169,
+   "share": 0.0
+  },
+  "editors": {
+   "products": 0,
+   "generated": 0,
+   "within_runtime_limits": 0,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [],
+  "categories_modular": {
+   "AS1": 0,
+   "AS2": 0,
+   "AS3": 0,
+   "AS4": 0,
+   "GR1": 0,
+   "GR2": 0,
+   "GR3": 0,
+   "GR4": 0,
+   "GR5": 0,
+   "TX1": 0,
+   "TX2": 0,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 0,
+   "TX6": 0,
+   "IN1": 0,
+   "IN2": 0,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 0,
+   "AS2": 0,
+   "AS3": 0,
+   "AS4": 0,
+   "GR1": 0,
+   "GR2": 0,
+   "GR3": 0,
+   "GR4": 0,
+   "GR5": 0,
+   "TX1": 0,
+   "TX2": 0,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 0,
+   "TX6": 0,
+   "IN1": 0,
+   "IN2": 0,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {},
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_c3",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 48,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 49,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 50,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 51,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 52,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 53,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 54,
+   "modules": [
+    "Base",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 55,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 56,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 57,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 58,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 59,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_c4",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 60,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 61,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 62,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 63,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 64,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 65,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "group": 66,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 67,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 68,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 69,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 70,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 71,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 72,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 73,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 74,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 75,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 76,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 77,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 78,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 79,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 80,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 81,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 82,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 83,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 84,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 85,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 86,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 87,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 88,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 89,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c3",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c3",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c3",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c3",
+    "quo_m_c3",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c3",
+    "txt_m_Weights",
+    "txt_m_c3"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 90,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 91,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 92,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 93,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 94,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 95,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "group": 96,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 97,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 98,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 99,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 100,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 101,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 102,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 103,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 104,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 105,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 106,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 107,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 108,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 109,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 110,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 111,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 112,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 113,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 114,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 115,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 116,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 117,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 118,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 119,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c4",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c4",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c4",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c4",
+    "quo_m_c4",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c4",
+    "txt_m_Weights",
+    "txt_m_c4"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Undirected",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 120,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 121,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 122,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 123,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 124,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 125,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 126,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 127,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 128,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 129,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 130,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 131,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 132,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 133,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 134,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 135,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 136,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 137,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 138,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 139,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 140,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 141,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 142,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 143,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 144,
+   "modules": [
+    "Base",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 145,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 146,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 147,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 148,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 149,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_c1",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 150,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 151,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 152,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 153,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 154,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "gra_Base",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 155,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 156,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 157,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 158,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 159,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 160,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 161,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 162,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 163,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 164,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 165,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 166,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 167,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 168,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 169,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 170,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 171,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "group": 172,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 173,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 174,
+   "modules": [
+    "Base",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 175,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 176,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 177,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 178,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 179,
+   "modules": [
+    "Base",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_c2",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_Base_top",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 180,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 181,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 182,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 183,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 184,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 185,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "group": 186,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 187,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 188,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 189,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 190,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 191,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 192,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 193,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 194,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 195,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 196,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 197,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 198,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 199,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 200,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 201,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 202,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 203,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 204,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 205,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 206,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 207,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 208,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 209,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c1",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c1",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c1",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c1",
+    "quo_m_c1",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c1",
+    "txt_m_Weights",
+    "txt_m_c1"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 210,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 211,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 212,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 213,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 214,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_only",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 215,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "group": 216,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 217,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 218,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 219,
+   "modules": [
+    "Base",
+    "cre_Base_only",
+    "cre_m_Hierarchy_only",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 12,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit",
+    "source"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 220,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 221,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 222,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 223,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 224,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 225,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 226,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 227,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 228,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 229,
+   "modules": [
+    "Base",
+    "cre_Base_only2",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 230,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 231,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    0,
+    1
+   ]
+  },
+  {
+   "group": 232,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 233,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 234,
+   "modules": [
+    "Base",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 235,
+   "modules": [
+    "Base",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 236,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 237,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 238,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 239,
+   "modules": [
+    "Base",
+    "cre_m_Hierarchy_m_Identified",
+    "cre_m_Identified",
+    "cre_m_Weights",
+    "gra_Base",
+    "gra_m_Hierarchy",
+    "gra_m_Hierarchy_m_c2",
+    "gra_m_Identified",
+    "gra_m_Weights",
+    "gra_m_c2",
+    "ids_m_Identified",
+    "int_m_Hierarchy",
+    "int_m_c2",
+    "m_Hierarchy",
+    "m_Identified",
+    "m_Weights",
+    "m_c2",
+    "quo_m_c2",
+    "txt_Base",
+    "txt_m_Hierarchy",
+    "txt_m_Hierarchy_m_Identified",
+    "txt_m_Identified",
+    "txt_m_Identified_m_c2",
+    "txt_m_Weights",
+    "txt_m_c2"
+   ],
+   "configurations": 6,
+   "representative": [
+    "Directed",
+    "Direction",
+    "Edges",
+    "GraphAlgorithms",
+    "GraphicalCore",
+    "Hierarchy",
+    "Hyperedges",
+    "Identified",
+    "IdentifierNames",
+    "Nodes",
+    "None",
+    "Notation",
+    "QuotedReferences",
+    "Search",
+    "TextualCore",
+    "Weights"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  }
+ ],
+ "seconds": 9.6
+}

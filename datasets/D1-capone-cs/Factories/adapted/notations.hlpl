@@ -1,0 +1,235 @@
+// Capone-CS Factories: hand-adapted notations (corpus phase 2, DATASET D11); provenance and every
+// deviation in ADAPTED.md. Graphical: the published Capone-CS Sirius diagrams (Factories.odesign and one
+// .odesign per module). Textual: ours (no public textual notation exists), keyword-led blocks in the style
+// of the PetriNets adaptation (NaoMod Petri-Nets).
+
+// ---- design intentions that always apply (I1 coverage, I3 initialization) ----
+represent Machine
+represent Conveyor
+represent Part
+initialize Machine by at least one operation
+initialize Conveyor by at least one operation
+initialize Part by at least one operation
+
+// ---- graphical (Factories.odesign, FactoriesDiagram on Factory) ----
+// Containers ConveyorContainer and MachineContainer (header label 'Conveyor: '+name / 'Machine: '+name,
+// machine icon, parts compartment), PartContainerConveyor / PartContainerMachine (label name); tools
+// ConveyorCreation, MachineCreation, PartCreation (name := 'newPart'+count).
+module gra_Base {
+  node ConveyorContainer for Conveyor in Factory.elements {
+    shape rectangle
+    label .name
+    endpoint
+  }
+  create ConveyorContainer
+  delete ConveyorContainer
+  node MachineContainer for Machine in Factory.elements {
+    shape rectangle
+    label .name
+    endpoint
+  }
+  create MachineContainer
+  delete MachineContainer
+  node PartContainer for Part in FElement.parts {
+    shape rounded
+    label .name
+  }
+  create PartContainer { .name = "newPart" }
+  delete PartContainer
+}
+
+// SimpleLinks.odesign: relation-based edges MachineInputs (inps) and MachineOutputs (outs) from
+// MachineContainer to ConveyorContainer; tools MachineInputCreation, MachineOutputCreation.
+module gra_SimpleLink {
+  refedge MachineInputs for Machine.inps {
+    MachineContainer -> ConveyorContainer
+  }
+  connect MachineInputs
+  disconnect MachineInputs
+  refedge MachineOutputs for Machine.outs {
+    MachineContainer -> ConveyorContainer
+  }
+  connect MachineOutputs
+  disconnect MachineOutputs
+}
+
+// RichLinks.odesign: element-based edge RichLink for Link (source eContainer(), target Link.to, label the
+// containing feature's name); tools CreateInputRichLink (Link in inps), CreateOutputRichLink (Link in
+// outps). The DSL's element-based edges take both ends from references of the edge class, so each Link is
+// an anchor node in its Machine (one mapping per containment) whose reference Link.to is drawn as an edge
+// to the Conveyor.
+module gra_RichLinks {
+  node LinkIn for Link in Machine.inps {
+    shape anchor
+    endpoint
+  }
+  create LinkIn
+  delete LinkIn
+  node LinkOut for Link in Machine.outps {
+    shape anchor
+    endpoint
+  }
+  create LinkOut
+  delete LinkOut
+  refedge LinkIn_to for Link.to {
+    LinkIn -> ConveyorContainer
+  }
+  connect LinkIn_to
+  disconnect LinkIn_to
+  refedge LinkOut_to for Link.to {
+    LinkOut -> ConveyorContainer
+  }
+  connect LinkOut_to
+  disconnect LinkOut_to
+}
+
+// LinkSpill.odesign: node LossProbNode for Link (dot, label lossProb+'%') between the machine and the
+// conveyor (edges RichLink and RichLinkToConveyor).
+module gra_LinkSpill {
+  node LossProbNodeIn for Link in Machine.inps {
+    shape ellipse
+    label .lossProb
+  }
+  node LossProbNodeOut for Link in Machine.outps {
+    shape ellipse
+    label .lossProb
+  }
+}
+
+// Time.odesign: sub-containers ConveyorDelay and MachineDelay ('delay: '+delay+'s'); Part label
+// '(t='+timeStamp+')'.
+module gra_Time {
+  node ConveyorDelay for Conveyor in Factory.elements {
+    shape rectangle
+    label .delay
+  }
+  node MachineDelay for Machine in Factory.elements {
+    shape rectangle
+    label .delay
+  }
+  node PartTimeStamp for Part in FElement.parts {
+    shape rounded
+    label .timeStamp
+  }
+}
+
+// Capacities.odesign: bordered node ConveyorCapacity ('max='+capacity).
+module gra_Capacities {
+  node ConveyorCapacity for Conveyor in Factory.elements {
+    shape rectangle
+    label .capacity
+  }
+}
+
+// MachineBreak.odesign / ConveyorBreak.odesign: decoration (icon) on the container when broken.
+module gra_MachineBreak {
+  node MachineContainerDecorator for Machine in Factory.elements {
+    shape rectangle
+    label .broken
+  }
+}
+
+module gra_ConveyorBreak {
+  node ConveyorContainerDecorator for Conveyor in Factory.elements {
+    shape rectangle
+    label .broken
+  }
+}
+
+// ---- textual (ours) ----
+// Factory header; Conveyor and Part blocks. Machines, Conveyors, and Parts are attached to
+// Factory.elements / FElement.parts (inferred).
+module txt_Base {
+  grammar "txt_Base.langium"
+}
+
+// Machine with 'From' ... 'and' ... / 'To' ... lists of input and output conveyors (references).
+module txt_SimpleLink {
+  grammar "txt_SimpleLink.langium"
+}
+
+// Machine without link lists; each rich link is a 'From' (Machine.inps) or 'To' (Machine.outps) block.
+module txt_RichLinks {
+  grammar "txt_RichLinks.langium"
+  attach Link_From to Machine.inps
+  attach Link_To to Machine.outps
+}
+
+// Features of optional modules: extension rules (corpus rule T2).
+module txt_LinkSpill {
+  grammar "txt_LinkSpill.langium"
+  attach Link_From_LinkSpill to Machine.inps
+  attach Link_To_LinkSpill to Machine.outps
+}
+
+module txt_Time {
+  grammar "txt_Time.langium"
+}
+
+module txt_Capacities {
+  grammar "txt_Capacities.langium"
+}
+
+module txt_MachineBreak {
+  grammar "txt_MachineBreak.langium"
+}
+
+module txt_ConveyorBreak {
+  grammar "txt_ConveyorBreak.langium"
+}
+
+// ---- lexical notation modules (L1, L2) ----
+module ids_Base {
+  lexical FElement.name is ID
+  lexical Part.name is ID
+}
+
+module quo_SimpleLink {
+  replace terminal Machine_SimpleLink.inps with STRING
+  replace terminal Machine_SimpleLink.outs with STRING
+}
+
+module quo_RichLinks {
+  replace terminal Link_From.to with STRING
+  replace terminal Link_To.to with STRING
+}
+
+module quo_LinkSpill {
+  replace terminal Link_From_LinkSpill.to with STRING
+  replace terminal Link_To_LinkSpill.to with STRING
+}
+
+// ---- design intentions of domain modules (I1, I2, I3) ----
+module int_RichLinks {
+  represent Link
+  address Link.to at every site
+  initialize Link by at least one operation
+}
+
+module int_SimpleLink {
+  address Machine.inps at every site
+  address Machine.outs at every site
+}
+
+activate gra_Base when GraphicalCore
+activate gra_SimpleLink when GraphicalCore & SimpleLink
+activate gra_RichLinks when GraphicalCore & RichLinks
+activate gra_LinkSpill when GraphicalCore & LinkSpill
+activate gra_Time when GraphicalCore & Time
+activate gra_Capacities when GraphicalCore & Capacities
+activate gra_MachineBreak when GraphicalCore & MachineBreak
+activate gra_ConveyorBreak when GraphicalCore & ConveyorBreak
+activate txt_Base when TextualCore
+activate txt_SimpleLink when TextualCore & SimpleLink
+activate txt_RichLinks when TextualCore & RichLinks
+activate txt_LinkSpill when TextualCore & LinkSpill
+activate txt_Time when TextualCore & Time
+activate txt_Capacities when TextualCore & Capacities
+activate txt_MachineBreak when TextualCore & MachineBreak
+activate txt_ConveyorBreak when TextualCore & ConveyorBreak
+activate ids_Base when IdentifierNames
+activate quo_SimpleLink when QuotedReferences & SimpleLink
+activate quo_RichLinks when QuotedReferences & RichLinks
+activate quo_LinkSpill when QuotedReferences & LinkSpill
+activate int_RichLinks when RichLinks
+activate int_SimpleLink when SimpleLink

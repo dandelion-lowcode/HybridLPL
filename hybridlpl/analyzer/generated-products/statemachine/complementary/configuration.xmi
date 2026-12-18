@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<var:FeatureConfiguration xmlns:xmi="http://www.omg.org/XMI" xmlns:var="https://hlpl.org/ecore/variability/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cfg_22e551b9" xmi:version="2.0">
+  <featureModel href="feature_model.xmi#/" xsi:type="var:FeatureModel"/>
+  <selections selected="true">
+    <feature href="feature_model.xmi#//@features.0" xsi:type="var:Feature"/>
+  </selections>
+  <selections>
+    <feature href="feature_model.xmi#//@features.1" xsi:type="var:Feature"/>
+  </selections>
+  <selections selected="true">
+    <feature href="feature_model.xmi#//@features.2" xsi:type="var:Feature"/>
+  </selections>
+  <selections>
+    <feature href="feature_model.xmi#//@features.3" xsi:type="var:Feature"/>
+  </selections>
+  <selections selected="true">
+    <feature href="feature_model.xmi#//@features.4" xsi:type="var:Feature"/>
+  </selections>
+  <selections>
+    <feature href="feature_model.xmi#//@features.5" xsi:type="var:Feature"/>
+  </selections>
+  <selections selected="true">
+    <feature href="feature_model.xmi#//@features.6" xsi:type="var:Feature"/>
+  </selections>
+</var:FeatureConfiguration>

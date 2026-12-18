@@ -1,0 +1,2040 @@
+{
+  "family_id": "guarded_workflows_modular",
+  "uvl_path": "feature-models/guarded_workflows_modular.uvl",
+  "flamapy_count": 48,
+  "independent_count": 48,
+  "compatible_count": 4,
+  "coverage_fail_count": 37,
+  "addressability_only_fail_count": 2,
+  "incompatible_count": 44,
+  "undetermined_count": 0,
+  "unsupported_count": 0,
+  "records": [
+    {
+      "config_id": "cfg_000_428abe",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_001_6c6ab9",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_002_6dde4a",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_003_d0fa46",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_004_8c93d4",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_005_aaf28b",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_006_4e4280",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_007_8ff4ed",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_008_bdd30a",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_009_a66b5c",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No construction mechanism for target Activity.name",
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_010_2f733c",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_011_bd3606",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No construction mechanism for target Activity.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": false,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_012_08b4bb",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_013_f6012c",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_014_e7fe2f",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_015_e4e150",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_016_e2d1cd",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_017_29a148",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_018_470b44",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_019_166fc4",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_020_14a925",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'",
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_021_2baf34",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'",
+        "No construction mechanism for target Activity.name",
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_022_9e002f",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'",
+        "No construction mechanism for target Activity.name",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_023_fec8ec",
+      "config": {
+        "GraphicalActivities": false,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Activity.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Activity'",
+        "No single valid construction operation initializes all required features of 'Activity'",
+        "Required attribute 'Activity.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Activity.name' lacks a representation",
+        "Graphical edge 'guard_edge' lacks selectable endpoint mapping for 'Activity'",
+        "No construction mechanism for target Activity.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_024_82a2b0",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_025_e4c61c",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_026_a57235",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_027_2d4a55",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_028_8dd028",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_029_24840b",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_030_5dde7c",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_031_8b234e",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No display representation for required class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Guard'",
+        "Required reference 'Guard.activity' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.activity' lacks a representation",
+        "Required reference 'Guard.varRef' lacks an initialization mechanism",
+        "Required non-hidden reference 'Guard.varRef' lacks a representation"
+      ],
+      "generation_status": "GENERATED_INVALID_OVERRIDE",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_032_d07b2f",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_033_2ce2f1",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_034_637ee0",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No display representation for required class 'Variable'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "Required non-hidden attribute 'Variable.name' lacks a representation",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_035_81ad97",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": false,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_036_ff807f",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_037_a47654",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'"
+      ],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'"
+      ],
+      "generation_status": "GENERATED_INVALID_OVERRIDE",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_038_f25b2e",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_039_8aae2c",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_040_0784b3",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Entry rule 'Model' not found in textual rules",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Fragment attachment 'att_guards' references missing rule 'Model'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'",
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_041_ec8a68",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": false,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [
+        "Graphical edge 'guard_edge' targets unknown class 'Guard'",
+        "Grammar rule 'Guard' has unknown semantic type 'Guard'",
+        "Grammar rule 'Guard' is unreachable from entry rule 'Model'",
+        "Fragment attachment 'att_guards' references nonexistent containment feature 'Workflow.guards'",
+        "Scope 'scope_guard_act' references unknown source_class 'Guard'",
+        "Scope 'scope_guard_var' references unknown source_class 'Guard'"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_042_2e071c",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_graphical_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [],
+      "reasons": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": false
+    },
+    {
+      "config_id": "cfg_043_6da8f7",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": false,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_044_342388",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_045_5a7823",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": false,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "reasons": [
+        "Site 'Guard.varRef' accepts 'ID' which cannot express ['STRING']"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_046_134759",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": false
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "INCOMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism"
+      ],
+      "addressability_issues": [
+        "No construction mechanism for target Variable.name"
+      ],
+      "reasons": [
+        "No single valid construction operation initializes all required features of 'Variable'",
+        "Required attribute 'Variable.name' has no default and lacks an initialization mechanism",
+        "No construction mechanism for target Variable.name"
+      ],
+      "generation_status": "SKIPPED_INCOMPATIBLE",
+      "build_status": "SKIPPED",
+      "has_graphical": true,
+      "has_textual": true
+    },
+    {
+      "config_id": "cfg_047_7e7ded",
+      "config": {
+        "GraphicalActivities": true,
+        "GraphicalGuards": true,
+        "GuardedWorkflowsModular": true,
+        "Guards": true,
+        "QuotedReferences": true,
+        "TextualGuards": true,
+        "TextualVars": true
+      },
+      "active_modules": [
+        "mod_domain_guards",
+        "mod_graphical_activities",
+        "mod_textual_vars",
+        "mod_graphical_guards",
+        "mod_textual_guards",
+        "mod_quoted_references"
+      ],
+      "outcome": "COMPATIBLE",
+      "structural_issues": [],
+      "coverage_issues": [],
+      "addressability_issues": [],
+      "reasons": [],
+      "generation_status": "GENERATED",
+      "build_status": "BUILT",
+      "has_graphical": true,
+      "has_textual": true
+    }
+  ]
+}

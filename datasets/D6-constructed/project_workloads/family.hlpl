@@ -1,0 +1,63 @@
+family project_workloads
+metamodel "base.ecore"
+features "family.uvl"
+initialize Person
+initialize Task
+initialize Effort
+address Effort.person at every site
+address Effort.task at every site
+
+module mod_graphical_people_tasks {
+  node person_node for Person in Project.people {
+    shape ellipse
+    label .name
+    endpoint
+  }
+  create person_node { .name from input STRING }
+  edit person_node.name from input STRING
+  delete person_node
+  node task_node for Task in Project.tasks {
+    shape rectangle
+    label .name
+    endpoint
+  }
+  create task_node { .name from input STRING }
+  edit task_node.name from input STRING
+  delete task_node
+}
+
+module mod_graphical_efforts {
+  edge effort_edge for Effort in Project.efforts {
+    .task -> .person
+    label .months
+  }
+  create effort_edge {
+    .task -> .person
+    .months from input INT
+  }
+  delete effort_edge
+}
+
+module mod_textual_people_tasks {
+  grammar "mod_textual_people_tasks.langium"
+}
+
+module mod_textual_efforts {
+  grammar "mod_textual_efforts.langium"
+}
+
+module mod_identifier_names {
+  lexical Person.name is ID
+  lexical Task.name is ID
+}
+
+module mod_quoted_references {
+  replace terminal Effort.task with STRING
+  replace terminal Effort.person with STRING
+}
+activate mod_graphical_people_tasks when GraphicalPeopleTasks
+activate mod_graphical_efforts when GraphicalEfforts
+activate mod_textual_people_tasks when TextualPeopleTasks
+activate mod_textual_efforts when TextualEfforts
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences

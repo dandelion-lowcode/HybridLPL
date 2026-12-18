@@ -1,0 +1,8 @@
+Module Hierarchical {
+	extends.optional States
+	metamodel 'modules/Memory/States/Hierarchical/Hierarchical.ecore'
+	rules 'modules/Memory/States/Hierarchical/Hierarchical.henshin' {
+		move_down,
+		hierarchical_move
+	}
+}

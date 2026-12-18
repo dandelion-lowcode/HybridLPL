@@ -1,0 +1,9616 @@
+{
+ "key": "merlin-tse/DDBBSchema",
+ "source": "merlin-tse",
+ "sid": "D4",
+ "label": "DDBBSchema",
+ "display": "DDBBSchema",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 9,
+ "classes": 7,
+ "symbolic_seconds": 0.12,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": false,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.23,
+ "clauses": {
+  "total": 5,
+  "by_origin": {
+   "source_and_port": 2,
+   "source_only": 3
+  },
+  "items": {
+   "source_and_port": [
+    "!Primary | !TextualCore",
+    "OpenSimple | TextualCore"
+   ],
+   "source_only": [
+    "!OpenObject",
+    "!Foreign",
+    "!Content"
+   ]
+  },
+  "by_cause": {
+   "limit": 4,
+   "port": 0,
+   "source": 1,
+   "none": 0
+  },
+  "items_by_cause": {
+   "limit": [
+    "OpenSimple | TextualCore",
+    "!OpenObject",
+    "!Foreign",
+    "!Content"
+   ],
+   "port": [],
+   "source": [
+    "!Primary | !TextualCore"
+   ],
+   "none": []
+  }
+ },
+ "valid_configurations": 240,
+ "evaluated_configurations": 240,
+ "module_sets": 232,
+ "ill_formed": 0,
+ "well_formed": 240,
+ "exact": 240,
+ "exact_outside_reasons": {},
+ "outcomes": {
+  "COMPATIBLE": 20,
+  "INCOMPATIBLE": 220
+ },
+ "outcomes_module_sets": {
+  "COMPATIBLE": 12,
+  "INCOMPATIBLE": 220
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "none": 20,
+  "addressability": 176,
+  "initialization": 44
+ },
+ "addressability_kinds": {
+  "ambiguity": 176
+ },
+ "addressability_kinds_undetermined": {},
+ "addressability_examples": {
+  "ambiguity": {
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "modules": [
+    "Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "findings": [
+    "site 'Table_m_Primary.keyColumns#1': missing global uniqueness on 'Column.name'; site 'Table_m_Primary.keyColumns#1' accepts 'ID' but 'Column.name' admits 'STRING'",
+    "site 'Table_m_Primary.keyColumns#2': missing global uniqueness on 'Column.name'; site 'Table_m_Primary.keyColumns#2' accepts 'ID' but 'Column.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 20,
+  "distinct_compatible": 12,
+  "domain": {
+   "source_configurations": 24,
+   "module_sets": 24,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 24,
+   "modular": 25,
+   "separate": 372,
+   "reduction": 0.9328
+  },
+  "notation": {
+   "modular": 59,
+   "separate": 340,
+   "reduction": 0.8265
+  },
+  "total": {
+   "modular_units": 73,
+   "overhead": 59,
+   "overhead_breakdown": {
+    "VO1": 14,
+    "VO2": 1,
+    "VO3": 30,
+    "VO4": 0,
+    "VO5": 7,
+    "VO6": 7
+   },
+   "modular_intentions": 17,
+   "modular": 149,
+   "separate_units": 468,
+   "separate_intentions": 50,
+   "separate": 518,
+   "reduction": 0.7124
+  },
+  "all_valid": {
+   "modular": 254,
+   "separate": 19884
+  },
+  "shared": {
+   "units_shared": 73,
+   "units_authored": 178,
+   "share": 0.4101
+  },
+  "editors": {
+   "products": 12,
+   "generated": 12,
+   "within_runtime_limits": 4,
+   "runtime_limit_examples": [
+    "2 textual rules construct class 'Column'"
+   ]
+  },
+  "relevant_modules": [
+   "Base",
+   "gra_Base",
+   "gra_m_Closed",
+   "gra_m_OpenSimple",
+   "gra_m_Primary",
+   "ids_Base",
+   "int_m_Primary",
+   "m_Closed",
+   "m_OpenSimple",
+   "m_Primary",
+   "txt_Base",
+   "txt_m_Closed",
+   "txt_m_OpenSimple"
+  ],
+  "categories_modular": {
+   "AS1": 3,
+   "AS2": 5,
+   "AS3": 3,
+   "AS4": 3,
+   "GR1": 4,
+   "GR2": 1,
+   "GR3": 4,
+   "GR4": 9,
+   "GR5": 2,
+   "TX1": 5,
+   "TX2": 7,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 17,
+   "TX6": 5,
+   "IN1": 5,
+   "IN2": 0,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 36,
+   "AS2": 48,
+   "AS3": 26,
+   "AS4": 18,
+   "GR1": 16,
+   "GR2": 2,
+   "GR3": 24,
+   "GR4": 58,
+   "GR5": 16,
+   "TX1": 32,
+   "TX2": 40,
+   "TX3": 0,
+   "TX4": 0,
+   "TX5": 104,
+   "TX6": 16,
+   "IN1": 32,
+   "IN2": 0,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "42e42c36a652fbdd59ea1a91091a615982157f144d1eac1023f5d062f09b0374": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "1c16782b391086ba2d850f007d28ce018c3d846e8ec2b2dc72f1f1fa88cf586c": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "de709fda64d094546f5c1ca5ba075608d5449974cd09c3744fa2fd720df6f504": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G0",
+    "G1",
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "1e22a610bdccca6500b4668c741e4f3c7c2f5f8567692097efb6ebc1372f75a7": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G0",
+    "G1",
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "c12ce23d1968cb0e1756ef7b7314750a8ad13ca60c98da1f493eb4d548bf78c3": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G0",
+    "G1",
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "893c86c9512ec3e735e4932e8b2790698017e9a28141744101e4b347f4a1cd9b": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G0",
+    "G1",
+    "G2"
+   ],
+   "editor_error": null
+  },
+  "9cb3652fbe745b82e8cfcc8991fe419bfd2ac2915d80664317558f5883468a07": {
+   "intentions": 5,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "7252e23ec41d965965524ff45f3435c8d0a0960ee76db7ff39144c707a07ba98": {
+   "intentions": 5,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "77ab14bfbe626d90ccd4f307243d1ac479c5763bc779f1d392faf3bc70ff05fc": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "68accf42bdeae469a752c1dddcaca5f6ed9b0339d15e2a3b3e09a038c808e6e4": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "dd4ece7aaf5ce4c3ce41cf9de851d49558e3e934712cdd166fe88d900b1e980a": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "1cf57b5c2cb73177fdc92780370082e51683d5bea60185f5252c5f046a5fbe94": {
+   "intentions": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "ids_Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'Column'"
+   ],
+   "grammars": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "42e42c36a652fbdd59ea1a91091a615982157f144d1eac1023f5d062f09b0374"
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "1c16782b391086ba2d850f007d28ce018c3d846e8ec2b2dc72f1f1fa88cf586c"
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "de709fda64d094546f5c1ca5ba075608d5449974cd09c3744fa2fd720df6f504"
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "1e22a610bdccca6500b4668c741e4f3c7c2f5f8567692097efb6ebc1372f75a7"
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "c12ce23d1968cb0e1756ef7b7314750a8ad13ca60c98da1f493eb4d548bf78c3"
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 2,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "893c86c9512ec3e735e4932e8b2790698017e9a28141744101e4b347f4a1cd9b"
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "9cb3652fbe745b82e8cfcc8991fe419bfd2ac2915d80664317558f5883468a07"
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "7252e23ec41d965965524ff45f3435c8d0a0960ee76db7ff39144c707a07ba98"
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "m_OpenObject",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2
+   ]
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2
+   ]
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2
+   ]
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 48,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 49,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 50,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 51,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 52,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 53,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 54,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 55,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 56,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 57,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 58,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 59,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 60,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 61,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 62,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 63,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 64,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 65,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3
+   ]
+  },
+  {
+   "group": 66,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 67,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 68,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 69,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 70,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 71,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 72,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 73,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 74,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 75,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "group": 76,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 77,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 78,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 79,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 80,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 81,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 82,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 83,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 84,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 85,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "m_Content",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 86,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 87,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 88,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 89,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 90,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 91,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 92,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 93,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 94,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 95,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 96,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 97,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 98,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 99,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 100,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 101,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 102,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 103,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 104,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 105,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    4
+   ]
+  },
+  {
+   "group": 106,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 107,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 108,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 109,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 110,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 111,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 112,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 113,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 114,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 115,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "group": 116,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 117,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 118,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 119,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 120,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 121,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 122,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 123,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 124,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 125,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 126,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 127,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 128,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 129,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 130,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 131,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 132,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 133,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 134,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 135,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenSimple",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenSimple",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenSimple",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenSimple",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 136,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 137,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 138,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 139,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 140,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 141,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 142,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 143,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 144,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 145,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 146,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 147,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 148,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 149,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 150,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 151,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 152,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 153,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 154,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 155,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_OpenObject",
+    "gra_m_Primary",
+    "ids_Base",
+    "ids_m_OpenObject",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_OpenObject",
+    "int_m_Primary",
+    "m_Content",
+    "m_Foreign",
+    "m_OpenObject",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_OpenObject",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_OpenObject",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "OpenObject",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 156,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "m_Closed"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 157,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "ids_Base",
+    "m_Closed"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 158,
+   "modules": [
+    "Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "77ab14bfbe626d90ccd4f307243d1ac479c5763bc779f1d392faf3bc70ff05fc"
+  },
+  {
+   "group": 159,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "68accf42bdeae469a752c1dddcaca5f6ed9b0339d15e2a3b3e09a038c808e6e4"
+  },
+  {
+   "group": 160,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "dd4ece7aaf5ce4c3ce41cf9de851d49558e3e934712cdd166fe88d900b1e980a"
+  },
+  {
+   "group": 161,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "ids_Base",
+    "m_Closed",
+    "txt_Base",
+    "txt_m_Closed"
+   ],
+   "configurations": 2,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "1cf57b5c2cb73177fdc92780370082e51683d5bea60185f5252c5f046a5fbe94"
+  },
+  {
+   "group": 162,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 163,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1
+   ]
+  },
+  {
+   "group": 164,
+   "modules": [
+    "Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 165,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 166,
+   "modules": [
+    "Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 167,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 168,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 169,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 170,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 171,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Primary",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 172,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 173,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 174,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 175,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 176,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 177,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 178,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 179,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 180,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 181,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Foreign",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3
+   ]
+  },
+  {
+   "group": 182,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 183,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3
+   ]
+  },
+  {
+   "group": 184,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 185,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 186,
+   "modules": [
+    "Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 187,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 188,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 189,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 190,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 191,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3
+   ]
+  },
+  {
+   "group": 192,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    4
+   ]
+  },
+  {
+   "group": 193,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "ids_Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    4
+   ]
+  },
+  {
+   "group": 194,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 195,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 196,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 197,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 198,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 199,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "ids_Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 200,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 201,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "ids_Base",
+    "int_m_Content",
+    "m_Closed",
+    "m_Content",
+    "quo_m_Content",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    4
+   ]
+  },
+  {
+   "group": 202,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    4
+   ]
+  },
+  {
+   "group": 203,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    4
+   ]
+  },
+  {
+   "group": 204,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 205,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 206,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 207,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 208,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 209,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 210,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 211,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    4
+   ]
+  },
+  {
+   "group": 212,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 213,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 214,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 215,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 216,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 217,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 218,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 219,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 220,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 221,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    3,
+    4
+   ]
+  },
+  {
+   "group": 222,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 223,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "limit"
+   ],
+   "falsifies": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 224,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 225,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 226,
+   "modules": [
+    "Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 227,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 228,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 229,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 230,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "group": 231,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Closed",
+    "gra_m_Content",
+    "gra_m_Foreign",
+    "gra_m_Primary",
+    "ids_Base",
+    "int_m_Content",
+    "int_m_Foreign",
+    "int_m_Primary",
+    "m_Closed",
+    "m_Content",
+    "m_Foreign",
+    "m_Primary",
+    "quo_m_Content",
+    "quo_m_Foreign",
+    "quo_m_Primary",
+    "txt_Base",
+    "txt_m_Closed",
+    "txt_m_Content",
+    "txt_m_Foreign",
+    "txt_m_Primary"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Closed",
+    "Content",
+    "DDBBSchema",
+    "Data",
+    "Foreign",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Keys",
+    "Notation",
+    "Primary",
+    "QuotedReferences",
+    "TextualCore",
+    "Types"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "source"
+   ],
+   "falsifies": [
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "seconds": 8.5
+}

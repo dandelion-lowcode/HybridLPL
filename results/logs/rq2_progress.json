@@ -1,0 +1,26 @@
+{
+ "corpus_reference": {
+  "finished": "2026-12-12T14:50:46",
+  "seconds": 714.6
+ },
+ "corpus_tables": {
+  "finished": "2026-12-12T14:51:15",
+  "seconds": 29.5
+ },
+ "audit_semantic_fragment": {
+  "finished": "2026-12-12T14:51:44",
+  "seconds": 29.1
+ },
+ "rq2_effectiveness": {
+  "finished": "2026-12-12T14:52:03",
+  "seconds": 18.9
+ },
+ "rq2_mutations": {
+  "finished": "2026-12-12T14:52:20",
+  "seconds": 16.8
+ },
+ "focused_examples_reference": {
+  "finished": "2026-12-12T14:52:44",
+  "seconds": 23.8
+ }
+}

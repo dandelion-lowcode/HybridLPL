@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="GPL_m_WeightedWithEdges" nsURI="https://gpl.org/m_WeightedWithEdges" nsPrefix="gpl_m_WeightedWithEdges">
+  <eClassifiers xsi:type="ecore:EClass" name="EdgeExt_WeightedWithEdges">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="weight" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+</ecore:EPackage>

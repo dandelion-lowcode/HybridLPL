@@ -1,0 +1,46 @@
+{
+  "version": "V6",
+  "implemented_properties": [
+    "module_dependency",
+    "structural_well_formedness",
+    "display_coverage",
+    "per_operation_initialization_adequacy",
+    "per_site_lexical_addressability",
+    "four_way_outcome_partition"
+  ],
+  "mathematical_assumptions": [
+    "single_semantic_root_instance",
+    "exclusive_containment_per_owner_target_pair",
+    "single_valued_non_containment_references",
+    "predefined_lexer_terminals",
+    "order_independent_six_phase_composition"
+  ],
+  "regression_tests": {
+    "python_pytest_suite": "46 passed in 53.71s (logs/pytest_v6.log)",
+    "validator_v3_ts": "VALIDATOR_V3_UNIT_TESTS_PASSED",
+    "validator_v4_ts": "VALIDATOR_V4_UNIT_TESTS_PASSED"
+  },
+  "independent_oracles": [
+    "test_v5_t1_nested_mandatory_and_alternative_uvl",
+    "test_v5_t3_duplicate_class_wrong_xref_and_missing_required_class",
+    "test_v5_t4_unsupported_scope_partition",
+    "test_v5_t5_any_site_counterexample_and_admissible_names",
+    "test_v5_t8_property_based_random_families",
+    "test_v6_t1_multiple_singleton_containment_on_root_rejected",
+    "test_v6_t2_module_order_independence_for_annotation",
+    "test_v6_t3_undeclared_feature_and_duplicate_module_id_rejected",
+    "test_v6_t4_attribute_level_lexical_domain_id_respected"
+  ],
+  "experimental_results": {
+    "benchmark_corpus_configs": 272,
+    "benchmark_corpus_disagreements": 0,
+    "scalability_results_path": "results/scalability_benchmark.json",
+    "symbolic_vs_exhaustive_path": "results/symbolic_vs_exhaustive.json"
+  },
+  "known_limitations": [
+    "initialization_adequacy_does_not_solve_cyclic_reachability",
+    "multi_valued_non_containment_and_same_container_scope_unsupported",
+    "multiple_containment_same_owner_target_unsupported",
+    "tracemalloc_measures_python_heap_only"
+  ]
+}

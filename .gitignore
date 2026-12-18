@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# JavaScript
+node_modules/
+
+# Build outputs and archives
+dist/
+*.zip

@@ -1,0 +1,7 @@
+Module Memory {
+	extends.mandatory Automata
+	metamodel 'modules/Memory/Memory.ecore'
+/* 	rules 'Automata_sim.henshin' {
+		move, init, accept, reject
+	}*/
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="processModels_m_Synchronization" nsURI="http://ProcessModelling/PL/m_Synchronization" nsPrefix="gpl_m_Synchronization">
+  <eClassifiers xsi:type="ecore:EClass" name="Synchronization" eSuperTypes="base.ecore#//Node" />
+</ecore:EPackage>

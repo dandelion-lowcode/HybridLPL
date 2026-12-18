@@ -1,0 +1,18 @@
+{
+  "family": "statemachine_no_unique",
+  "configuration_id": "cfg_2b555c28",
+  "product_digest": "bdcdb2a732b1460281019ca4c8c4c71ab815c1af8f7900f68d6c0d393513f294",
+  "site": "Transition.target#2",
+  "production": "Transition",
+  "reference": "Transition.target",
+  "binding": "sb_mod_textual_transitions_Transition.target#2",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/statemachine_no_unique/cfg_2b555c28/1.0",
+  "context_path": "2",
+  "target_path": "1",
+  "claimed_kind": "collision",
+  "constructed_object_count": 4,
+  "constructed_bound": 4
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="GPL_m_Number" nsURI="https://gpl.org/m_Number" nsPrefix="gpl_m_Number">
+  <eClassifiers xsi:type="ecore:EClass" name="NumberWorkSpace" eSuperTypes="ext_m_c4.ecore#//WorkSpace">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="vertexCounter" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="VertexExt_Number">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="VertexNumber" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+</ecore:EPackage>

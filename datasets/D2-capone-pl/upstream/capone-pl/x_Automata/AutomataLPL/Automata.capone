@@ -1,0 +1,6 @@
+top Module Automata {
+	metamodel 'Automata.ecore'
+	rules 'Automata_sim.henshin' {
+		move, init, accept, reject
+	}
+}

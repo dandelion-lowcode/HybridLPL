@@ -1,0 +1,252 @@
+[
+ {
+  "class": "EdgeIfc",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "EdgeIter",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "NeighborIfc",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "VertexIter",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Vertex",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Vertex",
+  "feature": "visited",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "componentNumber",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexCycle",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexColor",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexNumber",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "finishTime",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "strongComponentNumber",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "pred",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "akey",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Vertex",
+  "feature": "weightsList",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Graph",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Graph",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Graph",
+  "feature": "isDirected",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "GlobalVarsWrapper",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "WorkSpace",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "RegionWorkSpace",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "RegionWorkSpace",
+  "feature": "counter",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "AnyCycles",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "count",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "isDirected",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "WHITE",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "GRAY",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "CycleWorkSpace",
+  "feature": "BLACK",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Neighbor",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Neighbor",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Neighbor",
+  "feature": "weight",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Edge",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Edge",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Edge",
+  "feature": "weight",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "NumberWorkSpace",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "NumberWorkSpace",
+  "feature": "vertexCounter",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "FinishTimeWorkSpace",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "FinishTimeWorkSpace",
+  "feature": "FinishCounter",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "WorkSpaceTranspose",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "WorkSpaceTranspose",
+  "feature": "SCCCounter",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Main",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Vertex",
+  "feature": "componentNumber",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexCycle",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexColor",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "VertexNumber",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "finishTime",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "strongComponentNumber",
+  "kind": "too_many_extensions"
+ },
+ {
+  "class": "Vertex",
+  "feature": "akey",
+  "kind": "too_many_extensions"
+ }
+]

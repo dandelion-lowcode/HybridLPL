@@ -1,0 +1,335 @@
+{
+  "id": "drv_project_workloads_cfg_75edd18d",
+  "outcome": "COMPATIBLE",
+  "runnable": true,
+  "ecore_nsuri": "https://hlpl.org/products/project_workloads/cfg_75edd18d/1.0",
+  "session_class": "Project",
+  "classes": [
+    {
+      "name": "Project",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [],
+      "references": [
+        {
+          "name": "people",
+          "target": "Person",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "tasks",
+          "target": "Task",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        },
+        {
+          "name": "efforts",
+          "target": "Effort",
+          "containment": true,
+          "lower": 0,
+          "upper": "*"
+        }
+      ]
+    },
+    {
+      "name": "Person",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Task",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "name",
+          "type": "String",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": null
+        }
+      ],
+      "references": []
+    },
+    {
+      "name": "Effort",
+      "abstract": false,
+      "supertypes": [],
+      "attributes": [
+        {
+          "name": "months",
+          "type": "Int",
+          "lower": 1,
+          "upper": 1,
+          "required": true,
+          "default": 0
+        }
+      ],
+      "references": [
+        {
+          "name": "task",
+          "target": "Task",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        },
+        {
+          "name": "person",
+          "target": "Person",
+          "containment": false,
+          "lower": 1,
+          "upper": 1
+        }
+      ]
+    }
+  ],
+  "graphical": {
+    "mappings": [
+      {
+        "id": "person_node",
+        "kind": "NodeMapping",
+        "domain_class": "Person",
+        "containment": "people",
+        "style": "ELLIPSE",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      },
+      {
+        "id": "task_node",
+        "kind": "NodeMapping",
+        "domain_class": "Task",
+        "containment": "tasks",
+        "style": "RECTANGLE",
+        "labels": [
+          "name"
+        ],
+        "endpoint_eligible": true
+      }
+    ],
+    "tools": [
+      {
+        "id": "create_person_node",
+        "kind": "CreateNode",
+        "mapping": "person_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "ID",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_person_node_name",
+        "kind": "EditAttribute",
+        "mapping": "person_node",
+        "attribute": "name",
+        "input_domain": "ID"
+      },
+      {
+        "id": "del_person_node",
+        "kind": "DeleteTool",
+        "mapping": "person_node"
+      },
+      {
+        "id": "create_task_node",
+        "kind": "CreateNode",
+        "mapping": "task_node",
+        "initializations": [
+          {
+            "feature": "name",
+            "source_kind": "INPUT",
+            "input_domain": "ID",
+            "constant": null
+          }
+        ]
+      },
+      {
+        "id": "edit_task_node_name",
+        "kind": "EditAttribute",
+        "mapping": "task_node",
+        "attribute": "name",
+        "input_domain": "ID"
+      },
+      {
+        "id": "del_task_node",
+        "kind": "DeleteTool",
+        "mapping": "task_node"
+      }
+    ]
+  },
+  "textual": {
+    "rules": [
+      {
+        "id": "prod_tf_mod_textual_efforts_mod_textual_efforts_Effort",
+        "name": "Effort",
+        "constructs_class": "Effort",
+        "elements": [
+          {
+            "kind": "keyword",
+            "value": "effort"
+          },
+          {
+            "kind": "cross_ref",
+            "site_id": "Effort.task#1",
+            "feature": "task",
+            "target_class": "Task",
+            "ref_terminal": "ID"
+          },
+          {
+            "kind": "keyword",
+            "value": "->"
+          },
+          {
+            "kind": "cross_ref",
+            "site_id": "Effort.person#2",
+            "feature": "person",
+            "target_class": "Person",
+            "ref_terminal": "ID"
+          },
+          {
+            "kind": "keyword",
+            "value": ":"
+          },
+          {
+            "kind": "assignment",
+            "feature": "months",
+            "terminals": [
+              "INT"
+            ]
+          },
+          {
+            "kind": "keyword",
+            "value": ";"
+          }
+        ]
+      }
+    ],
+    "terminals": [
+      {
+        "name": "WS",
+        "pattern": "/\\s+/",
+        "hidden": true
+      },
+      {
+        "name": "SL_COMMENT",
+        "pattern": "/\\/\\/[^\\n\\r]*/",
+        "hidden": true
+      },
+      {
+        "name": "ID",
+        "pattern": "/[_a-zA-Z][\\w_]*/",
+        "hidden": false
+      },
+      {
+        "name": "STRING",
+        "pattern": "/\"(\\\\.|[^\"\\\\])*\"/",
+        "hidden": false
+      },
+      {
+        "name": "INT",
+        "pattern": "/[0-9]+/",
+        "hidden": false
+      },
+      {
+        "name": "BOOLEAN",
+        "pattern": "/(true|false)/",
+        "hidden": false
+      }
+    ]
+  },
+  "integration": {
+    "document_types": [
+      {
+        "id": "doc_Project",
+        "is_top_level": false,
+        "is_session_document": true,
+        "semantic_type": "Project",
+        "owner_type": "Project",
+        "containment": "efforts",
+        "containment_feature": "efforts",
+        "entry_productions": [
+          "Effort"
+        ],
+        "entry_production": "Effort"
+      }
+    ],
+    "scopes": [
+      {
+        "id": "sb_mod_textual_efforts_Effort.task#1",
+        "site_id": "Effort.task#1",
+        "feature": "task",
+        "source_class": "Effort",
+        "target_class": "Task",
+        "naming_attribute": "name",
+        "scope_kind": "GLOBAL"
+      },
+      {
+        "id": "sb_mod_textual_efforts_Effort.person#2",
+        "site_id": "Effort.person#2",
+        "feature": "person",
+        "source_class": "Effort",
+        "target_class": "Person",
+        "naming_attribute": "name",
+        "scope_kind": "GLOBAL"
+      }
+    ],
+    "constraints": [
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "Person"
+      },
+      {
+        "kind": "UniqueNameConstraint",
+        "attribute": "name",
+        "owner_class": "Task"
+      },
+      {
+        "kind": "LexicalDomainConstraint",
+        "attribute": "name",
+        "owner_class": "Person",
+        "domain": "ID"
+      },
+      {
+        "kind": "LexicalDomainConstraint",
+        "attribute": "name",
+        "owner_class": "Task",
+        "domain": "ID"
+      }
+    ]
+  },
+  "document_types": [
+    {
+      "id": "doc_Project",
+      "is_top_level": false,
+      "is_session_document": true,
+      "semantic_type": "Project",
+      "owner_type": "Project",
+      "containment": "efforts",
+      "containment_feature": "efforts",
+      "entry_productions": [
+        "Effort"
+      ],
+      "entry_production": "Effort"
+    }
+  ]
+}

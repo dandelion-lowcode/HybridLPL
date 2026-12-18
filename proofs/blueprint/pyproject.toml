@@ -1,0 +1,9 @@
+[project]
+name = "hybrid-pl-blueprint"
+version = "0.1.0"
+description = "Build environment of the leanblueprint (plasTeX web version) of the proofs"
+requires-python = ">=3.11"
+dependencies = ["leanblueprint"]
+
+[tool.uv]
+package = false

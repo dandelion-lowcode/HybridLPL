@@ -1,0 +1,22 @@
+[
+ {
+  "class": "Edge",
+  "feature": "src",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Edge",
+  "feature": "tar",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Edge",
+  "feature": "connections",
+  "kind": "mandatory_reference"
+ },
+ {
+  "class": "Graph",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ }
+]

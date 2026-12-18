@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="autopl_Stack" nsURI="http://Automata/PL/Stack" nsPrefix="autopl_Stack">
+  <eClassifiers xsi:type="ecore:EClass" name="AutomatonExt_2">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackAlphabet" lowerBound="1" eType="ecore:EClass base.ecore#//Alphabet" containment="true" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="initialStackSymbol" lowerBound="1" eType="ecore:EClass base.ecore#//Symbol" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="TransitionExt_2">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackCheck" lowerBound="1" eType="ecore:EClass base.ecore#//Symbol" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackPush1" eType="ecore:EClass base.ecore#//Symbol" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="stackPush2" eType="ecore:EClass base.ecore#//Symbol" />
+  </eClassifiers>
+</ecore:EPackage>

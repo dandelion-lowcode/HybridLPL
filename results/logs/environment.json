@@ -1,0 +1,34 @@
+{
+  "os": "Windows 11 Pro 10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-1255U (10 cores, 12 threads)",
+  "ram_gb": 15.4,
+  "python": "Python 3.11.9",
+  "uv": "uv 0.12.3 (507230998 2026-08-07 x86_64-pc-windows-msvc)",
+  "bun": "1.4.6",
+  "node": "v26.12.1",
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "python_packages": {
+    "z3-solver": "4.14.1.0",
+    "flamapy": "2.9.0",
+    "flamapy-fm": "2.9.0",
+    "flamapy-sat": "2.9.0",
+    "flamapy-bdd": "2.9.0",
+    "pyecore": "0.15.2",
+    "lark": "1.3.1",
+    "pytest": "9.2.0"
+  },
+  "workbench_packages": {
+    "langium": "3.5.0",
+    "sprotty": "1.4.0",
+    "monaco-editor": "0.52.2",
+    "typescript": "5.9.3",
+    "ecore": "0.12.0"
+  },
+  "lockfiles": [
+    "e2e_lpl/uv.lock",
+    "e2e_lpl/workbench/bun.lock",
+    "formal/lake-manifest.json",
+    "formal/lean-toolchain"
+  ],
+  "note": "Hardware read with Get-CimInstance; benchmark runs on an otherwise idle machine (run 2)."
+}

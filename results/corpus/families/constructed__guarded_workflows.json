@@ -1,0 +1,978 @@
+{
+ "key": "constructed/guarded_workflows",
+ "source": "constructed",
+ "sid": "D6",
+ "label": "guarded_workflows",
+ "display": "guarded_workflows",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 6,
+ "classes": 5,
+ "symbolic_seconds": 0.05,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": false,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.05,
+ "clauses": {
+  "total": 3,
+  "by_origin": {
+   "constructed": 3
+  },
+  "items": {
+   "constructed": [
+    "IdentifierNames | QuotedReferences",
+    "GraphicalVars | TextualVars",
+    "GuardText"
+   ]
+  }
+ },
+ "valid_configurations": 32,
+ "evaluated_configurations": 32,
+ "module_sets": 32,
+ "ill_formed": 0,
+ "well_formed": 32,
+ "exact": 32,
+ "exact_outside_reasons": {},
+ "outcomes": {
+  "INCOMPATIBLE": 23,
+  "COMPATIBLE": 9
+ },
+ "outcomes_module_sets": {
+  "INCOMPATIBLE": 23,
+  "COMPATIBLE": 9
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "coverage+initialization": 19,
+  "coverage+initialization+addressability": 1,
+  "addressability": 3,
+  "none": 9
+ },
+ "addressability_kinds": {
+  "lexical": 4
+ },
+ "addressability_kinds_undetermined": {},
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows"
+   ],
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text"
+   ],
+   "findings": [
+    "site 'Guard.varRef#1': site 'Guard.varRef#1' accepts 'ID' but 'Variable.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 9,
+  "distinct_compatible": 9,
+  "domain": {
+   "source_configurations": 32,
+   "module_sets": 32,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 2,
+   "modular": 17,
+   "separate": 33,
+   "reduction": 0.4848
+  },
+  "notation": {
+   "modular": 34,
+   "separate": 255,
+   "reduction": 0.8667
+  },
+  "total": {
+   "modular_units": 51,
+   "overhead": 15,
+   "overhead_breakdown": {
+    "VO1": 6,
+    "VO2": 2,
+    "VO3": 6,
+    "VO4": 0,
+    "VO5": 1,
+    "VO6": 0
+   },
+   "modular_intentions": 7,
+   "modular": 73,
+   "separate_units": 405,
+   "separate_intentions": 63,
+   "separate": 468,
+   "reduction": 0.844
+  },
+  "all_valid": {
+   "modular": 73,
+   "separate": 1360
+  },
+  "shared": {
+   "units_shared": 51,
+   "units_authored": 51,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 9,
+   "generated": 9,
+   "within_runtime_limits": 9,
+   "runtime_limit_examples": []
+  },
+  "relevant_modules": [
+   "Base",
+   "mod_graphical_activities",
+   "mod_graphical_vars",
+   "mod_guard_text",
+   "mod_identifier_names",
+   "mod_quoted_references",
+   "mod_textual_vars"
+  ],
+  "categories_modular": {
+   "AS1": 5,
+   "AS2": 3,
+   "AS3": 7,
+   "AS4": 2,
+   "GR1": 2,
+   "GR2": 1,
+   "GR3": 2,
+   "GR4": 8,
+   "GR5": 4,
+   "TX1": 2,
+   "TX2": 2,
+   "TX3": 1,
+   "TX4": 0,
+   "TX5": 4,
+   "TX6": 5,
+   "IN1": 2,
+   "IN2": 1,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 45,
+   "AS2": 27,
+   "AS3": 63,
+   "AS4": 15,
+   "GR1": 15,
+   "GR2": 9,
+   "GR3": 15,
+   "GR4": 63,
+   "GR5": 33,
+   "TX1": 15,
+   "TX2": 15,
+   "TX3": 9,
+   "TX4": 0,
+   "TX5": 33,
+   "TX6": 24,
+   "IN1": 15,
+   "IN2": 9,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "fe12d46205c9018a53af9bed28f9245391d052c4b8ff6a2e2fafb08ae1439f54": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "a6fb512ad5fbb57f5181a46d53b909bb4a1b62449e232babee941282f07bc9f2": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "6844648cba28ed24750c26fe4cef2a2e02b157993d06e327ad419a0200ffd5a5": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "55514a3c8649fd62c075a80ad093aa707af7c8e8888579c350911799c44e86b7": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "a7d717aad2758fd770ff1b300b5600db6755eaa63ae714e83ac29d3e339c6d86": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "51a9e91627d84c09adf0af778468509e7dbde5f13d88e20c99b092de15a50ac1": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G5"
+   ],
+   "editor_error": null
+  },
+  "adb432e1c963ee21911a88ffa30e9bbe676f17e90ce385ab717deb9948a9bc6c": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "7a45a1c461df46ff8f505441fdd670452508bc6098493bae24937d182e549e79": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4"
+   ],
+   "editor_error": null
+  },
+  "b03ff2793136bd68e8fdd30e05f1c61f427c5ed7991c7dedf2a1e068e4a42182": {
+   "intentions": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "mod_graphical_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalVars",
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "mod_graphical_vars",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "mod_graphical_vars",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "mod_graphical_vars",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "mod_graphical_activities"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "QuotedReferences"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "QuotedReferences",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "fe12d46205c9018a53af9bed28f9245391d052c4b8ff6a2e2fafb08ae1439f54"
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a6fb512ad5fbb57f5181a46d53b909bb4a1b62449e232babee941282f07bc9f2"
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "QuotedReferences"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "QuotedReferences",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "6844648cba28ed24750c26fe4cef2a2e02b157993d06e327ad419a0200ffd5a5"
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "TextualVars"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "QuotedReferences"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "55514a3c8649fd62c075a80ad093aa707af7c8e8888579c350911799c44e86b7"
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "QuotedReferences",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "a7d717aad2758fd770ff1b300b5600db6755eaa63ae714e83ac29d3e339c6d86"
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "51a9e91627d84c09adf0af778468509e7dbde5f13d88e20c99b092de15a50ac1"
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "adb432e1c963ee21911a88ffa30e9bbe676f17e90ce385ab717deb9948a9bc6c"
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "QuotedReferences"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "7a45a1c461df46ff8f505441fdd670452508bc6098493bae24937d182e549e79"
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "mod_graphical_activities",
+    "mod_graphical_vars",
+    "mod_guard_text",
+    "mod_identifier_names",
+    "mod_quoted_references",
+    "mod_textual_vars"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalActivities",
+    "GraphicalVars",
+    "GuardText",
+    "GuardedWorkflows",
+    "IdentifierNames",
+    "QuotedReferences",
+    "TextualVars"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "b03ff2793136bd68e8fdd30e05f1c61f427c5ed7991c7dedf2a1e068e4a42182"
+  }
+ ],
+ "seconds": 2.5
+}

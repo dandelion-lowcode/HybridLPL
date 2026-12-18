@@ -1,0 +1,27 @@
+[
+ {
+  "class": "PetriNet",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "PetriNet",
+  "feature": "time",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Arc",
+  "feature": null,
+  "kind": "no_graphical_mapping"
+ },
+ {
+  "class": "Arc",
+  "feature": "name",
+  "kind": "unlabeled_attribute"
+ },
+ {
+  "class": "Arc",
+  "feature": "weight",
+  "kind": "unlabeled_attribute"
+ }
+]

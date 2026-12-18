@@ -1,0 +1,172 @@
+{
+ "totals": {
+  "added-name": 26,
+  "runtime-state": 18,
+  "abstract-change": 5,
+  "ocl": 78,
+  "operation": 20,
+  "lower-bound": 6,
+  "enum-condition": 3,
+  "modifier": 16,
+  "note": 3,
+  "cardinality-modifier": 10,
+  "pulled-name": 3,
+  "container-opposite": 13,
+  "opposite": 2
+ },
+ "families_with": {
+  "added-name": 16,
+  "runtime-state": 5,
+  "abstract-change": 2,
+  "ocl": 15,
+  "operation": 8,
+  "lower-bound": 6,
+  "enum-condition": 3,
+  "modifier": 5,
+  "note": 3,
+  "cardinality-modifier": 4,
+  "pulled-name": 3,
+  "container-opposite": 5,
+  "opposite": 1
+ },
+ "per_family": {
+  "capone-cs/StateMachines": {
+   "added-name": 1,
+   "runtime-state": 1,
+   "abstract-change": 2
+  },
+  "capone-cs/PetriNets": {
+   "added-name": 1
+  },
+  "capone-cs/Networking": {
+   "added-name": 1
+  },
+  "capone-cs/Factories": {},
+  "capone-pl/Automata": {
+   "ocl": 6,
+   "operation": 3,
+   "added-name": 3,
+   "runtime-state": 4
+  },
+  "capone-pl/GPL": {
+   "lower-bound": 1,
+   "runtime-state": 3
+  },
+  "capone-pl/Networking": {
+   "added-name": 1
+  },
+  "capone-pl/PetriNets": {
+   "operation": 6,
+   "added-name": 2,
+   "runtime-state": 8
+  },
+  "capone-pl/StateMachines": {
+   "added-name": 1,
+   "runtime-state": 2,
+   "abstract-change": 3
+  },
+  "merlin-tse/Automata": {
+   "ocl": 7,
+   "operation": 4,
+   "lower-bound": 1,
+   "added-name": 1
+  },
+  "merlin-tse/DDBBSchema": {
+   "enum-condition": 1
+  },
+  "merlin-tse/GPL": {
+   "ocl": 7,
+   "added-name": 2,
+   "modifier": 4,
+   "note": 1
+  },
+  "merlin-tse/GraphAlgorithms": {
+   "ocl": 2,
+   "operation": 2,
+   "lower-bound": 1,
+   "cardinality-modifier": 3
+  },
+  "merlin-tse/ProcessModelling": {
+   "ocl": 3,
+   "operation": 1,
+   "pulled-name": 1,
+   "modifier": 1
+  },
+  "merlin-tse/RoleBasedModelling": {
+   "added-name": 4,
+   "container-opposite": 4,
+   "modifier": 9,
+   "enum-condition": 1
+  },
+  "merlin-tse/StateMachines": {
+   "added-name": 1
+  },
+  "merlin-tse/RunningExample": {
+   "ocl": 4,
+   "added-name": 1,
+   "container-opposite": 3,
+   "cardinality-modifier": 2,
+   "modifier": 1
+  },
+  "merlin-examples/ComponentLang": {
+   "ocl": 5,
+   "added-name": 2
+  },
+  "merlin-examples/ECommerce": {
+   "added-name": 3,
+   "note": 1
+  },
+  "merlin-examples/Graph": {
+   "ocl": 8,
+   "operation": 2,
+   "lower-bound": 1,
+   "cardinality-modifier": 3
+  },
+  "merlin-examples/PetriNets": {
+   "ocl": 2,
+   "operation": 1,
+   "added-name": 1,
+   "container-opposite": 2
+  },
+  "merlin-examples/PetriNetsSimple": {
+   "ocl": 4,
+   "added-name": 1,
+   "container-opposite": 3,
+   "cardinality-modifier": 2,
+   "modifier": 1
+  },
+  "merlin-a/ClassDiagrams": {
+   "lower-bound": 1,
+   "note": 1
+  },
+  "merlin-a/Metamodelling": {
+   "ocl": 18,
+   "opposite": 2,
+   "lower-bound": 1,
+   "pulled-name": 1,
+   "container-opposite": 1
+  },
+  "merlin-a/PetriNets": {
+   "ocl": 3
+  },
+  "merlin-a/ProcessModelling": {
+   "ocl": 3,
+   "operation": 1,
+   "pulled-name": 1
+  },
+  "merlin-a/Relational": {
+   "ocl": 3,
+   "enum-condition": 1
+  },
+  "merlin-a/StateMachines": {
+   "ocl": 3
+  }
+ },
+ "adapted": [
+  "capone-cs/StateMachines",
+  "capone-cs/PetriNets",
+  "capone-cs/Networking",
+  "capone-cs/Factories",
+  "merlin-a/ProcessModelling"
+ ]
+}

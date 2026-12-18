@@ -1,0 +1,20 @@
+features
+    StateMachine
+        mandatory
+            Domain
+                alternative
+                    IdentifierNames
+                    UnrestrictedNames
+            Notation
+                optional
+                    Graphical
+                        mandatory
+                            GraphicalStates
+                        optional
+                            GraphicalTransitions
+                    Textual
+                        or
+                            TextualStates
+                            TextualTransitions
+                                optional
+                                    QuotedReferences

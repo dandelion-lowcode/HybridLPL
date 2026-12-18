@@ -1,0 +1,7 @@
+Module Delay {
+	metamodel 'modules/Transitions/Delay/Delay.ecore'
+	extends.optional Transitions
+	rules 'modules/Transitions/Delay/DelaySim.henshin' {
+		Delay_firing_ends extends PetriNets.firing_ends
+	}
+}

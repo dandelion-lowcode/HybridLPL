@@ -1,0 +1,66 @@
+family guarded_workflows_modular
+metamodel "base.ecore"
+features "family.uvl"
+initialize Activity
+initialize Variable
+
+module mod_domain_guards {
+  import classifiers Guard from "ext_mod_domain_guards.ecore"
+  extend Workflow from WorkflowExt_0.guards
+  initialize Guard
+  address Guard.activity at every site
+  address Guard.varRef at every site
+}
+
+module mod_graphical_activities {
+  node activity_node for Activity in Workflow.activities {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create activity_node { .name from input STRING }
+  edit activity_node.name from input STRING
+  delete activity_node
+  edge flow_edge for FlowEdge in Workflow.flows {
+    .source -> .target
+  }
+  create flow_edge {
+    .source -> .target
+  }
+  delete flow_edge
+}
+
+module mod_textual_vars {
+  grammar "mod_textual_vars.langium"
+}
+
+module mod_graphical_guards {
+  node variable_anchor for Variable in Workflow.variables {
+    shape anchor
+    label .name
+    endpoint
+  }
+  edge guard_edge for Guard in Workflow.guards {
+    .activity -> .varRef
+    label .threshold
+  }
+  create guard_edge {
+    .activity -> .varRef
+    .threshold from input INT
+  }
+  delete guard_edge
+}
+
+module mod_textual_guards {
+  grammar "mod_textual_guards.langium"
+}
+
+module mod_quoted_references {
+  replace terminal Guard.varRef with STRING
+}
+activate mod_domain_guards when Guards
+activate mod_graphical_activities when GraphicalActivities
+activate mod_textual_vars when TextualVars
+activate mod_graphical_guards when GraphicalGuards
+activate mod_textual_guards when TextualGuards
+activate mod_quoted_references when QuotedReferences

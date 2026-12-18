@@ -1,0 +1,794 @@
+[
+ {
+  "id": "baseline",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "class-absent-from-every-notation",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [
+    "No display/textual representation for required class 'State'",
+    "Public feature 'State.name' lacks concrete representation",
+    "No display/textual representation for required class 'Transition'"
+   ],
+   "initialization": [
+    "No valid construction operation initializes all required features of 'State'",
+    "No valid construction operation initializes all required features of 'Transition'"
+   ],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "representation-in-disabled-module",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [
+    "No display/textual representation for required class 'State'",
+    "Public feature 'State.name' lacks concrete representation"
+   ],
+   "initialization": [
+    "No valid construction operation initializes all required features of 'State'"
+   ],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "attribute-absent-from-every-notation",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [
+    "Public feature 'State.name' lacks concrete representation"
+   ],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "sole-textual-representation-attached-implicitly",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "several-alternative-representations-one-suffices",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "lexical-mismatch-in-flat-schema",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "repair-by-quoted-references",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "repair-by-identifier-names",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "name-uniqueness-removed",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': missing global uniqueness on 'State.name'",
+    "site 'Transition.target#2': missing global uniqueness on 'State.name'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "naming-presence-not-forced",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': naming presence not forced for 'State.name'",
+    "site 'Transition.target#2': naming presence not forced for 'State.name'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "no-binding-for-active-site",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': no ScopeBinding for active site 'Transition.source#1'",
+    "site 'Transition.target#2': no ScopeBinding for active site 'Transition.target#2'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "failed-condition-outside-fragment-is-undetermined",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "UNDETERMINED",
+  "product_analysis": "UNDETERMINED",
+  "symbolic_analysis": "UNDETERMINED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "nested-containment-role-stays-in-fragment",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "uncontained-class-stays-in-fragment",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "extra-containment-role-stays-in-fragment",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "abstract-class-leaves-fragment",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "UNDETERMINED",
+  "product_analysis": "UNDETERMINED",
+  "symbolic_analysis": "UNDETERMINED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.target#2': site 'Transition.target#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "explicit-binding-equal-to-the-implicit-one",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "duplicate-binding-is-ill-formed",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [
+    "Duplicate scope binding 'sb_mod_textual_transitions_Transition.source#1'"
+   ],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "same-schema-outside-fragment-compatible-when-repaired",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "nonglobal-binding-on-intended-site-unsupported",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "UNSUPPORTED",
+  "product_analysis": "UNSUPPORTED",
+  "symbolic_analysis": "UNSUPPORTED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': non-global scope on site 'Transition.source#1'"
+   ],
+   "unsupported": [
+    "Unsupported scope kind 'OWNER' in 'sb_mod_textual_transitions_Transition.source#1'"
+   ]
+  }
+ },
+ {
+  "id": "incompatibility-not-masked-by-nonglobal-binding",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [
+    "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['target']"
+   ],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': non-global scope on site 'Transition.source#1'"
+   ],
+   "unsupported": [
+    "Unsupported scope kind 'OWNER' in 'sb_mod_textual_transitions_Transition.source#1'"
+   ]
+  }
+ },
+ {
+  "id": "nonglobal-binding-without-intention-ignored",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "inheritance-singleton-bypass-not-compatible",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "UNDETERMINED",
+  "product_analysis": "UNDETERMINED",
+  "symbolic_analysis": "UNDETERMINED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': missing global uniqueness on 'State.name'",
+    "site 'Transition.target#2': missing global uniqueness on 'State.name'"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "inheritance-control-without-supertype-incompatible",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': missing global uniqueness on 'State.name'",
+    "site 'Transition.target#2': missing global uniqueness on 'State.name'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "inheritance-supertyped-containment-compatible",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "inheritance-supertyped-containment-unnamed-undetermined",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "UNDETERMINED",
+  "product_analysis": "UNDETERMINED",
+  "symbolic_analysis": "UNDETERMINED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': missing global uniqueness on 'State.name'",
+    "site 'Transition.target#2': missing global uniqueness on 'State.name'"
+   ],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "tool-input-for-an-attribute-of-an-unselected-extension",
+  "category": "property negative (test catalog)",
+  "rationale": "see tests/test_v12_property_negatives.py",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [
+    "Tool 'create_transition_edge' initialization 'guard' does not belong to 'Transition'"
+   ],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "conflicting-simultaneous-refinements",
+  "category": "structural",
+  "rationale": "two active refinements set the same terminal to different values: composition conflict",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [
+    "Conflicting SetReferenceTerminal on 'Transition.source#1'"
+   ],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "site 'Transition.source#1': site 'Transition.source#1' accepts 'ID' but 'State.name' admits 'STRING'"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "attachment-targets-a-containment-of-the-wrong-type",
+  "category": "structural",
+  "rationale": "a State document attached to the Transition containment is not type-correct",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [
+    "Attachment 'att_mod_textual_states_State' production type mismatches containment target 'Transition'"
+   ],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "assignment-of-a-mandatory-attribute-removed",
+  "category": "initialization",
+  "rationale": "the only constructor of State no longer initializes the mandatory name",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [
+    "Public feature 'State.name' lacks concrete representation"
+   ],
+   "initialization": [
+    "Enabled constructor 'State' for 'State' omits required features ['name']",
+    "No valid construction operation initializes all required features of 'State'"
+   ],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "mandatory-initialization-split-across-incomplete-constructors",
+  "category": "initialization",
+  "rationale": "the graphical constructor sets only source and the textual one only target: their union is irrelevant",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [
+    "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['target']",
+    "Enabled constructor 'Transition' for 'Transition' omits required features ['source']",
+    "No valid construction operation initializes all required features of 'Transition'"
+   ],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "split-initialization-under-the-at-least-one-intention",
+  "category": "initialization",
+  "rationale": "no single constructor is complete, so at-least-one fails as well",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [
+    "Enabled constructor 'create_transition_edge' for 'Transition' omits required features ['target']",
+    "Enabled constructor 'Transition' for 'Transition' omits required features ['source']",
+    "No valid construction operation initializes all required features of 'Transition'"
+   ],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "required-site-absent",
+  "category": "addressability",
+  "rationale": "the only site for Transition.source is not part of the product although the intention requires one",
+  "expected": "INCOMPATIBLE",
+  "product_analysis": "INCOMPATIBLE",
+  "symbolic_analysis": "INCOMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [
+    "AddressabilityRequirement 'addr_Transition_source' requires an active ReferenceSite for 'source', but none is active"
+   ],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "required-site-present-control",
+  "category": "addressability",
+  "rationale": "control for the previous mutation: the site exists and the names are identifiers",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "second-containment-role-to-the-same-class",
+  "category": "addressability",
+  "rationale": "two containment roles from one owner to one class are inside the fragment (resolved by reference); the textual attachment names one of them explicitly, since inferring it would be ambiguous",
+  "expected": "COMPATIBLE",
+  "product_analysis": "COMPATIBLE",
+  "symbolic_analysis": "COMPATIBLE",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": true,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [],
+   "unsupported": []
+  }
+ },
+ {
+  "id": "unsupported-scope-kind",
+  "category": "addressability",
+  "rationale": "an owner-relative scope (set on the loaded family; the DSL writes global scopes only) is outside the supported global scope fragment",
+  "expected": "UNSUPPORTED",
+  "product_analysis": "UNSUPPORTED",
+  "symbolic_analysis": "UNSUPPORTED",
+  "matches_expectation": true,
+  "loader_error": null,
+  "exact_fragment": false,
+  "diagnostics": {
+   "structural": [],
+   "coverage": [],
+   "initialization": [],
+   "addressability": [],
+   "undetermined": [
+    "site 'Transition.source#1': non-global scope on site 'Transition.source#1'"
+   ],
+   "unsupported": [
+    "Unsupported scope kind 'OWNER' in 'sb_mod_textual_transitions_Transition.source#1'"
+   ]
+  }
+ }
+]

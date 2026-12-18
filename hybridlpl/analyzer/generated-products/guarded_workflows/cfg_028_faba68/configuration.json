@@ -1,0 +1,14 @@
+{
+  "id": "cfg_028_faba68",
+  "family_id": "guarded_workflows",
+  "outcome": "COMPATIBLE",
+  "features": {
+    "GraphicalActivities": true,
+    "GraphicalVars": true,
+    "GuardText": true,
+    "GuardedWorkflows": true,
+    "IdentifierNames": true,
+    "QuotedReferences": false,
+    "TextualVars": false
+  }
+}

@@ -1,0 +1,146 @@
+{
+ "merlin-a/StateMachines": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-a/Metamodelling": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-pl/Automata": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/RoleBasedModelling": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-a/ProcessModelling": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-a/Relational": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/GPL": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-a/ClassDiagrams": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/Automata": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-a/PetriNets": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/ProcessModelling": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-pl/PetriNets": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-cs/PetriNets": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-cs/Factories": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-examples/Graph": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-cs/StateMachines": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-examples/PetriNets": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-cs/Networking": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-examples/ECommerce": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-pl/StateMachines": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-pl/Networking": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/GraphAlgorithms": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-examples/ComponentLang": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/DDBBSchema": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/sm_example": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/statemachine_guarded": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "capone-pl/GPL": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/statemachine_extended": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-examples/PetriNetsSimple": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/StateMachines": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "merlin-tse/RunningExample": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/guarded_workflows_modular": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/project_workloads": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/guarded_workflows": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/statemachine_nested": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ },
+ "constructed/statemachine_no_unique": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": null
+ }
+}

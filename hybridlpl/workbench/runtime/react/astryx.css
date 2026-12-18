@@ -1,0 +1,7 @@
+/* Astryx design system for the interactive workbench (not loaded with ?compact=1): theme fonts, reset,
+ * component styles and the neutral theme, in the documented order, then the workbench's own rules. */
+@import "@astryxdesign/theme-neutral/fonts.css";
+@import "@astryxdesign/core/reset.css";
+@import "@astryxdesign/core/astryx.css";
+@import "@astryxdesign/theme-neutral/theme.css";
+@import "./workbench.css";

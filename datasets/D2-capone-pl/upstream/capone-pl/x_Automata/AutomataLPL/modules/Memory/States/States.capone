@@ -1,0 +1,7 @@
+Module States {
+	extends.mandatory Memory
+	metamodel 'modules/Memory/States/States.ecore'
+	/*rules 'Automata_sim.henshin' {
+		move, init, accept, reject
+	}*/
+}

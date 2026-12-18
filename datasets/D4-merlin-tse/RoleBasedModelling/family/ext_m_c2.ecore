@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="crom_l1_m_c2" nsURI="http://crom_l1/1.0/m_c2" nsPrefix="crom_l1_m_c2">
+  <eClassifiers xsi:type="ecore:EClass" name="Player" abstract="true" interface="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" iD="true" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="FulfillmentExt_c2">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="fillerPlayer" lowerBound="1" eType="#//Player" />
+  </eClassifiers>
+</ecore:EPackage>

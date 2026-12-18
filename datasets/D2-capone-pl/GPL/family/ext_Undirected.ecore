@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="graphs_Undirected" nsURI="http://Graphs/Undirected" nsPrefix="gpl_Undirected">
+  <eClassifiers xsi:type="ecore:EClass" name="EdgeExt_2">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="connections" lowerBound="2" upperBound="2" eType="ecore:EClass base.ecore#//Node" />
+  </eClassifiers>
+</ecore:EPackage>

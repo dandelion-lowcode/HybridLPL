@@ -1,0 +1,8 @@
+Module Triggered {
+	metamodel 'modules/Transitions/Triggered/Triggered.ecore'
+	extends.alternative Transitions
+	rules 'modules/Transitions/Triggered/Triggered.henshin' {
+		step extends StateMachines.step,
+		step_autonomous extends StateMachines.step_autonomous
+	}
+}

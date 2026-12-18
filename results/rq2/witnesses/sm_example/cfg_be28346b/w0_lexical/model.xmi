@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmi:version="2.0">
+  <ns0:StateMachine xmlns:ns0="https://hlpl.org/products/statemachine/cfg_be28346b/1.0"/>
+  <ns0:State xmlns:ns0="https://hlpl.org/products/statemachine/cfg_be28346b/1.0" name="v 0"/>
+  <ns0:Transition xmlns:ns0="https://hlpl.org/products/statemachine/cfg_be28346b/1.0" guard="v3" source="/1" target="/1"/>
+</xmi:XMI>

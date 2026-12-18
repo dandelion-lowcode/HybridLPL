@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="CompLang_m_ComponentBehaviour" nsURI="http://complang/1.0/m_ComponentBehaviour" nsPrefix="comp_m_ComponentBehaviour">
+  <eClassifiers xsi:type="ecore:EClass" name="Behaviour" abstract="true" />
+  <eClassifiers xsi:type="ecore:EClass" name="ComponentExt_ComponentBehaviour">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="behaviour" lowerBound="1" eType="#//Behaviour" containment="true" />
+  </eClassifiers>
+</ecore:EPackage>

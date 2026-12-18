@@ -1,0 +1,32 @@
+{
+  "family_id": "statemachine_guarded",
+  "derivation_method": "direct_symbolic_z3",
+  "active_obligations_count": 49,
+  "derived_constraints": [
+    {
+      "uvl_constraint": "!TextualTransitions | IdentifierNames | QuotedReferences",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GraphicalTransitions | TextualTransitions",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GraphicalStates | TextualStates",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "!Guards | GraphicalGuards",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "!GraphicalGuards | Guards",
+      "kind": "symbolic_prime_implicant"
+    }
+  ],
+  "export_equivalence": {
+    "soundness": "unsat",
+    "completeness": "unsat",
+    "equivalent": true
+  }
+}

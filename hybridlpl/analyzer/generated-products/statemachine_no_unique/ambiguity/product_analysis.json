@@ -1,0 +1,16 @@
+{
+  "outcome": "INCOMPATIBLE",
+  "unsupported": [],
+  "outside_abstraction": [],
+  "relaxed_multiplicities": [],
+  "structural": [],
+  "coverage": [],
+  "initialization": [],
+  "addressability": [
+    "site 'Transition.source#1': missing global uniqueness on 'State.name'",
+    "site 'Transition.target#2': missing global uniqueness on 'State.name'"
+  ],
+  "undetermined": [],
+  "exact_fragment": true,
+  "exact_fragment_failure_reasons": []
+}

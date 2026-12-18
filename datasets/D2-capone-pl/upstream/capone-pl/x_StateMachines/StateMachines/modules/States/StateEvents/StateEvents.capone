@@ -1,0 +1,8 @@
+Module StateEvents {
+	metamodel 'modules/States/StateEvents/StateEvents.ecore'
+	extends.optional States
+	rules 'modules/States/StateEvents/StateEvents.henshin' {
+		step extends StateMachines.step,
+		step extends StateMachines.step_autonomous
+	}
+}

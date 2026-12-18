@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="PetriNets_m_Reset" nsURI="http://www.petrinets.org/m_Reset" nsPrefix="ex_m_Reset">
+  <eClassifiers xsi:type="ecore:EClass" name="TransitionExt_Reset">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="reset" ordered="false" upperBound="-1" eType="ecore:EClass base.ecore#//Place" />
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,14 @@
+{
+ "families": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": 2795.9
+ },
+ "upstream_findings": {
+  "finished": "2026-12-12T14:37:38",
+  "seconds": 0.1
+ },
+ "tables": {
+  "finished": "2026-12-12T14:38:29",
+  "seconds": 51.4
+ }
+}

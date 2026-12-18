@@ -1,0 +1,18 @@
+{
+  "family": "guarded_workflows_modular",
+  "configuration_id": "cfg_bdd30a23",
+  "product_digest": "b2ceeaae1140dcc50ef55dc9e311e7939df8f32b12feaf4ddab6aafcee17db9f",
+  "site": "Guard.varRef#2",
+  "production": "Guard",
+  "reference": "Guard.varRef",
+  "binding": "sb_mod_textual_guards_Guard.varRef#2",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/guarded_workflows_modular/cfg_bdd30a23/1.0",
+  "context_path": "4",
+  "target_path": "2",
+  "claimed_kind": "lexical",
+  "constructed_object_count": 5,
+  "constructed_bound": 6
+}

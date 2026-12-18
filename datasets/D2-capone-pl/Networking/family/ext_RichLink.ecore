@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="NetworkingPL_RichLink" nsURI="http://networking/RichLink" nsPrefix="networking_RichLink">
+  <eClassifiers xsi:type="ecore:EClass" name="Link">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="from" upperBound="-1" eType="ecore:EClass base.ecore#//Node" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="to" upperBound="-1" eType="ecore:EClass base.ecore#//Node" />
+  </eClassifiers>
+</ecore:EPackage>

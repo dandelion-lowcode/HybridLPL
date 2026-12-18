@@ -1,0 +1,994 @@
+[
+ {
+  "family": "ParametricHybrid",
+  "k": 18,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 7.7,
+   "family": "ParametricHybrid",
+   "k": 18,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.058855000184848905,
+     "lift": 0.005009499844163656,
+     "capabilities": 0.0033105001784861088,
+     "obligations": 0.014873299980536103,
+     "solve": 0.010243899887427688,
+     "export": 0.13219660008326173
+    },
+    {
+     "load": 0.057503500021994114,
+     "lift": 0.004693999886512756,
+     "capabilities": 0.003943900112062693,
+     "obligations": 0.013443900039419532,
+     "solve": 0.009954399894922972,
+     "export": 0.13334510009735823
+    },
+    {
+     "load": 0.0878277001902461,
+     "lift": 0.0045393998734653,
+     "capabilities": 0.0031747000757604837,
+     "obligations": 0.01455489988438785,
+     "solve": 0.010168500011786819,
+     "export": 0.12789200013503432
+    },
+    {
+     "load": 0.05613779998384416,
+     "lift": 0.004770699888467789,
+     "capabilities": 0.003412500023841858,
+     "obligations": 0.014828399987891316,
+     "solve": 0.010363599983975291,
+     "export": 0.23988749994896352
+    },
+    {
+     "load": 0.14512389991432428,
+     "lift": 0.008196900133043528,
+     "capabilities": 0.004236999899148941,
+     "obligations": 0.036150299943983555,
+     "solve": 0.02946919994428754,
+     "export": 0.4250469000544399
+    },
+    {
+     "load": 0.09578289999626577,
+     "lift": 0.007359700044617057,
+     "capabilities": 0.0037320000119507313,
+     "obligations": 0.018953199964016676,
+     "solve": 0.02016590000130236,
+     "export": 0.21122110006399453
+    },
+    {
+     "load": 0.25961300008930266,
+     "lift": 0.012765000108629465,
+     "capabilities": 0.009350999956950545,
+     "obligations": 0.04221499990671873,
+     "solve": 0.02533120010048151,
+     "export": 0.3690863000229001
+    },
+    {
+     "load": 0.14750740001909435,
+     "lift": 0.009255300043150783,
+     "capabilities": 0.016131100011989474,
+     "obligations": 0.03680210001766682,
+     "solve": 0.022603599820286036,
+     "export": 0.39947089995257556
+    },
+    {
+     "load": 0.1318786998745054,
+     "lift": 0.010904200142249465,
+     "capabilities": 0.007305299863219261,
+     "obligations": 0.02926350012421608,
+     "solve": 0.02684079995378852,
+     "export": 0.23270719987340271
+    },
+    {
+     "load": 0.10471770004369318,
+     "lift": 0.010122499894350767,
+     "capabilities": 0.007620900170877576,
+     "obligations": 0.02094919979572296,
+     "solve": 0.012988600181415677,
+     "export": 0.18872600002214313
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 72,
+    "variables": 18,
+    "tree_size": 2382,
+    "dag_size": 275
+   },
+   "definition_size": {
+    "modules": 19,
+    "features": 19,
+    "classes": 10,
+    "attributes": 9,
+    "references": 9,
+    "mappings": 9,
+    "productions": 0,
+    "production_calls": 0,
+    "reference_sites": 0,
+    "intentions": 9
+   },
+   "valid_configurations": 262144,
+   "solver_calls_per_run": 176,
+   "export": {
+    "completed": true,
+    "clauses": 9,
+    "literals": 18,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "ParametricHybrid",
+  "k": 20,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 6.1,
+   "family": "ParametricHybrid",
+   "k": 20,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.06172499991953373,
+     "lift": 0.005317200208082795,
+     "capabilities": 0.003925499971956015,
+     "obligations": 0.015352699905633926,
+     "solve": 0.010841100011020899,
+     "export": 0.1609424001071602
+    },
+    {
+     "load": 0.06335549987852573,
+     "lift": 0.005034700036048889,
+     "capabilities": 0.004037200007587671,
+     "obligations": 0.017156500136479735,
+     "solve": 0.011221099877730012,
+     "export": 0.18200000002980232
+    },
+    {
+     "load": 0.10336249996908009,
+     "lift": 0.005195300094783306,
+     "capabilities": 0.003880899865180254,
+     "obligations": 0.015330699970945716,
+     "solve": 0.011387200094759464,
+     "export": 0.15942399995401502
+    },
+    {
+     "load": 0.059965600026771426,
+     "lift": 0.0056998999789357185,
+     "capabilities": 0.00356299988925457,
+     "obligations": 0.017061700113117695,
+     "solve": 0.010953400051221251,
+     "export": 0.15749239991419017
+    },
+    {
+     "load": 0.05961810005828738,
+     "lift": 0.005286300089210272,
+     "capabilities": 0.004088199930265546,
+     "obligations": 0.014533000066876411,
+     "solve": 0.011334399925544858,
+     "export": 0.15871399990282953
+    },
+    {
+     "load": 0.06214310019277036,
+     "lift": 0.005117799853906035,
+     "capabilities": 0.004222100134938955,
+     "obligations": 0.014056599931791425,
+     "solve": 0.010318400105461478,
+     "export": 0.148296499857679
+    },
+    {
+     "load": 0.11950500006787479,
+     "lift": 0.0057831997983157635,
+     "capabilities": 0.0038114001508802176,
+     "obligations": 0.01548079983331263,
+     "solve": 0.012893800158053637,
+     "export": 0.18938570003956556
+    },
+    {
+     "load": 0.08837709994986653,
+     "lift": 0.006976100150495768,
+     "capabilities": 0.005433199927210808,
+     "obligations": 0.020872300025075674,
+     "solve": 0.015355800045654178,
+     "export": 0.24909149995073676
+    },
+    {
+     "load": 0.09501369995996356,
+     "lift": 0.007271999958902597,
+     "capabilities": 0.006213000044226646,
+     "obligations": 0.02502239984460175,
+     "solve": 0.016660000197589397,
+     "export": 0.2693014999385923
+    },
+    {
+     "load": 0.10192030016332865,
+     "lift": 0.008592699887230992,
+     "capabilities": 0.00590280001051724,
+     "obligations": 0.1272555000614375,
+     "solve": 0.017038599820807576,
+     "export": 0.2361404001712799
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 80,
+    "variables": 20,
+    "tree_size": 2642,
+    "dag_size": 304
+   },
+   "definition_size": {
+    "modules": 21,
+    "features": 21,
+    "classes": 11,
+    "attributes": 10,
+    "references": 10,
+    "mappings": 10,
+    "productions": 0,
+    "production_calls": 0,
+    "reference_sites": 0,
+    "intentions": 10
+   },
+   "valid_configurations": 1048576,
+   "solver_calls_per_run": 215,
+   "export": {
+    "completed": true,
+    "clauses": 10,
+    "literals": 20,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "ParametricHybrid",
+  "k": 22,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 12.5,
+   "family": "ParametricHybrid",
+   "k": 22,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.08880449994467199,
+     "lift": 0.013262700056657195,
+     "capabilities": 0.009586800122633576,
+     "obligations": 0.03817069996148348,
+     "solve": 0.02165669994428754,
+     "export": 0.4114975999109447
+    },
+    {
+     "load": 0.08884930005297065,
+     "lift": 0.009005999891087413,
+     "capabilities": 0.00539719988591969,
+     "obligations": 0.0228063000831753,
+     "solve": 0.061024999944493175,
+     "export": 0.2711591001134366
+    },
+    {
+     "load": 0.07519109989516437,
+     "lift": 0.007112700026482344,
+     "capabilities": 0.005049200030043721,
+     "obligations": 0.019722600001841784,
+     "solve": 0.014887100085616112,
+     "export": 0.26670599984936416
+    },
+    {
+     "load": 0.20030889986082911,
+     "lift": 0.01943270000629127,
+     "capabilities": 0.013467499986290932,
+     "obligations": 0.07383980019949377,
+     "solve": 0.05006829998455942,
+     "export": 0.7918211999349296
+    },
+    {
+     "load": 0.2568514000158757,
+     "lift": 0.03968910011462867,
+     "capabilities": 0.01611369987949729,
+     "obligations": 0.0631027000490576,
+     "solve": 0.029476800002157688,
+     "export": 0.7179793999530375
+    },
+    {
+     "load": 0.23078180011361837,
+     "lift": 0.1192109000403434,
+     "capabilities": 0.02195740002207458,
+     "obligations": 0.08157299994491041,
+     "solve": 0.059996699914336205,
+     "export": 0.8501510000787675
+    },
+    {
+     "load": 0.24292590003460646,
+     "lift": 0.013765400042757392,
+     "capabilities": 0.0122231999412179,
+     "obligations": 0.06409409991465509,
+     "solve": 0.042616300052031875,
+     "export": 0.59699030010961
+    },
+    {
+     "load": 0.2106724998448044,
+     "lift": 0.01031220005825162,
+     "capabilities": 0.0141569001134485,
+     "obligations": 0.04528659977950156,
+     "solve": 0.04335370007902384,
+     "export": 0.6341125001199543
+    },
+    {
+     "load": 0.2026054000016302,
+     "lift": 0.018924199976027012,
+     "capabilities": 0.01748719997704029,
+     "obligations": 0.04132590000517666,
+     "solve": 0.02456660009920597,
+     "export": 0.38230889989063144
+    },
+    {
+     "load": 0.31815199996344745,
+     "lift": 0.026632699882611632,
+     "capabilities": 0.01592290005646646,
+     "obligations": 0.06040469999425113,
+     "solve": 0.030233300058171153,
+     "export": 0.6709898998960853
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 88,
+    "variables": 22,
+    "tree_size": 2902,
+    "dag_size": 333
+   },
+   "definition_size": {
+    "modules": 23,
+    "features": 23,
+    "classes": 12,
+    "attributes": 11,
+    "references": 11,
+    "mappings": 11,
+    "productions": 0,
+    "production_calls": 0,
+    "reference_sites": 0,
+    "intentions": 11
+   },
+   "valid_configurations": 4194304,
+   "solver_calls_per_run": 258,
+   "export": {
+    "completed": true,
+    "clauses": 11,
+    "literals": 22,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "ParametricHybrid",
+  "k": 24,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 9.7,
+   "family": "ParametricHybrid",
+   "k": 24,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.06556829996407032,
+     "lift": 0.005335900001227856,
+     "capabilities": 0.004763399949297309,
+     "obligations": 0.01719869999215007,
+     "solve": 0.012453200062736869,
+     "export": 0.23526250012218952
+    },
+    {
+     "load": 0.06762290000915527,
+     "lift": 0.005729899974539876,
+     "capabilities": 0.00423419987782836,
+     "obligations": 0.050262700067833066,
+     "solve": 0.01320859999395907,
+     "export": 0.2596789998933673
+    },
+    {
+     "load": 0.07568659982644022,
+     "lift": 0.006731800036504865,
+     "capabilities": 0.004748299950733781,
+     "obligations": 0.021275400184094906,
+     "solve": 0.014660399872809649,
+     "export": 0.25481509999372065
+    },
+    {
+     "load": 0.06551310000941157,
+     "lift": 0.0069200999569147825,
+     "capabilities": 0.004426399944350123,
+     "obligations": 0.01779259997420013,
+     "solve": 0.012864400167018175,
+     "export": 0.2423625998198986
+    },
+    {
+     "load": 0.066977399867028,
+     "lift": 0.007757800165563822,
+     "capabilities": 0.0046178000047802925,
+     "obligations": 0.019430299988016486,
+     "solve": 0.013573999982327223,
+     "export": 0.2912263998296112
+    },
+    {
+     "load": 0.2354164000134915,
+     "lift": 0.023616400081664324,
+     "capabilities": 0.01716289995238185,
+     "obligations": 0.08580009988509119,
+     "solve": 0.05241790018044412,
+     "export": 0.49764580000191927
+    },
+    {
+     "load": 0.11236450006254017,
+     "lift": 0.014910300029441714,
+     "capabilities": 0.007080900017172098,
+     "obligations": 0.03069259994663298,
+     "solve": 0.01970830000936985,
+     "export": 0.6223692998755723
+    },
+    {
+     "load": 0.19454240007326007,
+     "lift": 0.023107700049877167,
+     "capabilities": 0.008982299827039242,
+     "obligations": 0.07180809997953475,
+     "solve": 0.0417321000713855,
+     "export": 0.7962808001320809
+    },
+    {
+     "load": 0.13148700003512204,
+     "lift": 0.1936342001426965,
+     "capabilities": 0.010456399992108345,
+     "obligations": 0.030314099974930286,
+     "solve": 0.0193272999022156,
+     "export": 0.48584520001895726
+    },
+    {
+     "load": 0.1963303000666201,
+     "lift": 0.020798600045964122,
+     "capabilities": 0.011167899938300252,
+     "obligations": 0.034657999873161316,
+     "solve": 0.02062710002064705,
+     "export": 0.6310443000402302
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 96,
+    "variables": 24,
+    "tree_size": 3162,
+    "dag_size": 362
+   },
+   "definition_size": {
+    "modules": 25,
+    "features": 25,
+    "classes": 13,
+    "attributes": 12,
+    "references": 12,
+    "mappings": 12,
+    "productions": 0,
+    "production_calls": 0,
+    "reference_sites": 0,
+    "intentions": 12
+   },
+   "valid_configurations": 16777216,
+   "solver_calls_per_run": 305,
+   "export": {
+    "completed": true,
+    "clauses": 12,
+    "literals": 24,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "SharedCoupledHybrid",
+  "k": 18,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 11.1,
+   "family": "SharedCoupledHybrid",
+   "k": 18,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.08643620018847287,
+     "lift": 0.014151099836453795,
+     "capabilities": 0.011598800076171756,
+     "obligations": 0.07088260003365576,
+     "solve": 0.03583349986001849,
+     "export": 0.46669010003097355
+    },
+    {
+     "load": 0.07711479999125004,
+     "lift": 0.011036999989300966,
+     "capabilities": 0.00861699995584786,
+     "obligations": 0.03223440004512668,
+     "solve": 0.027957000071182847,
+     "export": 0.3387266998179257
+    },
+    {
+     "load": 0.06225820002146065,
+     "lift": 0.010087399976328015,
+     "capabilities": 0.0073587000370025635,
+     "obligations": 0.03233360010199249,
+     "solve": 0.027828600024804473,
+     "export": 0.45524349994957447
+    },
+    {
+     "load": 0.1756122000515461,
+     "lift": 0.020830499939620495,
+     "capabilities": 0.02332370006479323,
+     "obligations": 0.062111400067806244,
+     "solve": 0.039722400018945336,
+     "export": 0.6092768998350948
+    },
+    {
+     "load": 0.10270909988321364,
+     "lift": 0.01729500014334917,
+     "capabilities": 0.013474299805238843,
+     "obligations": 0.05062510003335774,
+     "solve": 0.04327900009229779,
+     "export": 0.5223047998733819
+    },
+    {
+     "load": 0.12517010001465678,
+     "lift": 0.016722399974241853,
+     "capabilities": 0.012365200091153383,
+     "obligations": 0.12878919998183846,
+     "solve": 0.03957929997704923,
+     "export": 0.5031843001488596
+    },
+    {
+     "load": 0.11510659987106919,
+     "lift": 0.030802300199866295,
+     "capabilities": 0.021619899896904826,
+     "obligations": 0.07156009995378554,
+     "solve": 0.06069359998218715,
+     "export": 0.5323696001432836
+    },
+    {
+     "load": 0.10970399994403124,
+     "lift": 0.018387099960818887,
+     "capabilities": 0.011910500004887581,
+     "obligations": 0.04710660013370216,
+     "solve": 0.040413300041109324,
+     "export": 0.5063111998606473
+    },
+    {
+     "load": 0.19804559997282922,
+     "lift": 0.016522799851372838,
+     "capabilities": 0.012941300170496106,
+     "obligations": 0.046276999870315194,
+     "solve": 0.03951689996756613,
+     "export": 0.4647062001749873
+    },
+    {
+     "load": 0.1153883000370115,
+     "lift": 0.017360799945890903,
+     "capabilities": 0.012024899944663048,
+     "obligations": 0.04790020012296736,
+     "solve": 0.039350799983367324,
+     "export": 0.5732968000229448
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 131,
+    "variables": 18,
+    "tree_size": 23150,
+    "dag_size": 750
+   },
+   "definition_size": {
+    "modules": 19,
+    "features": 19,
+    "classes": 18,
+    "attributes": 1,
+    "references": 33,
+    "mappings": 1,
+    "productions": 16,
+    "production_calls": 0,
+    "reference_sites": 16,
+    "intentions": 16
+   },
+   "valid_configurations": 262144,
+   "solver_calls_per_run": 309,
+   "export": {
+    "completed": true,
+    "clauses": 16,
+    "literals": 48,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "SharedCoupledHybrid",
+  "k": 20,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 12.1,
+   "family": "SharedCoupledHybrid",
+   "k": 20,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.06396049982868135,
+     "lift": 0.03960940008983016,
+     "capabilities": 0.008175099967047572,
+     "obligations": 0.03469130001030862,
+     "solve": 0.02796550001949072,
+     "export": 0.3801176999695599
+    },
+    {
+     "load": 0.06401169998571277,
+     "lift": 0.010778299998492002,
+     "capabilities": 0.007824499858543277,
+     "obligations": 0.029726200038567185,
+     "solve": 0.02683040010742843,
+     "export": 0.37830069987103343
+    },
+    {
+     "load": 0.0626530998852104,
+     "lift": 0.011206099996343255,
+     "capabilities": 0.008012500125914812,
+     "obligations": 0.07585739996284246,
+     "solve": 0.026804399909451604,
+     "export": 0.7577885000500828
+    },
+    {
+     "load": 0.23905880004167557,
+     "lift": 0.021209200145676732,
+     "capabilities": 0.015746999997645617,
+     "obligations": 0.11889459984377027,
+     "solve": 0.06863630004227161,
+     "export": 0.7692056999076158
+    },
+    {
+     "load": 0.14597099996171892,
+     "lift": 0.021688199834898114,
+     "capabilities": 0.014228500192984939,
+     "obligations": 0.054337200010195374,
+     "solve": 0.12245569983497262,
+     "export": 0.7628069999627769
+    },
+    {
+     "load": 0.10744930012151599,
+     "lift": 0.022427499992772937,
+     "capabilities": 0.015106800012290478,
+     "obligations": 0.07249649986624718,
+     "solve": 0.0654865000396967,
+     "export": 0.9333937999326736
+    },
+    {
+     "load": 0.0686271998565644,
+     "lift": 0.011978000169619918,
+     "capabilities": 0.008209299994632602,
+     "obligations": 0.03448709985241294,
+     "solve": 0.03012430015951395,
+     "export": 0.4087803999427706
+    },
+    {
+     "load": 0.16287689981982112,
+     "lift": 0.011068799998611212,
+     "capabilities": 0.008066399954259396,
+     "obligations": 0.03347550006583333,
+     "solve": 0.031147200148552656,
+     "export": 0.3984438998159021
+    },
+    {
+     "load": 0.062424000119790435,
+     "lift": 0.011033299844712019,
+     "capabilities": 0.007423000177368522,
+     "obligations": 0.030444599920883775,
+     "solve": 0.02752560004591942,
+     "export": 0.40674939984455705
+    },
+    {
+     "load": 0.15371309989131987,
+     "lift": 0.05014030006714165,
+     "capabilities": 0.03210729989223182,
+     "obligations": 0.19513450004160404,
+     "solve": 0.06767369993031025,
+     "export": 0.6168528001289815
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 147,
+    "variables": 20,
+    "tree_size": 27758,
+    "dag_size": 840
+   },
+   "definition_size": {
+    "modules": 21,
+    "features": 21,
+    "classes": 20,
+    "attributes": 1,
+    "references": 37,
+    "mappings": 1,
+    "productions": 18,
+    "production_calls": 0,
+    "reference_sites": 18,
+    "intentions": 18
+   },
+   "valid_configurations": 1048576,
+   "solver_calls_per_run": 383,
+   "export": {
+    "completed": true,
+    "clauses": 18,
+    "literals": 54,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "SharedCoupledHybrid",
+  "k": 22,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 18.8,
+   "family": "SharedCoupledHybrid",
+   "k": 22,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.10126230004243553,
+     "lift": 0.012374000158160925,
+     "capabilities": 0.009430599864572287,
+     "obligations": 0.03953479998745024,
+     "solve": 0.03297109995037317,
+     "export": 0.5387099001090974
+    },
+    {
+     "load": 0.06220580008812249,
+     "lift": 0.011462399968877435,
+     "capabilities": 0.008303600130602717,
+     "obligations": 0.032784099923446774,
+     "solve": 0.03022449999116361,
+     "export": 0.8176690998952836
+    },
+    {
+     "load": 0.20682389987632632,
+     "lift": 0.022068200167268515,
+     "capabilities": 0.03376719984225929,
+     "obligations": 0.13683640002273023,
+     "solve": 0.07232800009660423,
+     "export": 1.1493601999245584
+    },
+    {
+     "load": 0.13400149997323751,
+     "lift": 0.02547180000692606,
+     "capabilities": 0.014613100094720721,
+     "obligations": 0.07466009980998933,
+     "solve": 0.0538231001701206,
+     "export": 0.818769000004977
+    },
+    {
+     "load": 0.11529770004563034,
+     "lift": 0.11148620001040399,
+     "capabilities": 0.014952300116419792,
+     "obligations": 0.0610063998028636,
+     "solve": 0.049807000206783414,
+     "export": 0.8738280998077244
+    },
+    {
+     "load": 0.18407209985889494,
+     "lift": 0.026034000096842647,
+     "capabilities": 0.031019899994134903,
+     "obligations": 0.06977769988588989,
+     "solve": 0.05399870011024177,
+     "export": 1.0232363999821246
+    },
+    {
+     "load": 0.30850519984960556,
+     "lift": 0.047004800057038665,
+     "capabilities": 0.19790820009075105,
+     "obligations": 0.12310109985992312,
+     "solve": 0.0983047999907285,
+     "export": 1.8674505001399666
+    },
+    {
+     "load": 0.22867900016717613,
+     "lift": 0.049112899927422404,
+     "capabilities": 0.03162859985604882,
+     "obligations": 0.0745939000044018,
+     "solve": 0.052537100156769156,
+     "export": 1.032908400055021
+    },
+    {
+     "load": 0.1548305000178516,
+     "lift": 0.021450999891385436,
+     "capabilities": 0.025355500169098377,
+     "obligations": 0.06553159980103374,
+     "solve": 0.2463182001374662,
+     "export": 1.281419500010088
+    },
+    {
+     "load": 0.10984169994480908,
+     "lift": 0.022826100001111627,
+     "capabilities": 0.025953799951821566,
+     "obligations": 0.14364670007489622,
+     "solve": 0.07891079992987216,
+     "export": 1.2650468000210822
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 163,
+    "variables": 22,
+    "tree_size": 32750,
+    "dag_size": 930
+   },
+   "definition_size": {
+    "modules": 23,
+    "features": 23,
+    "classes": 22,
+    "attributes": 1,
+    "references": 41,
+    "mappings": 1,
+    "productions": 20,
+    "production_calls": 0,
+    "reference_sites": 20,
+    "intentions": 20
+   },
+   "valid_configurations": 4194304,
+   "solver_calls_per_run": 465,
+   "export": {
+    "completed": true,
+    "clauses": 20,
+    "literals": 60,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ },
+ {
+  "family": "SharedCoupledHybrid",
+  "k": 24,
+  "export": {
+   "status": "completed",
+   "wall_seconds": 22.9,
+   "family": "SharedCoupledHybrid",
+   "k": 24,
+   "task": "export",
+   "repetitions": [
+    {
+     "load": 0.09627169999293983,
+     "lift": 0.014040699927136302,
+     "capabilities": 0.010401099920272827,
+     "obligations": 0.04082700004801154,
+     "solve": 0.03490420011803508,
+     "export": 1.065297900000587
+    },
+    {
+     "load": 0.18996650003828108,
+     "lift": 0.050782399950549006,
+     "capabilities": 0.0368240000680089,
+     "obligations": 0.1217803000472486,
+     "solve": 0.0895529999397695,
+     "export": 1.7041476999875158
+    },
+    {
+     "load": 0.19154859986156225,
+     "lift": 0.02426289999857545,
+     "capabilities": 0.01671270001679659,
+     "obligations": 0.06639360007829964,
+     "solve": 0.05272929999046028,
+     "export": 1.133081499952823
+    },
+    {
+     "load": 0.15692629991099238,
+     "lift": 0.03001009998843074,
+     "capabilities": 0.020737700164318085,
+     "obligations": 0.07674229983240366,
+     "solve": 0.14196570008061826,
+     "export": 1.128252600086853
+    },
+    {
+     "load": 0.13038709992542863,
+     "lift": 0.024381000082939863,
+     "capabilities": 0.01926980004645884,
+     "obligations": 0.07200239994563162,
+     "solve": 0.05610119993798435,
+     "export": 0.9765485001262277
+    },
+    {
+     "load": 0.12932379986159503,
+     "lift": 0.03211580007337034,
+     "capabilities": 0.035221599973738194,
+     "obligations": 0.2639860000927001,
+     "solve": 0.07483139983378351,
+     "export": 1.7762706000357866
+    },
+    {
+     "load": 0.23058680002577603,
+     "lift": 0.07763800001703203,
+     "capabilities": 0.03502759989351034,
+     "obligations": 0.10159330000169575,
+     "solve": 0.1000521001406014,
+     "export": 1.7490677000023425
+    },
+    {
+     "load": 0.1998817001003772,
+     "lift": 0.04823029995895922,
+     "capabilities": 0.0374974999576807,
+     "obligations": 0.13269240013323724,
+     "solve": 0.12227900000289083,
+     "export": 2.9205752999987453
+    },
+    {
+     "load": 0.5220890999771655,
+     "lift": 0.0776816001161933,
+     "capabilities": 0.043427699944004416,
+     "obligations": 0.13121420005336404,
+     "solve": 0.13744169985875487,
+     "export": 1.2161169000901282
+    },
+    {
+     "load": 0.0697474000044167,
+     "lift": 0.013725300086662173,
+     "capabilities": 0.009525700006633997,
+     "obligations": 0.04443440004251897,
+     "solve": 0.03527639992535114,
+     "export": 0.6964827999472618
+    }
+   ],
+   "oracle_equivalent": true,
+   "formula": {
+    "obligations": 179,
+    "variables": 24,
+    "tree_size": 38126,
+    "dag_size": 1020
+   },
+   "definition_size": {
+    "modules": 25,
+    "features": 25,
+    "classes": 24,
+    "attributes": 1,
+    "references": 45,
+    "mappings": 1,
+    "productions": 22,
+    "production_calls": 0,
+    "reference_sites": 22,
+    "intentions": 22
+   },
+   "valid_configurations": 16777216,
+   "solver_calls_per_run": 555,
+   "export": {
+    "completed": true,
+    "clauses": 22,
+    "literals": 66,
+    "equivalence": {
+     "soundness": "unsat",
+     "completeness": "unsat",
+     "equivalent": true
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="classdiag_m_FullAssoc" nsURI="http://ClassDiagrams/AML/m_FullAssoc" nsPrefix="classdiag_m_FullAssoc">
+  <eClassifiers xsi:type="ecore:EClass" name="Association">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="roles" lowerBound="2" upperBound="2" eType="ecore:EClass base.ecore#//Role" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="methods" upperBound="-1" eType="ecore:EClass ext_m_c1.ecore#//Method" containment="true" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="ClassDiagramExt_FullAssoc">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="assocs" upperBound="-1" eType="#//Association" containment="true" />
+  </eClassifiers>
+</ecore:EPackage>

@@ -1,0 +1,877 @@
+{
+ "classifiers": [
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EInt"
+     ],
+     "iD": false,
+     "lowerBound": 1,
+     "name": "months",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Person"
+     ],
+     "lowerBound": 1,
+     "name": "person",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": false,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Task"
+     ],
+     "lowerBound": 1,
+     "name": "task",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Effort"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EString"
+     ],
+     "iD": true,
+     "lowerBound": 1,
+     "name": "name",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Person"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EAttribute",
+     "changeable": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eType": [
+      "EDataType",
+      "EString"
+     ],
+     "iD": true,
+     "lowerBound": 1,
+     "name": "name",
+     "ordered": true,
+     "required": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": 1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Task"
+  },
+  {
+   "@": "EClass",
+   "abstract": false,
+   "defaultValue": null,
+   "eGenericSuperTypes": [],
+   "eOperations": [],
+   "eStructuralFeatures": [
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Effort"
+     ],
+     "lowerBound": 0,
+     "name": "efforts",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Person"
+     ],
+     "lowerBound": 0,
+     "name": "people",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    },
+    {
+     "@": "EReference",
+     "changeable": true,
+     "containment": true,
+     "defaultValueLiteral": null,
+     "derived": false,
+     "eGenericType": null,
+     "eOpposite": null,
+     "eType": [
+      "EClass",
+      "Task"
+     ],
+     "lowerBound": 0,
+     "name": "tasks",
+     "ordered": true,
+     "required": false,
+     "resolveProxies": false,
+     "transient": false,
+     "unique": true,
+     "unsettable": false,
+     "upperBound": -1,
+     "volatile": false
+    }
+   ],
+   "eSuperTypes": [],
+   "eTypeParameters": [],
+   "instanceClass": null,
+   "instanceClassName": null,
+   "instanceTypeName": null,
+   "interface": false,
+   "name": "Project"
+  }
+ ],
+ "constraints": [
+  {
+   "@": "UniqueNameConstraint",
+   "attribute": [
+    "EAttribute",
+    "Person.name"
+   ],
+   "context": {
+    "@": "GlobalSelector",
+    "kind": "GLOBAL",
+    "steps": []
+   }
+  },
+  {
+   "@": "UniqueNameConstraint",
+   "attribute": [
+    "EAttribute",
+    "Task.name"
+   ],
+   "context": {
+    "@": "GlobalSelector",
+    "kind": "GLOBAL",
+    "steps": []
+   }
+  }
+ ],
+ "graphical": {
+  "mappings": [
+   {
+    "@": "NodeMapping",
+    "containment": [
+     "EReference",
+     "Project.people"
+    ],
+    "domainClass": [
+     "EClass",
+     "Person"
+    ],
+    "isEndpointEligible": true,
+    "labels": [
+     {
+      "@": "LabelMapping",
+      "attribute": [
+       "EAttribute",
+       "Person.name"
+      ]
+     }
+    ],
+    "style": "ELLIPSE"
+   },
+   {
+    "@": "NodeMapping",
+    "containment": [
+     "EReference",
+     "Project.tasks"
+    ],
+    "domainClass": [
+     "EClass",
+     "Task"
+    ],
+    "isEndpointEligible": true,
+    "labels": [
+     {
+      "@": "LabelMapping",
+      "attribute": [
+       "EAttribute",
+       "Task.name"
+      ]
+     }
+    ],
+    "style": "RECTANGLE"
+   }
+  ],
+  "tools": [
+   {
+    "@": "CreateNode",
+    "initializations": [
+     {
+      "@": "InitializationBinding",
+      "constantValue": null,
+      "feature": [
+       "EAttribute",
+       "Person.name"
+      ],
+      "inputBinding": {
+       "@": "InputBinding",
+       "domain": "STRING"
+      },
+      "sourceKind": "INPUT"
+     }
+    ],
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.people"
+      ],
+      "domainClass": [
+       "EClass",
+       "Person"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Person.name"
+        ]
+       }
+      ],
+      "style": "ELLIPSE"
+     }
+    ]
+   },
+   {
+    "@": "CreateNode",
+    "initializations": [
+     {
+      "@": "InitializationBinding",
+      "constantValue": null,
+      "feature": [
+       "EAttribute",
+       "Task.name"
+      ],
+      "inputBinding": {
+       "@": "InputBinding",
+       "domain": "STRING"
+      },
+      "sourceKind": "INPUT"
+     }
+    ],
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.tasks"
+      ],
+      "domainClass": [
+       "EClass",
+       "Task"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Task.name"
+        ]
+       }
+      ],
+      "style": "RECTANGLE"
+     }
+    ]
+   },
+   {
+    "@": "DeleteTool",
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.people"
+      ],
+      "domainClass": [
+       "EClass",
+       "Person"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Person.name"
+        ]
+       }
+      ],
+      "style": "ELLIPSE"
+     }
+    ]
+   },
+   {
+    "@": "DeleteTool",
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.tasks"
+      ],
+      "domainClass": [
+       "EClass",
+       "Task"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Task.name"
+        ]
+       }
+      ],
+      "style": "RECTANGLE"
+     }
+    ]
+   },
+   {
+    "@": "EditAttribute",
+    "attribute": [
+     "EAttribute",
+     "Person.name"
+    ],
+    "inputBinding": {
+     "@": "InputBinding",
+     "domain": "STRING"
+    },
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.people"
+      ],
+      "domainClass": [
+       "EClass",
+       "Person"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Person.name"
+        ]
+       }
+      ],
+      "style": "ELLIPSE"
+     }
+    ]
+   },
+   {
+    "@": "EditAttribute",
+    "attribute": [
+     "EAttribute",
+     "Task.name"
+    ],
+    "inputBinding": {
+     "@": "InputBinding",
+     "domain": "STRING"
+    },
+    "mapping": [
+     "at",
+     null,
+     {
+      "@": "NodeMapping",
+      "containment": [
+       "EReference",
+       "Project.tasks"
+      ],
+      "domainClass": [
+       "EClass",
+       "Task"
+      ],
+      "isEndpointEligible": true,
+      "labels": [
+       {
+        "@": "LabelMapping",
+        "attribute": [
+         "EAttribute",
+         "Task.name"
+        ]
+       }
+      ],
+      "style": "RECTANGLE"
+     }
+    ]
+   }
+  ]
+ },
+ "integration": {
+  "attachments": [
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "Project.efforts"
+    ],
+    "entryProduction": [
+     "Production",
+     "Effort"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "Project"
+    ]
+   },
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "Project.people"
+    ],
+    "entryProduction": [
+     "Production",
+     "Person"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "Project"
+    ]
+   },
+   {
+    "@": "Attachment",
+    "containment": [
+     "EReference",
+     "Project.tasks"
+    ],
+    "entryProduction": [
+     "Production",
+     "Task"
+    ],
+    "kind": "OWNER",
+    "ownerType": [
+     "EClass",
+     "Project"
+    ]
+   }
+  ],
+  "presentations": [],
+  "scopes": [
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "Person.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Effort"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Effort.person"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "Person"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "ID"
+      ]
+     }
+    ]
+   },
+   {
+    "@": "ScopeBinding",
+    "attachment": null,
+    "namingAttribute": [
+     "EAttribute",
+     "Task.name"
+    ],
+    "scopeExpr": {
+     "@": "GlobalSelector",
+     "kind": "GLOBAL",
+     "steps": []
+    },
+    "site": [
+     "at",
+     [
+      "Production",
+      "Effort"
+     ],
+     {
+      "@": "ReferenceSite",
+      "feature": [
+       "EReference",
+       "Effort.task"
+      ],
+      "multiplicity": "1",
+      "targetType": [
+       "EClass",
+       "Task"
+      ],
+      "terminal": [
+       "TerminalDefinition",
+       "ID"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "textual": {
+  "productions": [
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "effort"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Effort.task"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "Task"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "ID"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "->"
+      },
+      {
+       "@": "ReferenceSite",
+       "feature": [
+        "EReference",
+        "Effort.person"
+       ],
+       "multiplicity": "1",
+       "targetType": [
+        "EClass",
+        "Person"
+       ],
+       "terminal": [
+        "TerminalDefinition",
+        "ID"
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": ":"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "Effort.months"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "INT"
+        ]
+       ]
+      },
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": ";"
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Effort",
+    "semanticType": [
+     "EClass",
+     "Effort"
+    ]
+   },
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "person"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "Person.name"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "ID"
+        ],
+        [
+         "TerminalDefinition",
+         "STRING"
+        ]
+       ]
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Person",
+    "semanticType": [
+     "EClass",
+     "Person"
+    ]
+   },
+   {
+    "@": "Production",
+    "body": {
+     "@": "Sequence",
+     "elements": [
+      {
+       "@": "Keyword",
+       "multiplicity": "1",
+       "value": "task"
+      },
+      {
+       "@": "AttributeAssignment",
+       "feature": [
+        "EAttribute",
+        "Task.name"
+       ],
+       "multiplicity": "1",
+       "operator": "=",
+       "terminals": [
+        [
+         "TerminalDefinition",
+         "ID"
+        ],
+        [
+         "TerminalDefinition",
+         "STRING"
+        ]
+       ]
+      }
+     ],
+     "multiplicity": "1"
+    },
+    "isEntryCandidate": false,
+    "name": "Task",
+    "semanticType": [
+     "EClass",
+     "Task"
+    ]
+   }
+  ],
+  "terminals": [
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "BOOLEAN",
+    "pattern": "/(true|false)/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "ID",
+    "pattern": "/[_a-zA-Z][\\w_]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "INT",
+    "pattern": "/[0-9]+/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": false,
+    "isPredefined": true,
+    "name": "STRING",
+    "pattern": "/\"(\\\\.|[^\"\\\\])*\"/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "SL_COMMENT",
+    "pattern": "/\\/\\/[^\\n\\r]*/"
+   },
+   {
+    "@": "TerminalDefinition",
+    "hidden": true,
+    "isPredefined": true,
+    "name": "WS",
+    "pattern": "/\\s+/"
+   }
+  ]
+ }
+}

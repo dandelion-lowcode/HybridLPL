@@ -1,0 +1,18 @@
+{
+  "family": "project_workloads",
+  "configuration_id": "cfg_5446f7cb",
+  "product_digest": "876afc29120aa7bd27b5e0d626cb372c9c1a640f41cdfc48de7eda688e46e312",
+  "site": "Effort.person#2",
+  "production": "Effort",
+  "reference": "Effort.person",
+  "binding": "sb_mod_textual_efforts_Effort.person#2",
+  "package": "domain.ecore",
+  "model": "model.xmi",
+  "language": "../language.json",
+  "nsURI": "https://hlpl.org/products/project_workloads/cfg_5446f7cb/1.0",
+  "context_path": "3",
+  "target_path": "1",
+  "claimed_kind": "lexical",
+  "constructed_object_count": 4,
+  "constructed_bound": 5
+}

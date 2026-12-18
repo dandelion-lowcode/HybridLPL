@@ -1,0 +1,16 @@
+@namespace(uri="https://hlpl.org/examples/statemachine", prefix="stat")
+package statemachine;
+
+class StateMachine {
+  val State[*] states;
+  val Transition[*] transitions;
+}
+
+class State {
+  id attr String[1] name;
+}
+
+class Transition {
+  ref State[1] source;
+  ref State[1] target;
+}

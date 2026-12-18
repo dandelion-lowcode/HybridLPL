@@ -1,0 +1,12 @@
+features
+    GuardedWorkflowsModular
+        optional
+            GraphicalActivities
+            TextualVars
+            Guards
+            GraphicalGuards
+            TextualGuards
+            QuotedReferences
+
+constraints
+    QuotedReferences => TextualGuards

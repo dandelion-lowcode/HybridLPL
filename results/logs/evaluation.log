@@ -1,0 +1,188 @@
+[
+  {
+    "family": "statemachine_hier",
+    "configurations": 36,
+    "counts": {
+      "flat": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "incompatible": 17,
+      "disagreements": 0,
+      "compatible": 19
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 12
+  },
+  {
+    "family": "statemachine_extended",
+    "configurations": 84,
+    "counts": {
+      "flat": 84,
+      "wellFormed": 84,
+      "exact": 84,
+      "incompatible": 41,
+      "disagreements": 0,
+      "compatible": 43
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 28
+  },
+  {
+    "family": "project_workloads",
+    "configurations": 36,
+    "counts": {
+      "flat": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "incompatible": 17,
+      "disagreements": 0,
+      "compatible": 19
+    },
+    "witness_sizes": [
+      4
+    ],
+    "witnesses": 12
+  },
+  {
+    "family": "guarded_workflows",
+    "configurations": 32,
+    "counts": {
+      "flat": 0,
+      "wellFormed": 32,
+      "exact": 0,
+      "incompatible": 20,
+      "disagreements": 0,
+      "undetermined": 3,
+      "compatible": 9
+    },
+    "witness_sizes": [],
+    "witnesses": 0
+  },
+  {
+    "family": "guarded_workflows_modular",
+    "configurations": 48,
+    "counts": {
+      "flat": 48,
+      "wellFormed": 28,
+      "exact": 28,
+      "incompatible": 24,
+      "disagreements": 0,
+      "illFormed": 20,
+      "structural_disagreements": 0,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      5
+    ],
+    "witnesses": 8
+  },
+  {
+    "family": "statemachine_no_unique",
+    "configurations": 36,
+    "counts": {
+      "flat": 36,
+      "wellFormed": 36,
+      "exact": 36,
+      "incompatible": 32,
+      "disagreements": 0,
+      "compatible": 4
+    },
+    "witness_sizes": [
+      3,
+      4
+    ],
+    "witnesses": 48
+  },
+  {
+    "family": "statemachine_nested",
+    "configurations": 46,
+    "counts": {
+      "flat": 46,
+      "wellFormed": 46,
+      "exact": 46,
+      "incompatible": 28,
+      "disagreements": 0,
+      "compatible": 18
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 16
+  },
+  {
+    "family": "statemachine_guarded",
+    "configurations": 96,
+    "counts": {
+      "flat": 96,
+      "wellFormed": 84,
+      "exact": 84,
+      "incompatible": 55,
+      "disagreements": 0,
+      "compatible": 29,
+      "illFormed": 12,
+      "structural_disagreements": 0
+    },
+    "witness_sizes": [
+      3
+    ],
+    "witnesses": 32
+  }
+]
+{"family": "statemachine_hier", "domain": "state machines", "role": "original (hierarchical feature model)", "valid": 36, "composition_failures": 0, "structural_failures": 0, "well_formed": 36, "exact_fragment": 36, "compatible": 19, "incompatible": 17, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 6, "validated_witnesses": 12}
+{"family": "statemachine_extended", "domain": "state machines", "role": "extension", "valid": 84, "composition_failures": 0, "structural_failures": 0, "well_formed": 84, "exact_fragment": 84, "compatible": 43, "incompatible": 41, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 14, "validated_witnesses": 28}
+{"family": "statemachine_no_unique", "domain": "state machines", "role": "mutation", "valid": 36, "composition_failures": 0, "structural_failures": 0, "well_formed": 36, "exact_fragment": 36, "compatible": 4, "incompatible": 32, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 24, "validated_witnesses": 48}
+{"family": "statemachine_nested", "domain": "state machines", "role": "extension (nested variability)", "valid": 46, "composition_failures": 0, "structural_failures": 0, "well_formed": 46, "exact_fragment": 46, "compatible": 18, "incompatible": 28, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 8, "validated_witnesses": 16}
+{"family": "statemachine_guarded", "domain": "state machines", "role": "extension (domain variability)", "valid": 96, "composition_failures": 0, "structural_failures": 12, "well_formed": 84, "exact_fragment": 84, "compatible": 29, "incompatible": 67, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 16, "validated_witnesses": 32}
+{"family": "project_workloads", "domain": "project workloads", "role": "original", "valid": 36, "composition_failures": 0, "structural_failures": 0, "well_formed": 36, "exact_fragment": 36, "compatible": 19, "incompatible": 17, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 6, "validated_witnesses": 12}
+{"family": "guarded_workflows", "domain": "guarded workflows", "role": "original", "valid": 32, "composition_failures": 0, "structural_failures": 0, "well_formed": 32, "exact_fragment": 0, "compatible": 9, "incompatible": 20, "undetermined": 3, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 0, "validated_witnesses": 0}
+{"family": "guarded_workflows_modular", "domain": "guarded workflows", "role": "extension (modular guards)", "valid": 48, "composition_failures": 0, "structural_failures": 20, "well_formed": 28, "exact_fragment": 28, "compatible": 4, "incompatible": 44, "undetermined": 0, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 8, "validated_witnesses": 8}
+{"family": "TOTAL", "domain": "", "role": "", "valid": 414, "composition_failures": 0, "structural_failures": 32, "well_formed": 382, "exact_fragment": 350, "compatible": 145, "incompatible": 266, "undetermined": 3, "unsupported": 0, "direct_vs_symbolic_disagreements": 0, "prototype_vs_reference_disagreements": 0, "witness_bearing_configurations": 82, "validated_witnesses": 156}
+OK  property negative (test catalog) | baseline | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | class-absent-from-every-notation | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | representation-in-disabled-module | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | attribute-absent-from-every-notation | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | sole-textual-representation-unreachable | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | several-alternative-representations-one-suffices | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | lexical-mismatch-in-flat-schema | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | repair-by-quoted-references | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | repair-by-identifier-names | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | name-uniqueness-removed | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | naming-presence-not-forced | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | no-binding-for-active-site | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | failed-condition-outside-flat-fragment-is-undetermined | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | extra-root-containment-role-stays-in-fragment | INCOMPATIBLE -> INCOMPATIBLE 
+OK  property negative (test catalog) | abstract-class-leaves-fragment | UNDETERMINED -> UNDETERMINED 
+OK  property negative (test catalog) | duplicate-binding-leaves-exact-fragment-only | COMPATIBLE -> COMPATIBLE 
+OK  property negative (test catalog) | same-schema-outside-fragment-compatible-when-repaired | COMPATIBLE -> COMPATIBLE 
+OK  structural | conflicting-simultaneous-refinements | INCOMPATIBLE -> INCOMPATIBLE 
+OK  structural | attachment-targets-a-containment-of-the-wrong-type | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | assignment-of-a-mandatory-attribute-removed | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | mandatory-initialization-split-across-incomplete-constructors | INCOMPATIBLE -> INCOMPATIBLE 
+OK  initialization | split-initialization-under-the-at-least-one-intention | INCOMPATIBLE -> INCOMPATIBLE 
+OK  addressability | required-site-absent | INCOMPATIBLE -> INCOMPATIBLE 
+OK  addressability | required-site-present-control | COMPATIBLE -> COMPATIBLE 
+OK  addressability | second-containment-role-to-the-same-class | UNSUPPORTED -> UNSUPPORTED 
+OK  addressability | unsupported-scope-kind | UNSUPPORTED -> UNSUPPORTED 
+26/26 match the expectation
+{"case": "coverage only: guard initialized by a constant, not displayed", "prototype": "INCOMPATIBLE", "translation_limits": ["constant initializers recorded as initialized attributes"], "reference": "INCOMPATIBLE", "exact": true, "agree": true}
+{"case": "repair: guard displayed", "prototype": "COMPATIBLE", "translation_limits": ["constant initializers recorded as initialized attributes"], "reference": "COMPATIBLE", "exact": true, "agree": true}
+{"case": "constructor omits mandatory name, no default", "prototype": "INCOMPATIBLE", "translation_limits": [], "reference": "INCOMPATIBLE", "exact": true, "agree": true}
+{"case": "constructor omits mandatory name, declared default", "prototype": "COMPATIBLE", "translation_limits": [], "reference": "COMPATIBLE", "exact": true, "agree": true}
+{"case": "identifier references, name without default", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "agree": true}
+{"case": "identifier references, defaulted naming attribute", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "agree": true}
+{"case": "explicit attribute intention, attribute not represented", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "agree": true}
+{"case": "explicit attribute intention, attribute represented", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "agree": true}
+{"case": "reference to the root named without a key", "prototype": "COMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "COMPATIBLE", "exact": true, "agree": true}
+{"case": "reference to the root, optional root name", "prototype": "INCOMPATIBLE", "translation_limits": ["unused auxiliary terminals erased"], "reference": "INCOMPATIBLE", "exact": true, "agree": true}
+{"family": "statemachine_hier", "valid": 36, "composed": 36, "compatible": 19, "distinct": 19, "distinct_superseded": 14, "modular_relevant": 39, "modular_full": 39, "separate": 532, "separate_configs": 532, "overhead": 21, "modular_intentions": 6, "separate_intentions": 114, "reduction_direct": 0.9267, "reduction_with_overhead": 0.8872, "reduction_with_overhead_and_intentions": 0.8978, "reduction_configs": 0.9267, "reduction_full": 0.9267, "modular_relevant_keys": 36, "modular_full_keys": 36}
+{"family": "statemachine_extended", "valid": 84, "composed": 84, "compatible": 43, "distinct": 43, "distinct_superseded": 32, "modular_relevant": 41, "modular_full": 41, "separate": 1240, "separate_configs": 1240, "overhead": 20, "modular_intentions": 6, "separate_intentions": 258, "reduction_direct": 0.9669, "reduction_with_overhead": 0.9508, "reduction_with_overhead_and_intentions": 0.9553, "reduction_configs": 0.9669, "reduction_full": 0.9669, "modular_relevant_keys": 38, "modular_full_keys": 38}
+{"family": "project_workloads", "valid": 36, "composed": 36, "compatible": 19, "distinct": 19, "distinct_superseded": 14, "modular_relevant": 60, "modular_full": 60, "separate": 844, "separate_configs": 844, "overhead": 20, "modular_intentions": 8, "separate_intentions": 152, "reduction_direct": 0.9289, "reduction_with_overhead": 0.9052, "reduction_with_overhead_and_intentions": 0.9116, "reduction_configs": 0.9289, "reduction_full": 0.9289, "modular_relevant_keys": 57, "modular_full_keys": 57}
+{"family": "guarded_workflows", "valid": 32, "composed": 32, "compatible": 9, "distinct": 9, "distinct_superseded": 6, "modular_relevant": 52, "modular_full": 52, "separate": 403, "separate_configs": 403, "overhead": 17, "modular_intentions": 7, "separate_intentions": 63, "reduction_direct": 0.871, "reduction_with_overhead": 0.8288, "reduction_with_overhead_and_intentions": 0.8369, "reduction_configs": 0.871, "reduction_full": 0.871, "modular_relevant_keys": 49, "modular_full_keys": 49}
+{"family": "guarded_workflows_modular", "valid": 48, "composed": 48, "compatible": 4, "distinct": 4, "distinct_superseded": 4, "modular_relevant": 59, "modular_full": 59, "separate": 177, "separate_configs": 177, "overhead": 15, "modular_intentions": 8, "separate_intentions": 28, "reduction_direct": 0.6667, "reduction_with_overhead": 0.5819, "reduction_with_overhead_and_intentions": 0.6, "reduction_configs": 0.6667, "reduction_full": 0.6667, "modular_relevant_keys": 56, "modular_full_keys": 56}
+{"family": "statemachine_no_unique", "valid": 36, "composed": 36, "compatible": 4, "distinct": 4, "distinct_superseded": 4, "modular_relevant": 27, "modular_full": 38, "separate": 89, "separate_configs": 89, "overhead": 18, "modular_intentions": 6, "separate_intentions": 24, "reduction_direct": 0.6966, "reduction_with_overhead": 0.4944, "reduction_with_overhead_and_intentions": 0.5487, "reduction_configs": 0.6966, "reduction_full": 0.573, "modular_relevant_keys": 26, "modular_full_keys": 35}
+{"family": "statemachine_nested", "valid": 46, "composed": 46, "compatible": 18, "distinct": 14, "distinct_superseded": 14, "modular_relevant": 39, "modular_full": 39, "separate": 383, "separate_configs": 472, "overhead": 23, "modular_intentions": 6, "separate_intentions": 84, "reduction_direct": 0.8982, "reduction_with_overhead": 0.8381, "reduction_with_overhead_and_intentions": 0.8544, "reduction_configs": 0.9174, "reduction_full": 0.8982, "modular_relevant_keys": 36, "modular_full_keys": 36}
+{"family": "statemachine_guarded", "valid": 96, "composed": 96, "compatible": 29, "distinct": 29, "distinct_superseded": 22, "modular_relevant": 47, "modular_full": 47, "separate": 853, "separate_configs": 853, "overhead": 25, "modular_intentions": 6, "separate_intentions": 174, "reduction_direct": 0.9449, "reduction_with_overhead": 0.9156, "reduction_with_overhead_and_intentions": 0.9241, "reduction_configs": 0.9449, "reduction_full": 0.9449, "modular_relevant_keys": 39, "modular_full_keys": 39}

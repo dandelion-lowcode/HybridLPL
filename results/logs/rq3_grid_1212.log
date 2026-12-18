@@ -1,0 +1,260 @@
+ERROR:root:Syntax error at line 4, column 0: mismatched input '\n' expecting '<INDENT>'
+== ParametricHybrid k=2
+   symbolic: completed 1.8
+   export: completed 1.6
+   exhaustive: completed 1.3
+   memory: completed 0.9
+   heap: completed 1.2
+== ParametricHybrid k=4
+   symbolic: completed 1.8
+   export: completed 1.8
+   exhaustive: completed 1.6
+   memory: completed 0.9
+   heap: completed 1.0
+== SharedCoupledHybrid k=4
+   symbolic: completed 1.8
+   export: completed 2.1
+   exhaustive: completed 1.7
+   memory: completed 1.0
+   heap: completed 1.1
+== SharedCoupledHybrid k=5
+   symbolic: completed 1.8
+   export: completed 2.1
+   exhaustive: completed 2.2
+   memory: completed 0.9
+   heap: completed 1.1
+== ParametricHybrid k=6
+   symbolic: completed 1.7
+   export: completed 2.0
+   exhaustive: completed 2.4
+   memory: completed 0.9
+   heap: completed 1.2
+== SharedCoupledHybrid k=6
+   symbolic: completed 1.9
+   export: completed 2.4
+   exhaustive: completed 3.4
+   memory: completed 0.9
+   heap: completed 1.2
+== SharedCoupledHybrid k=7
+   symbolic: completed 2.0
+   export: completed 2.5
+   exhaustive: completed 6.2
+   memory: completed 0.9
+   heap: completed 1.1
+== ParametricHybrid k=8
+   symbolic: completed 1.8
+   export: completed 2.5
+   exhaustive: completed 7.6
+   memory: completed 0.9
+   heap: completed 1.1
+== SharedCoupledHybrid k=8
+   symbolic: completed 2.1
+   export: completed 2.9
+   exhaustive: completed 11.7
+   memory: completed 1.0
+   heap: completed 1.3
+== SharedCoupledHybrid k=9
+   symbolic: completed 2.1
+   export: completed 3.2
+   exhaustive: completed 15.0
+   memory: completed 1.1
+   heap: completed 1.2
+== ParametricHybrid k=10
+   symbolic: completed 1.8
+   export: completed 2.4
+   exhaustive: completed 20.4
+   memory: completed 1.1
+   heap: completed 1.2
+== SharedCoupledHybrid k=10
+   symbolic: completed 2.4
+   export: completed 3.6
+   exhaustive: completed 32.0
+   memory: completed 1.0
+   heap: completed 1.4
+== SharedCoupledHybrid k=11
+   symbolic: completed 2.3
+   export: completed 4.1
+   exhaustive: completed 68.0
+   memory: completed 1.0
+   heap: completed 1.2
+== ParametricHybrid k=12
+   symbolic: completed 1.9
+   export: completed 2.9
+   exhaustive: completed 80.7
+   memory: completed 1.0
+   heap: completed 1.2
+== SharedCoupledHybrid k=12
+   symbolic: completed 2.6
+   export: completed 4.7
+   exhaustive: completed 67.5
+   memory: completed 1.0
+   heap: completed 1.5
+== SharedCoupledHybrid k=13
+   symbolic: completed 2.5
+   export: completed 5.0
+   exhaustive: completed 146.9
+   memory: completed 1.3
+   heap: completed 1.5
+== ParametricHybrid k=14
+   symbolic: completed 2.0
+   export: completed 3.4
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.1
+== SharedCoupledHybrid k=14
+   symbolic: completed 2.7
+   export: completed 5.7
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.4
+== SharedCoupledHybrid k=15
+   symbolic: completed 2.8
+   export: completed 6.4
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.3
+== ParametricHybrid k=16
+   symbolic: completed 2.1
+   export: completed 3.7
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.2
+== SharedCoupledHybrid k=16
+   symbolic: completed 2.9
+   export: completed 7.2
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.4
+== SharedCoupledHybrid k=17
+   symbolic: completed 3.0
+   export: completed 7.4
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.3
+== ParametricHybrid k=18
+   symbolic: completed 2.2
+   export: completed 4.2
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.4
+== SharedCoupledHybrid k=18
+   symbolic: completed 2.9
+   export: completed 8.3
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.3
+== SharedCoupledHybrid k=19
+   symbolic: completed 3.0
+   export: completed 8.9
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.6
+== ParametricHybrid k=20
+   symbolic: completed 2.0
+   export: completed 4.7
+   exhaustive: not_attempted 
+   memory: completed 0.9
+   heap: completed 1.2
+== SharedCoupledHybrid k=20
+   symbolic: completed 3.0
+   export: completed 9.7
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.6
+== SharedCoupledHybrid k=21
+   symbolic: completed 2.9
+   export: completed 10.7
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.6
+== ParametricHybrid k=22
+   symbolic: completed 2.2
+   export: completed 5.3
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.2
+== SharedCoupledHybrid k=22
+   symbolic: completed 3.1
+   export: completed 11.8
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.5
+== SharedCoupledHybrid k=23
+   symbolic: completed 3.2
+   export: completed 12.8
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.5
+== ParametricHybrid k=24
+   symbolic: completed 2.2
+   export: completed 6.2
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.3
+== SharedCoupledHybrid k=24
+   symbolic: completed 3.7
+   export: completed 14.0
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.6
+== ParametricHybrid k=32
+   symbolic: completed 2.5
+   export: completed 9.9
+   exhaustive: not_attempted 
+   memory: completed 1.0
+   heap: completed 1.4
+== SharedCoupledHybrid k=32
+   symbolic: completed 3.9
+   export: completed 25.4
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.7
+== ParametricHybrid k=48
+   symbolic: completed 2.9
+   export: completed 21.2
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.4
+== SharedCoupledHybrid k=48
+   symbolic: completed 6.1
+   export: completed 65.5
+   exhaustive: not_attempted 
+   memory: completed 1.3
+   heap: completed 2.1
+== ParametricHybrid k=64
+   symbolic: completed 3.6
+   export: completed 40.1
+   exhaustive: not_attempted 
+   memory: completed 1.1
+   heap: completed 1.6
+== SharedCoupledHybrid k=64
+   symbolic: completed 7.2
+   export: completed 55.9
+   exhaustive: not_attempted 
+   memory: completed 1.3
+   heap: completed 2.4
+== corpus:merlin-a/StateMachines k=0
+   symbolic: completed 11.4
+   export: completed 10.6
+   exhaustive: timed_out 900.0
+   memory: completed 2.5
+   heap: not_attempted 
+== corpus:capone-pl/Automata k=0
+   symbolic: completed 12.8
+   export: completed 14.4
+   exhaustive: completed 640.1
+   memory: completed 5.1
+   heap: not_attempted 
+== corpus:merlin-a/Relational k=0
+   symbolic: completed 15.0
+   export: completed 23.0
+   exhaustive: completed 156.6
+   memory: completed 1.7
+   heap: not_attempted 
+== corpus:merlin-tse/RoleBasedModelling k=0
+   symbolic: completed 12.9
+   export: completed 13.2
+   exhaustive: not_attempted 
+   memory: completed 2.2
+   heap: not_attempted 
+done

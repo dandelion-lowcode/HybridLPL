@@ -1,0 +1,88 @@
+// Running example with guards, two-feature design (Guards, GuardInput), distinct-name form: mutually
+// exclusive modules use distinct mapping ids and production names. No root (models are forests);
+// State.name is an Ecore iD key; attach and scope are inferred. Same outcomes as ../compact/.
+family statemachine
+metamodel "base.ecore"
+features "family.uvl"
+represent State
+represent State.name
+represent Transition
+initialize State by at least one operation
+initialize Transition by every operation
+address Transition.source at every site
+address Transition.target at every site
+
+module mod_domain_guards {
+  import classifiers TransitionExt_0 from "ext_mod_domain_guards.ecore"
+  extend Transition from TransitionExt_0.guard
+  represent Transition.guard
+}
+
+module mod_graphical_states {
+  node state_node for State in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create state_node { .name from input STRING }
+  edit state_node.name from input STRING
+  delete state_node
+}
+
+module mod_graphical_transitions {
+  edge transition_edge for Transition in StateMachine.transitions {
+    .source -> .target
+  }
+  create transition_edge {
+    .source -> .target
+  }
+  delete transition_edge
+}
+
+module mod_graphical_guarded_transitions {
+  edge guarded_transition_edge for Transition in StateMachine.transitions {
+    .source -> .target
+  }
+  create guarded_transition_edge {
+    .source -> .target
+    .guard from input STRING
+  }
+  delete guarded_transition_edge
+}
+
+module mod_textual_states {
+  grammar "mod_textual_states.langium"
+}
+
+module mod_textual_transitions {
+  grammar "mod_textual_transitions.langium"
+}
+
+module mod_textual_guarded_transitions {
+  grammar "mod_textual_guarded_transitions.langium"
+}
+
+module mod_identifier_names {
+  restrict State.name to ID
+}
+
+module mod_quoted_references {
+  replace terminal Transition.source with STRING
+  replace terminal Transition.target with STRING
+}
+
+module mod_quoted_guarded_references {
+  replace terminal GuardedTransition.source with STRING
+  replace terminal GuardedTransition.target with STRING
+}
+
+activate mod_domain_guards when Guards
+activate mod_graphical_states when Graphical
+activate mod_graphical_transitions when GraphicalTransitions & !GuardInput
+activate mod_graphical_guarded_transitions when GuardInput
+activate mod_textual_states when TextualStates
+activate mod_textual_transitions when TextualTransitions & !Guards
+activate mod_textual_guarded_transitions when TextualTransitions & Guards
+activate mod_identifier_names when IdentifierNames
+activate mod_quoted_references when QuotedReferences & !Guards
+activate mod_quoted_guarded_references when QuotedReferences & Guards

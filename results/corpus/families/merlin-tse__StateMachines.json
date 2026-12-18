@@ -1,0 +1,2593 @@
+{
+ "key": "merlin-tse/StateMachines",
+ "source": "merlin-tse",
+ "sid": "D4",
+ "label": "StateMachines",
+ "display": "StateMachines",
+ "sampled": false,
+ "adapted": false,
+ "source_features": 3,
+ "classes": 5,
+ "symbolic_seconds": 0.16,
+ "symbolic_satisfiable": {
+  "UNSUPPORTED": false,
+  "INCOMPATIBLE": true,
+  "UNDETERMINED": true,
+  "COMPATIBLE": true
+ },
+ "export_seconds": 0.04,
+ "clauses": {
+  "total": 1,
+  "by_origin": {
+   "source_and_port": 1
+  },
+  "items": {
+   "source_and_port": [
+    "!TextualCore | Executable | IdentifierNames | QuotedReferences"
+   ]
+  },
+  "by_cause": {
+   "limit": 0,
+   "port": 1,
+   "source": 0,
+   "none": 0
+  },
+  "items_by_cause": {
+   "limit": [],
+   "port": [
+    "!TextualCore | Executable | IdentifierNames | QuotedReferences"
+   ],
+   "source": [],
+   "none": []
+  }
+ },
+ "valid_configurations": 50,
+ "evaluated_configurations": 50,
+ "module_sets": 50,
+ "ill_formed": 0,
+ "well_formed": 50,
+ "exact": 20,
+ "exact_outside_reasons": {
+  "schema not realizable: class 'Initial' uses inheritance": 30
+ },
+ "outcomes": {
+  "COMPATIBLE": 40,
+  "INCOMPATIBLE": 4,
+  "UNDETERMINED": 6
+ },
+ "outcomes_module_sets": {
+  "COMPATIBLE": 40,
+  "INCOMPATIBLE": 4,
+  "UNDETERMINED": 6
+ },
+ "symbolic_product_disagreements": 0,
+ "disagreement_examples": [],
+ "failing_properties": {
+  "none": 46,
+  "addressability": 4
+ },
+ "addressability_kinds": {
+  "lexical": 4
+ },
+ "addressability_kinds_undetermined": {
+  "lexical": 6
+ },
+ "addressability_examples": {
+  "lexical": {
+   "representative": [
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "txt_Base"
+   ],
+   "findings": [
+    "site 'Transition.src#1': site 'Transition.src#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.tar#2': site 'Transition.tar#2' accepts 'ID' but 'State.name' admits 'STRING'"
+   ]
+  },
+  "undetermined_lexical": {
+   "representative": [
+    "Executable",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "findings": [
+    "site 'Transition.src#1': site 'Transition.src#1' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'Transition.tar#2': site 'Transition.tar#2' accepts 'ID' but 'State.name' admits 'STRING'",
+    "site 'FSM_m_Executable.current#1': site 'FSM_m_Executable.current#1' accepts 'ID' but 'State.name' admits 'STRING'"
+   ]
+  }
+ },
+ "structural_messages": {},
+ "structural_examples": {},
+ "unmatched_findings": {},
+ "unbound_named_targets": {},
+ "rq1": {
+  "compatible_configurations": 40,
+  "distinct_compatible": 40,
+  "domain": {
+   "source_configurations": 5,
+   "module_sets": 5,
+   "ill_formed_configurations": 0,
+   "ill_formed_messages": {},
+   "ill_formed_examples": {},
+   "distinct_domain_products": 5,
+   "modular": 14,
+   "separate": 58,
+   "reduction": 0.7586
+  },
+  "notation": {
+   "modular": 123,
+   "separate": 1955,
+   "reduction": 0.9371
+  },
+  "total": {
+   "modular_units": 138,
+   "overhead": 36,
+   "overhead_breakdown": {
+    "VO1": 8,
+    "VO2": 2,
+    "VO3": 20,
+    "VO4": 0,
+    "VO5": 3,
+    "VO6": 3
+   },
+   "modular_intentions": 11,
+   "modular": 185,
+   "separate_units": 2444,
+   "separate_intentions": 360,
+   "separate": 2804,
+   "reduction": 0.934
+  },
+  "all_valid": {
+   "modular": 185,
+   "separate": 3565
+  },
+  "shared": {
+   "units_shared": 138,
+   "units_authored": 138,
+   "share": 1.0
+  },
+  "editors": {
+   "products": 40,
+   "generated": 40,
+   "within_runtime_limits": 22,
+   "runtime_limit_examples": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'Final'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'State'"
+   ]
+  },
+  "relevant_modules": [
+   "Base",
+   "gra_Base",
+   "gra_m_Executable",
+   "gra_m_Executable_m_Hierarchical",
+   "gra_m_Hierarchical",
+   "gra_m_Timed",
+   "ids_Base",
+   "int_m_Executable",
+   "int_m_Executable_m_Hierarchical",
+   "int_m_Hierarchical",
+   "m_Executable",
+   "m_Hierarchical",
+   "m_Timed",
+   "quo_Base",
+   "quo_m_Executable",
+   "txt_Base",
+   "txt_m_Executable",
+   "txt_m_Executable_m_Hierarchical",
+   "txt_m_Hierarchical",
+   "txt_m_Timed",
+   "txt_m_Timed_2"
+  ],
+  "categories_modular": {
+   "AS1": 5,
+   "AS2": 2,
+   "AS3": 6,
+   "AS4": 2,
+   "GR1": 8,
+   "GR2": 1,
+   "GR3": 8,
+   "GR4": 20,
+   "GR5": 8,
+   "TX1": 9,
+   "TX2": 9,
+   "TX3": 3,
+   "TX4": 0,
+   "TX5": 33,
+   "TX6": 6,
+   "IN1": 15,
+   "IN2": 3,
+   "IN3": 0
+  },
+  "categories_separate": {
+   "AS1": 168,
+   "AS2": 48,
+   "AS3": 208,
+   "AS4": 65,
+   "GR1": 90,
+   "GR2": 25,
+   "GR3": 100,
+   "GR4": 320,
+   "GR5": 140,
+   "TX1": 162,
+   "TX2": 102,
+   "TX3": 78,
+   "TX4": 0,
+   "TX5": 582,
+   "TX6": 56,
+   "IN1": 222,
+   "IN2": 78,
+   "IN3": 0
+  }
+ },
+ "distinct_products": {
+  "bdf8820a54a7247cfbf924f98d0f88398f73fba69938d23f6a8b20dda4945bbd": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "cdcbf4929020eefd39d31579029a5a07b8440b746e8da7d5e16f313c1a722edf": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "e5c8bb58760b3323eaeeef1b3321a4d70f8937c665a79fb5f597eb28398a57d4": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "b4b186e8900975e2126502d587f7b1a61f7b36e367016093dc8635584ed6543f": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "b6d97da31000cffc245b9d8c3deceea1f6ada0e9a69f0ef4636c46d1ae2b7641": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "cb4397513ce9d24c0b4cf15e4be86ad1f4f91d8a5c2eb07b3ea908cc8554d021": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G0",
+    "G1"
+   ],
+   "editor_error": null
+  },
+  "44f1284e0f44718aec7c872036258b118984470b4cdc8d874c7db6da02944972": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "44a93b07c6632c099af8d4b83a3249920263bb7898beaee3d1db8922a3d7f1ef": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G2",
+    "G3"
+   ],
+   "editor_error": null
+  },
+  "ce6c5d2d20a09809e47a0ab855fa3abd7980752d50edd2af602c3ada5f24783a": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "36785dd717b7779798c4af1e4905ec716fb7341f7c09df8e4ba33573eec0b1df": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "9fbf8c0f8bc0fa68dc578ed169033ca48998a3a436912458f60d95c5b78d81b9": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4",
+    "G5",
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "2996ef6f2b31100f10e8aab61ba9d5589fcaf1431f2600e01fdd1aa495972c73": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7",
+    "G8",
+    "G9"
+   ],
+   "editor_error": null
+  },
+  "7eb4e2fee585492d442a0ac9b63f7014fcffd9e4275dc5634dc7857302e0d840": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7",
+    "G8",
+    "G9"
+   ],
+   "editor_error": null
+  },
+  "26b22c5006db5e35019366ff56ce5942b396621b9718a74bd6f15f41827cd342": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G4",
+    "G5",
+    "G6"
+   ],
+   "editor_error": null
+  },
+  "828d0e431ff8db5f54bda65c350729ac75fb40bc96b62390d0a25c6dbb9da946": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7",
+    "G8",
+    "G9"
+   ],
+   "editor_error": null
+  },
+  "2312eb64ca4ba3ca9aaccab4f9ad72175dbefc7db42f445e7a0691785a065c54": {
+   "intentions": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [
+    "G7",
+    "G8",
+    "G9"
+   ],
+   "editor_error": null
+  },
+  "cb4965bafa6ec113c1c80228f2887c32b82bf8c8f7c594602e19e514a788844f": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "int_m_Executable",
+    "m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "26165c829a680334afda2c732923c0812fd80a274a01374a7b27ed4aeb7395d0": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "b22b8a18b8fdc62d95a4b581408dbc6fccdedb81cca99c777d3e085b84e7edfb": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G10",
+    "G11"
+   ],
+   "editor_error": null
+  },
+  "003fcb8a9825763bd7a31e310ea22a827979bb3b8fdd7e15496db5c69e743d5f": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "e88ad30a350a9ffaabe601a20e3c454d42fa1384cd2b6dd068fddd59b89b3ee6": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "0d77009af5d7f34e0a25457cb1f37303a5293f7358377c1eb69700517470a13e": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G10",
+    "G11"
+   ],
+   "editor_error": null
+  },
+  "fedf74c461fc27221a6f5322243720acb540b4f16d62d9ba2ed2d7e58070e260": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "9f65a8a3bb0aed23c73004497bc51312608193ed2db5610b3ed6a1ec05d9a6e6": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G12",
+    "G13"
+   ],
+   "editor_error": null
+  },
+  "37e92307b4b7e0d207811c8bce6c8eb64bfe11ae8c2995f40e3280f2203dc770": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "58c7c1b11a06dc823fd82e0efaf5719af58279cdb6907700e0a4fca0e21f3477": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "95466afb2652227f48e62dd792e0f54f67f68a9ef2fc2708772ce53beca6fba5": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G14",
+    "G15",
+    "G16"
+   ],
+   "editor_error": null
+  },
+  "c7cf2c7aa507f44ab8b331a4e98cb6699b6005e5d4edbe124a89ac23ecc67f15": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "c0a10e5aaea67b02d4825225204909b7d199cdf95248a5a4402586c815c87d74": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "2a5576b27f3314ad7422f4dd38cdea87a17e8397f872fd401ff88ecb056c90c8": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G14",
+    "G15",
+    "G16"
+   ],
+   "editor_error": null
+  },
+  "7b5ed7046dd996d1cb8cc2cd605dbf7996584eeb19b3169702363ddbb48f8355": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "a0103b78ca77fe5fc688ec50757625fa0954e443ea1384dadb5a07e618807ec7": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'"
+   ],
+   "grammars": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "editor_error": null
+  },
+  "836e4a48170baa19ced7a8301fa1a588473d65d035f130d3f8927d7f19c109e0": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "7ed22dd3f074302b04b759275b6930be0b541e6b3e51ad5d2d1fa11260fa5893": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [],
+   "grammars": [],
+   "editor_error": null
+  },
+  "de521f3778eff3ff85504f5bf424cebdf63e4f6b845b511084608f33c47327f3": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G20",
+    "G21",
+    "G22"
+   ],
+   "editor_error": null
+  },
+  "fb0844ff72cc5a08720065dbf937c1f210f1b04b01a83eeb5b9c0ec34cec4af8": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G23",
+    "G24",
+    "G25"
+   ],
+   "editor_error": null
+  },
+  "278d42ea55f6346ec50abf2399bb2f47df4e22e2fb2778e40225c58120ddd681": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G23",
+    "G24",
+    "G25"
+   ],
+   "editor_error": null
+  },
+  "c1fc2e318a2e48ba3a0a71c6ab5ae580100941bfbe65d13ba641b4f086a6e43b": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G20",
+    "G21",
+    "G22"
+   ],
+   "editor_error": null
+  },
+  "9196b86b1a0828467aea33d628033832caf9122561b17080f9b5ae07553614aa": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G23",
+    "G24",
+    "G25"
+   ],
+   "editor_error": null
+  },
+  "0b0cccbb5416e63e06679f0bcb25f579bf2f0acbd51bb11ed718a455e6df4c0d": {
+   "intentions": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "editor_generated": true,
+   "runnable": true,
+   "runtime_limits": [
+    "2 textual rules construct class 'FSM'",
+    "2 textual rules construct class 'State'",
+    "2 textual rules construct class 'Initial'",
+    "2 textual rules construct class 'Final'"
+   ],
+   "grammars": [
+    "G23",
+    "G24",
+    "G25"
+   ],
+   "editor_error": null
+  }
+ },
+ "groups": [
+  {
+   "group": 0,
+   "modules": [
+    "Base",
+    "gra_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "bdf8820a54a7247cfbf924f98d0f88398f73fba69938d23f6a8b20dda4945bbd"
+  },
+  {
+   "group": 1,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "cdcbf4929020eefd39d31579029a5a07b8440b746e8da7d5e16f313c1a722edf"
+  },
+  {
+   "group": 2,
+   "modules": [
+    "Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 3,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "e5c8bb58760b3323eaeeef1b3321a4d70f8937c665a79fb5f597eb28398a57d4"
+  },
+  {
+   "group": 4,
+   "modules": [
+    "Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "b4b186e8900975e2126502d587f7b1a61f7b36e367016093dc8635584ed6543f"
+  },
+  {
+   "group": 5,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "b6d97da31000cffc245b9d8c3deceea1f6ada0e9a69f0ef4636c46d1ae2b7641"
+  },
+  {
+   "group": 6,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 7,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "cb4397513ce9d24c0b4cf15e4be86ad1f4f91d8a5c2eb07b3ea908cc8554d021"
+  },
+  {
+   "group": 8,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "44f1284e0f44718aec7c872036258b118984470b4cdc8d874c7db6da02944972"
+  },
+  {
+   "group": 9,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "ids_Base",
+    "quo_Base",
+    "txt_Base"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "44a93b07c6632c099af8d4b83a3249920263bb7898beaee3d1db8922a3d7f1ef"
+  },
+  {
+   "group": 10,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "ce6c5d2d20a09809e47a0ab855fa3abd7980752d50edd2af602c3ada5f24783a"
+  },
+  {
+   "group": 11,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "36785dd717b7779798c4af1e4905ec716fb7341f7c09df8e4ba33573eec0b1df"
+  },
+  {
+   "group": 12,
+   "modules": [
+    "Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 13,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "9fbf8c0f8bc0fa68dc578ed169033ca48998a3a436912458f60d95c5b78d81b9"
+  },
+  {
+   "group": 14,
+   "modules": [
+    "Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "2996ef6f2b31100f10e8aab61ba9d5589fcaf1431f2600e01fdd1aa495972c73"
+  },
+  {
+   "group": 15,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "7eb4e2fee585492d442a0ac9b63f7014fcffd9e4275dc5634dc7857302e0d840"
+  },
+  {
+   "group": 16,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "INCOMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "causes": [
+    "port"
+   ],
+   "falsifies": [
+    0
+   ]
+  },
+  {
+   "group": 17,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "26b22c5006db5e35019366ff56ce5942b396621b9718a74bd6f15f41827cd342"
+  },
+  {
+   "group": 18,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "828d0e431ff8db5f54bda65c350729ac75fb40bc96b62390d0a25c6dbb9da946"
+  },
+  {
+   "group": 19,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Hierarchical",
+    "m_Hierarchical",
+    "quo_Base",
+    "txt_Base",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": true,
+   "signature": "2312eb64ca4ba3ca9aaccab4f9ad72175dbefc7db42f445e7a0691785a065c54"
+  },
+  {
+   "group": 20,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "int_m_Executable",
+    "m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "cb4965bafa6ec113c1c80228f2887c32b82bf8c8f7c594602e19e514a788844f"
+  },
+  {
+   "group": 21,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "26165c829a680334afda2c732923c0812fd80a274a01374a7b27ed4aeb7395d0"
+  },
+  {
+   "group": 22,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 23,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "b22b8a18b8fdc62d95a4b581408dbc6fccdedb81cca99c777d3e085b84e7edfb"
+  },
+  {
+   "group": 24,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "003fcb8a9825763bd7a31e310ea22a827979bb3b8fdd7e15496db5c69e743d5f"
+  },
+  {
+   "group": 25,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "e88ad30a350a9ffaabe601a20e3c454d42fa1384cd2b6dd068fddd59b89b3ee6"
+  },
+  {
+   "group": 26,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 27,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "0d77009af5d7f34e0a25457cb1f37303a5293f7358377c1eb69700517470a13e"
+  },
+  {
+   "group": 28,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "fedf74c461fc27221a6f5322243720acb540b4f16d62d9ba2ed2d7e58070e260"
+  },
+  {
+   "group": 29,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "ids_Base",
+    "int_m_Executable",
+    "m_Executable",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "9f65a8a3bb0aed23c73004497bc51312608193ed2db5610b3ed6a1ec05d9a6e6"
+  },
+  {
+   "group": 30,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "37e92307b4b7e0d207811c8bce6c8eb64bfe11ae8c2995f40e3280f2203dc770"
+  },
+  {
+   "group": 31,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "58c7c1b11a06dc823fd82e0efaf5719af58279cdb6907700e0a4fca0e21f3477"
+  },
+  {
+   "group": 32,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 33,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "95466afb2652227f48e62dd792e0f54f67f68a9ef2fc2708772ce53beca6fba5"
+  },
+  {
+   "group": 34,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "c7cf2c7aa507f44ab8b331a4e98cb6699b6005e5d4edbe124a89ac23ecc67f15"
+  },
+  {
+   "group": 35,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "c0a10e5aaea67b02d4825225204909b7d199cdf95248a5a4402586c815c87d74"
+  },
+  {
+   "group": 36,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 37,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "2a5576b27f3314ad7422f4dd38cdea87a17e8397f872fd401ff88ecb056c90c8"
+  },
+  {
+   "group": 38,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "7b5ed7046dd996d1cb8cc2cd605dbf7996584eeb19b3169702363ddbb48f8355"
+  },
+  {
+   "group": 39,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "a0103b78ca77fe5fc688ec50757625fa0954e443ea1384dadb5a07e618807ec7"
+  },
+  {
+   "group": 40,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "836e4a48170baa19ced7a8301fa1a588473d65d035f130d3f8927d7f19c109e0"
+  },
+  {
+   "group": 41,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "7ed22dd3f074302b04b759275b6930be0b541e6b3e51ad5d2d1fa11260fa5893"
+  },
+  {
+   "group": 42,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 43,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "de521f3778eff3ff85504f5bf424cebdf63e4f6b845b511084608f33c47327f3"
+  },
+  {
+   "group": 44,
+   "modules": [
+    "Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "fb0844ff72cc5a08720065dbf937c1f210f1b04b01a83eeb5b9c0ec34cec4af8"
+  },
+  {
+   "group": 45,
+   "modules": [
+    "Base",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "278d42ea55f6346ec50abf2399bb2f47df4e22e2fb2778e40225c58120ddd681"
+  },
+  {
+   "group": 46,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "UNDETERMINED",
+   "well_formed": true,
+   "exact": false,
+   "causes": [],
+   "falsifies": []
+  },
+  {
+   "group": 47,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "c1fc2e318a2e48ba3a0a71c6ab5ae580100941bfbe65d13ba641b4f086a6e43b"
+  },
+  {
+   "group": 48,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "9196b86b1a0828467aea33d628033832caf9122561b17080f9b5ae07553614aa"
+  },
+  {
+   "group": 49,
+   "modules": [
+    "Base",
+    "gra_Base",
+    "gra_m_Executable",
+    "gra_m_Executable_m_Hierarchical",
+    "gra_m_Hierarchical",
+    "gra_m_Timed",
+    "ids_Base",
+    "int_m_Executable",
+    "int_m_Executable_m_Hierarchical",
+    "int_m_Hierarchical",
+    "m_Executable",
+    "m_Hierarchical",
+    "m_Timed",
+    "quo_Base",
+    "quo_m_Executable",
+    "txt_Base",
+    "txt_m_Executable",
+    "txt_m_Executable_m_Hierarchical",
+    "txt_m_Hierarchical",
+    "txt_m_Timed",
+    "txt_m_Timed_2"
+   ],
+   "configurations": 1,
+   "representative": [
+    "Executable",
+    "GraphicalCore",
+    "Hierarchical",
+    "IdentifierNames",
+    "Notation",
+    "QuotedReferences",
+    "StateMachines",
+    "TextualCore",
+    "Timed"
+   ],
+   "outcome": "COMPATIBLE",
+   "well_formed": true,
+   "exact": false,
+   "signature": "0b0cccbb5416e63e06679f0bcb25f579bf2f0acbd51bb11ed718a455e6df4c0d"
+  }
+ ],
+ "seconds": 3.0
+}

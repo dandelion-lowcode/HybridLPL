@@ -1,0 +1,8 @@
+Module Timed {
+	metamodel 'modules/Transitions/Timed/Timed.ecore'
+	extends.optional Transitions
+	rules 'modules/Transitions/Timed/Timed.henshin' {
+		step extends StateMachines.step,
+		step extends StateMachines.step_autonomous
+	}
+}

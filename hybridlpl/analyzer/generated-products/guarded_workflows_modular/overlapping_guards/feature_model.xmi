@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<var:FeatureModel xmlns:xmi="http://www.omg.org/XMI" xmlns:var="https://hlpl.org/ecore/variability/1.0" id="fm_GuardedWorkflowsModular" name="GuardedWorkflowsModular" uvlPath="datasets/D6-constructed/guarded_workflows_modular/family.uvl" xmi:version="2.0">
+  <features id="feat_GraphicalActivities" name="GraphicalActivities"/>
+  <features id="feat_GraphicalGuards" name="GraphicalGuards"/>
+  <features id="feat_GuardedWorkflowsModular" name="GuardedWorkflowsModular" isRoot="true"/>
+  <features id="feat_Guards" name="Guards"/>
+  <features id="feat_QuotedReferences" name="QuotedReferences"/>
+  <features id="feat_TextualGuards" name="TextualGuards"/>
+  <features id="feat_TextualVars" name="TextualVars"/>
+  <groups id="grp_0" kind="OPTIONAL" parent="//@features.2" children="//@features.0"/>
+  <groups id="grp_1" kind="OPTIONAL" parent="//@features.2" children="//@features.6"/>
+  <groups id="grp_2" kind="OPTIONAL" parent="//@features.2" children="//@features.3"/>
+  <groups id="grp_3" kind="OPTIONAL" parent="//@features.2" children="//@features.1"/>
+  <groups id="grp_4" kind="OPTIONAL" parent="//@features.2" children="//@features.5"/>
+  <groups id="grp_5" kind="OPTIONAL" parent="//@features.2" children="//@features.4"/>
+</var:FeatureModel>

@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<fam:LanguageFamily xmlns:xmi="http://www.omg.org/XMI" xmlns:fam="https://hlpl.org/ecore/family/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:var="https://hlpl.org/ecore/variability/1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:cst="https://hlpl.org/ecore/constraints/1.0" xmlns:gr="https://hlpl.org/ecore/graphical/1.0" xmlns:txt="https://hlpl.org/ecore/textual/1.0" id="fam_statemachine_no_unique" name="statemachine_no_unique" baseModule="//@modules.0" xmi:version="2.0">
+  <featureModel href="feature_model.xmi#/" xsi:type="var:FeatureModel"/>
+  <expressionPool id="pool_statemachine_no_unique">
+    <expressions xsi:type="var:Constant" id="const_1" value="true"/>
+    <expressions xsi:type="var:FeatureRef" id="fref_2">
+      <feature href="feature_model.xmi#//@features.0" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_3">
+      <feature href="feature_model.xmi#//@features.1" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_4">
+      <feature href="feature_model.xmi#//@features.5" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_5">
+      <feature href="feature_model.xmi#//@features.6" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_6">
+      <feature href="feature_model.xmi#//@features.2" xsi:type="var:Feature"/>
+    </expressions>
+    <expressions xsi:type="var:FeatureRef" id="fref_7">
+      <feature href="feature_model.xmi#//@features.3" xsi:type="var:Feature"/>
+    </expressions>
+  </expressionPool>
+  <modules id="mod_base" name="Base">
+    <abstractContributions xsi:type="fam:ClassifierContribution" id="cc_base_statemachine_no_unique" targetNamespace="https://hlpl.org/examples/statemachine_no_unique">
+      <classifiers href="statemachine_no_unique.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+      <classifiers href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+      <classifiers href="statemachine_no_unique.ecore#//Transition" xsi:type="ecore:EClass"/>
+    </abstractContributions>
+    <intentions xsi:type="cst:ConstructionRequirement" id="creq_State">
+      <domainClass href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:RepresentationRequirement" id="rreq_State" required="true">
+      <element href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:ConstructionRequirement" id="creq_Transition">
+      <domainClass href="statemachine_no_unique.ecore#//Transition" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:RepresentationRequirement" id="rreq_Transition" required="true">
+      <element href="statemachine_no_unique.ecore#//Transition" xsi:type="ecore:EClass"/>
+    </intentions>
+    <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Transition_source">
+      <reference href="statemachine_no_unique.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+      <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Transition_source"/>
+    </intentions>
+    <intentions xsi:type="cst:AddressabilityRequirement" id="addr_Transition_target">
+      <reference href="statemachine_no_unique.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+      <intendedScope xsi:type="cst:GlobalSelector" id="arsel_Transition_target"/>
+    </intentions>
+  </modules>
+  <modules id="mod_mod_graphical_states" name="mod_graphical_states">
+    <graphicalFragments id="gf_mod_graphical_states" name="mod_graphical_states">
+      <mappings xsi:type="gr:NodeMapping" id="state_node" isEndpointEligible="true">
+        <domainClass href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+        <containment href="statemachine_no_unique.ecore#//StateMachine/states" xsi:type="ecore:EReference"/>
+        <labels id="lbl_state_node_name">
+          <attribute href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+        </labels>
+      </mappings>
+      <tools xsi:type="gr:CreateNode" id="create_state_node" mapping="//@modules.1/@graphicalFragments.0/@mappings.0">
+        <initializations id="init_state_node_name">
+          <feature href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+          <inputBinding id="in_state_node_name" domain="STRING"/>
+        </initializations>
+      </tools>
+      <tools xsi:type="gr:EditAttribute" id="edit_state_node_name" mapping="//@modules.1/@graphicalFragments.0/@mappings.0">
+        <attribute href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+        <inputBinding id="edit_in_state_node_name" domain="STRING"/>
+      </tools>
+      <tools xsi:type="gr:DeleteTool" id="del_state_node" mapping="//@modules.1/@graphicalFragments.0/@mappings.0"/>
+    </graphicalFragments>
+  </modules>
+  <modules id="mod_mod_graphical_transitions" name="mod_graphical_transitions">
+    <graphicalFragments id="gf_mod_graphical_transitions" name="mod_graphical_transitions">
+      <mappings xsi:type="gr:EdgeMapping" id="transition_edge" style="DIRECTED_EDGE">
+        <domainClass href="statemachine_no_unique.ecore#//Transition" xsi:type="ecore:EClass"/>
+        <containment href="statemachine_no_unique.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+        <sourceFeature href="statemachine_no_unique.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+        <targetFeature href="statemachine_no_unique.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+      </mappings>
+      <tools xsi:type="gr:CreateEdge" id="create_transition_edge" mapping="//@modules.2/@graphicalFragments.0/@mappings.0">
+        <initializations id="init_transition_edge_source" sourceKind="ENDPOINT_SOURCE">
+          <feature href="statemachine_no_unique.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+        </initializations>
+        <initializations id="init_transition_edge_target" sourceKind="ENDPOINT_TARGET">
+          <feature href="statemachine_no_unique.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+        </initializations>
+      </tools>
+      <tools xsi:type="gr:DeleteTool" id="del_transition_edge" mapping="//@modules.2/@graphicalFragments.0/@mappings.0"/>
+    </graphicalFragments>
+  </modules>
+  <modules id="mod_mod_textual_states" name="mod_textual_states">
+    <textualFragments id="tf_mod_textual_states_mod_textual_states" name="statemachine_no_unique_mod_textual_states" sourceUri="datasets/D6-constructed/statemachine_no_unique/mod_textual_states.langium">
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_WS" name="WS" pattern="/\s+/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_SL_COMMENT" name="SL_COMMENT" pattern="/\/\/[^\n\r]*/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_ID" name="ID" pattern="/[_a-zA-Z][\w_]*/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_STRING" name="STRING" pattern="/&quot;(\\.|[^&quot;\\])*&quot;/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_INT" name="INT" pattern="/[0-9]+/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_states_mod_textual_states_BOOLEAN" name="BOOLEAN" pattern="/(true|false)/" isPredefined="true"/>
+      <productions id="prod_tf_mod_textual_states_mod_textual_states_State" name="State">
+        <semanticType href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+        <body xsi:type="txt:Sequence" multiplicity="1">
+          <elements xsi:type="txt:Keyword" value="state" multiplicity="1"/>
+          <elements xsi:type="txt:AttributeAssignment" id="aa_State_name" operator="=" multiplicity="1" terminals="//@modules.3/@textualFragments.0/@terminals.2 //@modules.3/@textualFragments.0/@terminals.3">
+            <feature href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+          </elements>
+        </body>
+      </productions>
+    </textualFragments>
+    <integrationFragments id="if_mod_textual_states" name="mod_textual_states">
+      <attachments id="att_mod_textual_states_State" entryProduction="//@modules.3/@textualFragments.0/@productions.0" kind="OWNER">
+        <ownerType href="statemachine_no_unique.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+        <containment href="statemachine_no_unique.ecore#//StateMachine/states" xsi:type="ecore:EReference"/>
+      </attachments>
+    </integrationFragments>
+  </modules>
+  <modules id="mod_mod_textual_transitions" name="mod_textual_transitions">
+    <textualFragments id="tf_mod_textual_transitions_mod_textual_transitions" name="statemachine_no_unique_mod_textual_transitions" sourceUri="datasets/D6-constructed/statemachine_no_unique/mod_textual_transitions.langium">
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_WS" name="WS" pattern="/\s+/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_SL_COMMENT" name="SL_COMMENT" pattern="/\/\/[^\n\r]*/" hidden="true" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_ID" name="ID" pattern="/[_a-zA-Z][\w_]*/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_STRING" name="STRING" pattern="/&quot;(\\.|[^&quot;\\])*&quot;/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_INT" name="INT" pattern="/[0-9]+/" isPredefined="true"/>
+      <terminals id="term_tf_mod_textual_transitions_mod_textual_transitions_BOOLEAN" name="BOOLEAN" pattern="/(true|false)/" isPredefined="true"/>
+      <productions id="prod_tf_mod_textual_transitions_mod_textual_transitions_Transition" name="Transition">
+        <semanticType href="statemachine_no_unique.ecore#//Transition" xsi:type="ecore:EClass"/>
+        <body xsi:type="txt:Sequence" multiplicity="1">
+          <elements xsi:type="txt:Keyword" value="transition" multiplicity="1"/>
+          <elements xsi:type="txt:ReferenceSite" id="Transition.source#1" terminal="//@modules.4/@textualFragments.0/@terminals.2" multiplicity="1">
+            <feature href="statemachine_no_unique.ecore#//Transition/source" xsi:type="ecore:EReference"/>
+            <targetType href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+          </elements>
+          <elements xsi:type="txt:Keyword" value="-&gt;" multiplicity="1"/>
+          <elements xsi:type="txt:ReferenceSite" id="Transition.target#2" terminal="//@modules.4/@textualFragments.0/@terminals.2" multiplicity="1">
+            <feature href="statemachine_no_unique.ecore#//Transition/target" xsi:type="ecore:EReference"/>
+            <targetType href="statemachine_no_unique.ecore#//State" xsi:type="ecore:EClass"/>
+          </elements>
+          <elements xsi:type="txt:Keyword" value=";" multiplicity="1"/>
+        </body>
+      </productions>
+    </textualFragments>
+    <integrationFragments id="if_mod_textual_transitions" name="mod_textual_transitions">
+      <attachments id="att_mod_textual_transitions_Transition" entryProduction="//@modules.4/@textualFragments.0/@productions.0" kind="OWNER">
+        <ownerType href="statemachine_no_unique.ecore#//StateMachine" xsi:type="ecore:EClass"/>
+        <containment href="statemachine_no_unique.ecore#//StateMachine/transitions" xsi:type="ecore:EReference"/>
+      </attachments>
+      <scopes id="sb_mod_textual_transitions_Transition.source#1" site="//@modules.4/@textualFragments.0/@productions.0/@body/@elements.1">
+        <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_transitions_Transition.source#1"/>
+        <namingAttribute href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+      </scopes>
+      <scopes id="sb_mod_textual_transitions_Transition.target#2" site="//@modules.4/@textualFragments.0/@productions.0/@body/@elements.3">
+        <scopeExpr xsi:type="cst:GlobalSelector" id="sc_mod_textual_transitions_Transition.target#2"/>
+        <namingAttribute href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+      </scopes>
+    </integrationFragments>
+  </modules>
+  <modules id="mod_mod_identifier_names" name="mod_identifier_names">
+    <constraints xsi:type="cst:LexicalDomainConstraint" id="lex_State_name">
+      <attribute href="statemachine_no_unique.ecore#//State/name" xsi:type="ecore:EAttribute"/>
+    </constraints>
+  </modules>
+  <modules id="mod_mod_quoted_references" name="mod_quoted_references">
+    <refinements xsi:type="fam:SetReferenceTerminal" id="ref_site_mod_quoted_references_Transition.source#1" policy="REQUIRE_TARGET" target="//@modules.4/@textualFragments.0/@productions.0/@body/@elements.1" terminal="//@modules.4/@textualFragments.0/@terminals.3"/>
+    <refinements xsi:type="fam:SetReferenceTerminal" id="ref_site_mod_quoted_references_Transition.target#2" policy="REQUIRE_TARGET" target="//@modules.4/@textualFragments.0/@productions.0/@body/@elements.3" terminal="//@modules.4/@textualFragments.0/@terminals.3"/>
+  </modules>
+  <activations id="act_base" module="//@modules.0" condition="//@expressionPool/@expressions.0"/>
+  <activations id="act_mod_graphical_states" module="//@modules.1" condition="//@expressionPool/@expressions.1"/>
+  <activations id="act_mod_graphical_transitions" module="//@modules.2" condition="//@expressionPool/@expressions.2"/>
+  <activations id="act_mod_textual_states" module="//@modules.3" condition="//@expressionPool/@expressions.3"/>
+  <activations id="act_mod_textual_transitions" module="//@modules.4" condition="//@expressionPool/@expressions.4"/>
+  <activations id="act_mod_identifier_names" module="//@modules.5" condition="//@expressionPool/@expressions.5"/>
+  <activations id="act_mod_quoted_references" module="//@modules.6" condition="//@expressionPool/@expressions.6"/>
+</fam:LanguageFamily>

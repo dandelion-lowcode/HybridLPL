@@ -1,0 +1,4 @@
+Module Connected {
+	extends.optional Automata
+	metamodel 'modules/Connected/Connected.ecore'
+}

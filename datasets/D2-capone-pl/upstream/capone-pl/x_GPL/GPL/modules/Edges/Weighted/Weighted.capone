@@ -1,0 +1,7 @@
+Module Weighted {
+	metamodel 'modules/Edges/Weighted/Weighted_Graph.ecore'
+	extends.optional Edges
+	rules 'modules/Edges/Weighted/Weighted_BFTraversal.henshin' {
+		Weighted_next extends Graph.next
+	}
+}

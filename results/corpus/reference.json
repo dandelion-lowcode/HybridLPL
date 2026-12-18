@@ -1,0 +1,2323 @@
+{
+ "capone-cs/StateMachines": {
+  "key": "capone-cs/StateMachines",
+  "module_sets": 480,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 42,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 158
+  },
+  "untranslated_configurations": 158,
+  "untranslated": 158,
+  "projected": 42,
+  "projected_configurations": 42,
+  "exact": 12,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 124.4
+ },
+ "capone-cs/PetriNets": {
+  "key": "capone-cs/PetriNets",
+  "module_sets": 640,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 115,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 85
+  },
+  "projected": 115,
+  "projected_configurations": 115,
+  "exact": 115,
+  "witness_products": 21,
+  "untranslated_configurations": 85,
+  "untranslated": 85,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 6,
+    "representative": [
+     "Arcs",
+     "ArcsALT",
+     "GraphicalCore",
+     "Notation",
+     "ObjectTokens",
+     "PetriNets",
+     "Places",
+     "TextualCore",
+     "Tokens",
+     "Transitions",
+     "Weighted"
+    ],
+    "kind": "lexical",
+    "site": "Arc_From.target#1",
+    "production": "Arc_From",
+    "reference": "Arc.target",
+    "binding": "sb_txt_Weighted_Arc_From.target#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "Arcs",
+     "ArcsALT",
+     "GraphicalCore",
+     "Notation",
+     "ObjectTokens",
+     "PetriNets",
+     "Places",
+     "TextualCore",
+     "Tokens",
+     "Transitions",
+     "Weighted"
+    ],
+    "kind": "lexical",
+    "site": "Arc_To.target#2",
+    "production": "Arc_To",
+    "reference": "Arc.target",
+    "binding": "sb_txt_Weighted_Arc_To.target#2",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 42,
+    "representative": [
+     "Arcs",
+     "ArcsALT",
+     "IntTokens",
+     "Notation",
+     "PetriNets",
+     "Places",
+     "TextualCore",
+     "Tokens",
+     "Transitions",
+     "Weighted"
+    ],
+    "kind": "lexical",
+    "site": "Arc_From.target#1",
+    "production": "Arc_From",
+    "reference": "Arc.target",
+    "binding": "sb_txt_Weighted_Arc_From.target#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 42,
+    "representative": [
+     "Arcs",
+     "ArcsALT",
+     "IntTokens",
+     "Notation",
+     "PetriNets",
+     "Places",
+     "TextualCore",
+     "Tokens",
+     "Transitions",
+     "Weighted"
+    ],
+    "kind": "lexical",
+    "site": "Arc_To.target#2",
+    "production": "Arc_To",
+    "reference": "Arc.target",
+    "binding": "sb_txt_Weighted_Arc_To.target#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 102,
+    "representative": [
+     "Arcs",
+     "ArcsALT",
+     "Inhibitor",
+     "Notation",
+     "ObjectTokens",
+     "PetriNets",
+     "Places",
+     "Read",
+     "TextualCore",
+     "Tokens",
+     "Transitions",
+     "Weighted"
+    ],
+    "kind": "lexical",
+    "site": "Arc_From.target#1",
+    "production": "Arc_From",
+    "reference": "Arc.target",
+    "binding": "sb_txt_Weighted_Arc_From.target#1",
+    "size": 5,
+    "model": null
+   }
+  ],
+  "seconds": 12.4
+ },
+ "capone-cs/Networking": {
+  "key": "capone-cs/Networking",
+  "module_sets": 320,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 116,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 84
+  },
+  "projected": 116,
+  "projected_configurations": 116,
+  "exact": 116,
+  "witness_products": 20,
+  "untranslated_configurations": 84,
+  "untranslated": 84,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Networking",
+     "NetworkingALT",
+     "Notation",
+     "SimpleLink",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Message.from#1",
+    "production": "Message",
+    "reference": "Message.from",
+    "binding": "sb_txt_Base_Message.from#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Networking",
+     "NetworkingALT",
+     "Notation",
+     "SimpleLink",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Message.to#2",
+    "production": "Message",
+    "reference": "Message.to",
+    "binding": "sb_txt_Base_Message.to#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Networking",
+     "NetworkingALT",
+     "Notation",
+     "SimpleLink",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Message.at#3",
+    "production": "Message",
+    "reference": "Message.at",
+    "binding": "sb_txt_Base_Message.at#3",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Networking",
+     "NetworkingALT",
+     "Notation",
+     "SimpleLink",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Node_SimpleLink.linkedTo#1",
+    "production": "Node_SimpleLink",
+    "reference": "Node.linkedTo",
+    "binding": "sb_txt_SimpleLink_Node_SimpleLink.linkedTo#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Networking",
+     "NetworkingALT",
+     "Notation",
+     "SimpleLink",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Node_SimpleLink.linkedTo#2",
+    "production": "Node_SimpleLink",
+    "reference": "Node.linkedTo",
+    "binding": "sb_txt_SimpleLink_Node_SimpleLink.linkedTo#2",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 13.3
+ },
+ "capone-cs/Factories": {
+  "key": "capone-cs/Factories",
+  "module_sets": 960,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 123,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 58
+  },
+  "untranslated_configurations": 58,
+  "untranslated": 58,
+  "projected": 142,
+  "projected_configurations": 142,
+  "exact": 0,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 14.7
+ },
+ "capone-pl/Automata": {
+  "key": "capone-pl/Automata",
+  "module_sets": 14400,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 35,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 162
+  },
+  "untranslated_configurations": 162,
+  "untranslated": 162,
+  "projected": 38,
+  "projected_configurations": 38,
+  "exact": 11,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 19.0
+ },
+ "capone-pl/GPL": {
+  "key": "capone-pl/GPL",
+  "module_sets": 120,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 72,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 64
+  },
+  "projected": 72,
+  "projected_configurations": 96,
+  "exact": 72,
+  "witness_products": 32,
+  "untranslated_configurations": 64,
+  "untranslated": 48,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 12,
+    "representative": [
+     "Edges",
+     "EdgesALT",
+     "Graph",
+     "Identified",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_Undirected.connections#1",
+    "production": "Edge_Undirected",
+    "reference": "Edge.connections",
+    "binding": "sb_txt_Undirected_Identified_Edge_Undirected.connections#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 12,
+    "representative": [
+     "Edges",
+     "EdgesALT",
+     "Graph",
+     "Identified",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_Undirected.connections#2",
+    "production": "Edge_Undirected",
+    "reference": "Edge.connections",
+    "binding": "sb_txt_Undirected_Identified_Edge_Undirected.connections#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "Edges",
+     "EdgesALT",
+     "Graph",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "omission",
+    "site": "Edge_Undirected.connections#1",
+    "production": "Edge_Undirected",
+    "reference": "Edge.connections",
+    "binding": "sb_txt_Undirected_Identified_Edge_Undirected.connections#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "Edges",
+     "EdgesALT",
+     "Graph",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "omission",
+    "site": "Edge_Undirected.connections#2",
+    "production": "Edge_Undirected",
+    "reference": "Edge.connections",
+    "binding": "sb_txt_Undirected_Identified_Edge_Undirected.connections#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 14,
+    "representative": [
+     "Edges",
+     "EdgesALT",
+     "Graph",
+     "Identified",
+     "Nodes",
+     "Notation",
+     "QuotedReferences",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "omission",
+    "site": "Edge_Undirected.connections#1",
+    "production": "Edge_Undirected",
+    "reference": "Edge.connections",
+    "binding": "sb_txt_Undirected_Identified_Edge_Undirected.connections#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 8.8
+ },
+ "capone-pl/Networking": {
+  "key": "capone-pl/Networking",
+  "module_sets": 240,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 39,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 161
+  },
+  "projected": 39,
+  "projected_configurations": 39,
+  "exact": 39,
+  "witness_products": 0,
+  "untranslated_configurations": 161,
+  "untranslated": 161,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 9.4
+ },
+ "capone-pl/PetriNets": {
+  "key": "capone-pl/PetriNets",
+  "module_sets": 640,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 34,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 166
+  },
+  "untranslated_configurations": 166,
+  "untranslated": 166,
+  "projected": 34,
+  "projected_configurations": 34,
+  "exact": 34,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 9.5
+ },
+ "capone-pl/StateMachines": {
+  "key": "capone-pl/StateMachines",
+  "module_sets": 288,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 57,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 286
+  },
+  "projected": 57,
+  "projected_configurations": 57,
+  "exact": 57,
+  "witness_products": 0,
+  "untranslated_configurations": 286,
+  "untranslated": 143,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 10.1
+ },
+ "merlin-tse/Automata": {
+  "key": "merlin-tse/Automata",
+  "module_sets": 1280,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 41,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 2636
+  },
+  "projected": 41,
+  "projected_configurations": 654,
+  "exact": 23,
+  "witness_products": 0,
+  "untranslated_configurations": 2636,
+  "untranslated": 159,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 13.7
+ },
+ "merlin-tse/DDBBSchema": {
+  "key": "merlin-tse/DDBBSchema",
+  "module_sets": 232,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 64,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 140
+  },
+  "projected": 64,
+  "projected_configurations": 67,
+  "exact": 64,
+  "witness_products": 22,
+  "untranslated_configurations": 140,
+  "untranslated": 136,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 18,
+    "representative": [
+     "DDBBSchema",
+     "Data",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "lexical",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 19,
+    "representative": [
+     "DDBBSchema",
+     "Data",
+     "IdentifierNames",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 20,
+    "representative": [
+     "DDBBSchema",
+     "Data",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "QuotedReferences",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 21,
+    "representative": [
+     "DDBBSchema",
+     "Data",
+     "IdentifierNames",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "QuotedReferences",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 22,
+    "representative": [
+     "DDBBSchema",
+     "Data",
+     "GraphicalCore",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "lexical",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 11.4
+ },
+ "merlin-tse/GPL": {
+  "key": "merlin-tse/GPL",
+  "module_sets": 3168,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 39,
+  "untranslated_reasons": {
+   "Outside the abstraction": 290,
+   "Optional or alternative constructor footprint": 152
+  },
+  "untranslated_configurations": 442,
+  "untranslated": 161,
+  "projected": 39,
+  "projected_configurations": 53,
+  "exact": 4,
+  "witness_products": 0,
+  "reference_ill_formed": 3,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 9.1
+ },
+ "merlin-tse/GraphAlgorithms": {
+  "key": "merlin-tse/GraphAlgorithms",
+  "module_sets": 240,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 193,
+  "untranslated_reasons": {},
+  "projected": 200,
+  "projected_configurations": 1584,
+  "exact": 101,
+  "witness_products": 53,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 12,
+    "representative": [
+     "Direction",
+     "Edges",
+     "GraphAlgorithms",
+     "Identified",
+     "Nodes",
+     "None",
+     "Notation",
+     "Search",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_m_c3.ends#1",
+    "production": "Edge_m_c3",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c3_Edge_m_c3.ends#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 12,
+    "representative": [
+     "Direction",
+     "Edges",
+     "GraphAlgorithms",
+     "Identified",
+     "Nodes",
+     "None",
+     "Notation",
+     "Search",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_m_c3.ends#2",
+    "production": "Edge_m_c3",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c3_Edge_m_c3.ends#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "Direction",
+     "Edges",
+     "GraphAlgorithms",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "None",
+     "Notation",
+     "Search",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c3.ends#1",
+    "production": "Edge_m_c3",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c3_Edge_m_c3.ends#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "Direction",
+     "Edges",
+     "GraphAlgorithms",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "None",
+     "Notation",
+     "Search",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c3.ends#2",
+    "production": "Edge_m_c3",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c3_Edge_m_c3.ends#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 15,
+    "representative": [
+     "Direction",
+     "Edges",
+     "GraphAlgorithms",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "None",
+     "Notation",
+     "QuotedReferences",
+     "Search",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c3.ends#1",
+    "production": "Edge_m_c3",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c3_Edge_m_c3.ends#1",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 16.8
+ },
+ "merlin-tse/ProcessModelling": {
+  "key": "merlin-tse/ProcessModelling",
+  "module_sets": 1280,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 200,
+  "untranslated_reasons": {},
+  "projected": 200,
+  "projected_configurations": 1514,
+  "exact": 0,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 21.8
+ },
+ "merlin-tse/RoleBasedModelling": {
+  "key": "merlin-tse/RoleBasedModelling",
+  "module_sets": 1875,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 64,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 148
+  },
+  "projected": 64,
+  "projected_configurations": 69,
+  "exact": 0,
+  "witness_products": 0,
+  "untranslated_configurations": 148,
+  "untranslated": 136,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 30.8
+ },
+ "merlin-tse/StateMachines": {
+  "key": "merlin-tse/StateMachines",
+  "module_sets": 50,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 42,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 8
+  },
+  "projected": 42,
+  "projected_configurations": 42,
+  "exact": 20,
+  "witness_products": 4,
+  "untranslated_configurations": 8,
+  "untranslated": 8,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 2,
+    "representative": [
+     "Notation",
+     "StateMachines",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Transition.src#1",
+    "production": "Transition",
+    "reference": "Transition.src",
+    "binding": "sb_txt_Base_Transition.src#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 2,
+    "representative": [
+     "Notation",
+     "StateMachines",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Transition.tar#2",
+    "production": "Transition",
+    "reference": "Transition.tar",
+    "binding": "sb_txt_Base_Transition.tar#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Notation",
+     "StateMachines",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Transition.src#1",
+    "production": "Transition",
+    "reference": "Transition.src",
+    "binding": "sb_txt_Base_Transition.src#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 6,
+    "representative": [
+     "GraphicalCore",
+     "Notation",
+     "StateMachines",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Transition.tar#2",
+    "production": "Transition",
+    "reference": "Transition.tar",
+    "binding": "sb_txt_Base_Transition.tar#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 12,
+    "representative": [
+     "Hierarchical",
+     "Notation",
+     "StateMachines",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Transition.src#1",
+    "production": "Transition",
+    "reference": "Transition.src",
+    "binding": "sb_txt_Base_Transition.src#1",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 7.9
+ },
+ "merlin-tse/RunningExample": {
+  "key": "merlin-tse/RunningExample",
+  "module_sets": 40,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 24,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 64
+  },
+  "projected": 24,
+  "projected_configurations": 96,
+  "exact": 0,
+  "witness_products": 0,
+  "untranslated_configurations": 64,
+  "untranslated": 16,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 8.1
+ },
+ "merlin-examples/ComponentLang": {
+  "key": "merlin-examples/ComponentLang",
+  "module_sets": 240,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 39,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 161
+  },
+  "projected": 39,
+  "projected_configurations": 39,
+  "exact": 4,
+  "witness_products": 0,
+  "untranslated_configurations": 161,
+  "untranslated": 161,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 17.0
+ },
+ "merlin-examples/ECommerce": {
+  "key": "merlin-examples/ECommerce",
+  "module_sets": 348,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 54,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 221
+  },
+  "projected": 54,
+  "projected_configurations": 78,
+  "reference_ill_formed": 5,
+  "exact": 49,
+  "witness_products": 4,
+  "untranslated_configurations": 221,
+  "untranslated": 146,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 14,
+    "representative": [
+     "Categories",
+     "ECommerceCatalogue",
+     "MultipleClassification",
+     "Notation",
+     "ProductInformation",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Product_m_Categories_m_c1.categories#1",
+    "production": "Product_m_Categories_m_c1",
+    "reference": "Product.categories",
+    "binding": "sb_txt_m_Categories_m_c1_Product_m_Categories_m_c1.categories#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 14,
+    "representative": [
+     "Categories",
+     "ECommerceCatalogue",
+     "MultipleClassification",
+     "Notation",
+     "ProductInformation",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Product_m_Categories_m_c1.categories#2",
+    "production": "Product_m_Categories_m_c1",
+    "reference": "Product.categories",
+    "binding": "sb_txt_m_Categories_m_c1_Product_m_Categories_m_c1.categories#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 18,
+    "representative": [
+     "Categories",
+     "ECommerceCatalogue",
+     "GraphicalCore",
+     "MultipleClassification",
+     "Notation",
+     "ProductInformation",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Product_m_Categories_m_c1.categories#1",
+    "production": "Product_m_Categories_m_c1",
+    "reference": "Product.categories",
+    "binding": "sb_txt_m_Categories_m_c1_Product_m_Categories_m_c1.categories#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 18,
+    "representative": [
+     "Categories",
+     "ECommerceCatalogue",
+     "GraphicalCore",
+     "MultipleClassification",
+     "Notation",
+     "ProductInformation",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Product_m_Categories_m_c1.categories#2",
+    "production": "Product_m_Categories_m_c1",
+    "reference": "Product.categories",
+    "binding": "sb_txt_m_Categories_m_c1_Product_m_Categories_m_c1.categories#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 50,
+    "representative": [
+     "Categories",
+     "Description",
+     "ECommerceCatalogue",
+     "MultipleClassification",
+     "Notation",
+     "ProductInformation",
+     "TextualCore"
+    ],
+    "kind": "lexical",
+    "site": "Product_m_Categories_m_c1.categories#1",
+    "production": "Product_m_Categories_m_c1",
+    "reference": "Product.categories",
+    "binding": "sb_txt_m_Categories_m_c1_Product_m_Categories_m_c1.categories#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 16.4
+ },
+ "merlin-examples/Graph": {
+  "key": "merlin-examples/Graph",
+  "module_sets": 600,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 61,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 1104
+  },
+  "projected": 62,
+  "projected_configurations": 576,
+  "exact": 27,
+  "witness_products": 6,
+  "untranslated_configurations": 1104,
+  "untranslated": 138,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 20,
+    "representative": [
+     "Direction",
+     "Edges",
+     "Graph",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "Notation",
+     "QuotedReferences",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c4.ends#1",
+    "production": "Edge_m_c4",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c4_Edge_m_c4.ends#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 20,
+    "representative": [
+     "Direction",
+     "Edges",
+     "Graph",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "Notation",
+     "QuotedReferences",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c4.ends#2",
+    "production": "Edge_m_c4",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c4_Edge_m_c4.ends#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 52,
+    "representative": [
+     "Direction",
+     "Edges",
+     "Graph",
+     "Hyperedges",
+     "Identified",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_m_c5.ends#1",
+    "production": "Edge_m_c5",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c5_Edge_m_c5.ends#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 52,
+    "representative": [
+     "Direction",
+     "Edges",
+     "Graph",
+     "Hyperedges",
+     "Identified",
+     "Nodes",
+     "Notation",
+     "TextualCore",
+     "Undirected"
+    ],
+    "kind": "lexical",
+    "site": "Edge_m_c5.ends#2",
+    "production": "Edge_m_c5",
+    "reference": "Edge.ends",
+    "binding": "sb_txt_m_Identified_m_c5_Edge_m_c5.ends#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 322,
+    "representative": [
+     "Directed",
+     "Direction",
+     "Edges",
+     "Graph",
+     "GraphicalCore",
+     "Identified",
+     "IdentifierNames",
+     "Nodes",
+     "Notation",
+     "TextualCore"
+    ],
+    "kind": "collision",
+    "site": "Edge_m_c2.src#1",
+    "production": "Edge_m_c2",
+    "reference": "Edge.src",
+    "binding": "sb_txt_m_Identified_m_c2_Edge_m_c2.src#1",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 17.0
+ },
+ "merlin-examples/PetriNets": {
+  "key": "merlin-examples/PetriNets",
+  "module_sets": 320,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 39,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 161
+  },
+  "projected": 39,
+  "projected_configurations": 39,
+  "exact": 39,
+  "witness_products": 0,
+  "untranslated_configurations": 161,
+  "untranslated": 161,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 16.5
+ },
+ "merlin-examples/PetriNetsSimple": {
+  "key": "merlin-examples/PetriNetsSimple",
+  "module_sets": 40,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 24,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 32
+  },
+  "projected": 24,
+  "projected_configurations": 48,
+  "exact": 0,
+  "witness_products": 0,
+  "untranslated_configurations": 32,
+  "untranslated": 16,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 8.4
+ },
+ "merlin-a/ClassDiagrams": {
+  "key": "merlin-a/ClassDiagrams",
+  "module_sets": 2880,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 48,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 152
+  },
+  "projected": 48,
+  "projected_configurations": 48,
+  "exact": 38,
+  "witness_products": 0,
+  "untranslated_configurations": 152,
+  "untranslated": 152,
+  "reference_ill_formed": 10,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 19.4
+ },
+ "merlin-a/Metamodelling": {
+  "key": "merlin-a/Metamodelling",
+  "module_sets": 200,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 40,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 221184
+  },
+  "projected": 40,
+  "projected_configurations": 55296,
+  "exact": 0,
+  "witness_products": 0,
+  "untranslated_configurations": 221184,
+  "untranslated": 160,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 20.5
+ },
+ "merlin-a/PetriNets": {
+  "key": "merlin-a/PetriNets",
+  "module_sets": 2560,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 58,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 142
+  },
+  "projected": 58,
+  "projected_configurations": 58,
+  "exact": 23,
+  "witness_products": 0,
+  "untranslated_configurations": 142,
+  "untranslated": 142,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 21.4
+ },
+ "merlin-a/ProcessModelling": {
+  "key": "merlin-a/ProcessModelling",
+  "module_sets": 5120,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 121,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 300
+  },
+  "untranslated_configurations": 300,
+  "untranslated": 79,
+  "projected": 121,
+  "projected_configurations": 438,
+  "exact": 0,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 29.0
+ },
+ "merlin-a/Relational": {
+  "key": "merlin-a/Relational",
+  "module_sets": 5632,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 59,
+  "untranslated_reasons": {
+   "Optional or alternative constructor footprint": 142
+  },
+  "projected": 59,
+  "projected_configurations": 62,
+  "exact": 59,
+  "witness_products": 19,
+  "untranslated_configurations": 142,
+  "untranslated": 141,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 111,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "GraphicalCore",
+     "IdentifierNames",
+     "Keys",
+     "NotNullSupport",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 113,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "GraphicalCore",
+     "IdentifierNames",
+     "Keys",
+     "NotNullSupport",
+     "Notation",
+     "OpenObject",
+     "QuotedReferences",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Column_m_OpenObject.type#1",
+    "production": "Column_m_OpenObject",
+    "reference": "Column.type",
+    "binding": "sb_txt_m_OpenObject_Column_m_OpenObject.type#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 651,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "DefaultValueSupport",
+     "IdentifierNames",
+     "Indices",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Index.table#1",
+    "production": "Index",
+    "reference": "Index.table",
+    "binding": "sb_txt_m_Indices_Index.table#1",
+    "size": 6,
+    "model": null
+   },
+   {
+    "group": 651,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "DefaultValueSupport",
+     "IdentifierNames",
+     "Indices",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Index.columns#2",
+    "production": "Index",
+    "reference": "Index.columns",
+    "binding": "sb_txt_m_Indices_Index.columns#2",
+    "size": 6,
+    "model": null
+   },
+   {
+    "group": 651,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "DefaultValueSupport",
+     "IdentifierNames",
+     "Indices",
+     "Keys",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "collision",
+    "site": "Index.columns#3",
+    "production": "Index",
+    "reference": "Index.columns",
+    "binding": "sb_txt_m_Indices_Index.columns#3",
+    "size": 6,
+    "model": null
+   },
+   {
+    "group": 734,
+    "representative": [
+     "Columns",
+     "DDBBSchema",
+     "Data",
+     "DefaultValueSupport",
+     "GraphicalCore",
+     "Indices",
+     "Keys",
+     "NotNullSupport",
+     "Notation",
+     "OpenObject",
+     "TextualCore",
+     "Types"
+    ],
+    "kind": "lexical",
+    "site": "Index.table#1",
+    "production": "Index",
+    "reference": "Index.table",
+    "binding": "sb_txt_m_Indices_Index.table#1",
+    "size": 5,
+    "model": null
+   }
+  ],
+  "seconds": 26.1
+ },
+ "merlin-a/StateMachines": {
+  "key": "merlin-a/StateMachines",
+  "module_sets": 80640,
+  "sampled": true,
+  "sample": {
+   "seed": 2027,
+   "size": 200
+  },
+  "lean_cases": 200,
+  "untranslated_reasons": {},
+  "projected": 200,
+  "projected_configurations": 299,
+  "exact": 0,
+  "witness_products": 0,
+  "disagreement_examples": [],
+  "witnesses": [],
+  "seconds": 79.0
+ },
+ "constructed/sm_example": {
+  "key": "constructed/sm_example",
+  "module_sets": 92,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 92,
+  "untranslated_reasons": {},
+  "projected": 92,
+  "projected_configurations": 92,
+  "exact": 80,
+  "witness_products": 16,
+  "reference_ill_formed": 12,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 0,
+    "representative": [
+     "Domain",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions",
+     "UnrestrictedNames"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 0,
+    "representative": [
+     "Domain",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions",
+     "UnrestrictedNames"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 2,
+    "representative": [
+     "Domain",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions",
+     "UnrestrictedNames"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 2,
+    "representative": [
+     "Domain",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions",
+     "UnrestrictedNames"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 10,
+    "representative": [
+     "Domain",
+     "Guards",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions",
+     "UnrestrictedNames"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_guarded_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 15.1
+ },
+ "constructed/statemachine_extended": {
+  "key": "constructed/statemachine_extended",
+  "module_sets": 84,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 84,
+  "untranslated_reasons": {},
+  "projected": 84,
+  "projected_configurations": 84,
+  "exact": 84,
+  "witness_products": 14,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 1,
+    "representative": [
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 1,
+    "representative": [
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "StateMachine",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "StateMachine",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "GraphicalStates",
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 17.6
+ },
+ "constructed/project_workloads": {
+  "key": "constructed/project_workloads",
+  "module_sets": 36,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 36,
+  "untranslated_reasons": {},
+  "projected": 36,
+  "projected_configurations": 36,
+  "exact": 36,
+  "witness_products": 6,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 2,
+    "representative": [
+     "ProjectWorkloads",
+     "TextualEfforts"
+    ],
+    "kind": "lexical",
+    "site": "Effort.person#2",
+    "production": "Effort",
+    "reference": "Effort.person",
+    "binding": "sb_mod_textual_efforts_Effort.person#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 2,
+    "representative": [
+     "ProjectWorkloads",
+     "TextualEfforts"
+    ],
+    "kind": "lexical",
+    "site": "Effort.task#1",
+    "production": "Effort",
+    "reference": "Effort.task",
+    "binding": "sb_mod_textual_efforts_Effort.task#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "ProjectWorkloads",
+     "TextualEfforts",
+     "TextualPeopleTasks"
+    ],
+    "kind": "lexical",
+    "site": "Effort.person#2",
+    "production": "Effort",
+    "reference": "Effort.person",
+    "binding": "sb_mod_textual_efforts_Effort.person#2",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "ProjectWorkloads",
+     "TextualEfforts",
+     "TextualPeopleTasks"
+    ],
+    "kind": "lexical",
+    "site": "Effort.task#1",
+    "production": "Effort",
+    "reference": "Effort.task",
+    "binding": "sb_mod_textual_efforts_Effort.task#1",
+    "size": 4,
+    "model": null
+   },
+   {
+    "group": 14,
+    "representative": [
+     "GraphicalPeopleTasks",
+     "ProjectWorkloads",
+     "TextualEfforts"
+    ],
+    "kind": "lexical",
+    "site": "Effort.person#2",
+    "production": "Effort",
+    "reference": "Effort.person",
+    "binding": "sb_mod_textual_efforts_Effort.person#2",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 9.5
+ },
+ "constructed/guarded_workflows": {
+  "key": "constructed/guarded_workflows",
+  "module_sets": 32,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 32,
+  "untranslated_reasons": {},
+  "projected": 32,
+  "projected_configurations": 32,
+  "exact": 32,
+  "witness_products": 4,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 12,
+    "representative": [
+     "GraphicalActivities",
+     "GuardText",
+     "GuardedWorkflows"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#1",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_guard_text_Guard.varRef#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "GraphicalActivities",
+     "GuardText",
+     "GuardedWorkflows",
+     "TextualVars"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#1",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_guard_text_Guard.varRef#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 24,
+    "representative": [
+     "GraphicalActivities",
+     "GraphicalVars",
+     "GuardText",
+     "GuardedWorkflows"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#1",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_guard_text_Guard.varRef#1",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 25,
+    "representative": [
+     "GraphicalActivities",
+     "GraphicalVars",
+     "GuardText",
+     "GuardedWorkflows",
+     "TextualVars"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#1",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_guard_text_Guard.varRef#1",
+    "size": 5,
+    "model": null
+   }
+  ],
+  "seconds": 9.5
+ },
+ "constructed/guarded_workflows_modular": {
+  "key": "constructed/guarded_workflows_modular",
+  "module_sets": 48,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 48,
+  "untranslated_reasons": {},
+  "projected": 48,
+  "projected_configurations": 48,
+  "exact": 28,
+  "witness_products": 8,
+  "reference_ill_formed": 20,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 8,
+    "representative": [
+     "GuardedWorkflowsModular",
+     "Guards",
+     "TextualGuards"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#2",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_textual_guards_Guard.varRef#2",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 9,
+    "representative": [
+     "GuardedWorkflowsModular",
+     "Guards",
+     "TextualGuards",
+     "TextualVars"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#2",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_textual_guards_Guard.varRef#2",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 20,
+    "representative": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular",
+     "Guards",
+     "TextualGuards"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#2",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_textual_guards_Guard.varRef#2",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 21,
+    "representative": [
+     "GraphicalGuards",
+     "GuardedWorkflowsModular",
+     "Guards",
+     "TextualGuards",
+     "TextualVars"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#2",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_textual_guards_Guard.varRef#2",
+    "size": 5,
+    "model": null
+   },
+   {
+    "group": 32,
+    "representative": [
+     "GraphicalActivities",
+     "GuardedWorkflowsModular",
+     "Guards",
+     "TextualGuards"
+    ],
+    "kind": "lexical",
+    "site": "Guard.varRef#2",
+    "production": "Guard",
+    "reference": "Guard.varRef",
+    "binding": "sb_mod_textual_guards_Guard.varRef#2",
+    "size": 5,
+    "model": null
+   }
+  ],
+  "seconds": 10.8
+ },
+ "constructed/statemachine_no_unique": {
+  "key": "constructed/statemachine_no_unique",
+  "module_sets": 36,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 36,
+  "untranslated_reasons": {},
+  "projected": 36,
+  "projected_configurations": 36,
+  "exact": 36,
+  "witness_products": 24,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 1,
+    "representative": [
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 1,
+    "representative": [
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "StateMachine",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "StateMachine",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 4,
+    "representative": [
+     "QuotedReferences",
+     "StateMachine",
+     "TextualTransitions"
+    ],
+    "kind": "collision",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 4,
+    "model": null
+   }
+  ],
+  "seconds": 9.3
+ },
+ "constructed/statemachine_nested": {
+  "key": "constructed/statemachine_nested",
+  "module_sets": 30,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 30,
+  "untranslated_reasons": {},
+  "projected": 30,
+  "projected_configurations": 46,
+  "exact": 30,
+  "witness_products": 6,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 18,
+    "representative": [
+     "BareReferences",
+     "Domain",
+     "Notation",
+     "References",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 18,
+    "representative": [
+     "BareReferences",
+     "Domain",
+     "Notation",
+     "References",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 19,
+    "representative": [
+     "BareReferences",
+     "Domain",
+     "Notation",
+     "References",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 19,
+    "representative": [
+     "BareReferences",
+     "Domain",
+     "Notation",
+     "References",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 22,
+    "representative": [
+     "BareReferences",
+     "Domain",
+     "Graphical",
+     "GraphicalStates",
+     "Notation",
+     "References",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 8.8
+ },
+ "constructed/statemachine_guarded": {
+  "key": "constructed/statemachine_guarded",
+  "module_sets": 96,
+  "sampled": false,
+  "sample": null,
+  "lean_cases": 96,
+  "untranslated_reasons": {},
+  "projected": 96,
+  "projected_configurations": 96,
+  "exact": 84,
+  "witness_products": 16,
+  "reference_ill_formed": 12,
+  "disagreement_examples": [],
+  "witnesses": [
+   {
+    "group": 1,
+    "representative": [
+     "Domain",
+     "Graphical",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 1,
+    "representative": [
+     "Domain",
+     "Graphical",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "Domain",
+     "Graphical",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 3,
+    "representative": [
+     "Domain",
+     "Graphical",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualStates",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.target#2",
+    "production": "Transition",
+    "reference": "Transition.target",
+    "binding": "sb_mod_textual_transitions_Transition.target#2",
+    "size": 3,
+    "model": null
+   },
+   {
+    "group": 13,
+    "representative": [
+     "Domain",
+     "Graphical",
+     "Guards",
+     "Notation",
+     "StateMachine",
+     "Textual",
+     "TextualTransitions"
+    ],
+    "kind": "lexical",
+    "site": "Transition.source#1",
+    "production": "Transition",
+    "reference": "Transition.source",
+    "binding": "sb_mod_textual_transitions_Transition.source#1",
+    "size": 3,
+    "model": null
+   }
+  ],
+  "seconds": 14.9
+ }
+}

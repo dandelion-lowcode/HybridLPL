@@ -1,0 +1,8 @@
+Module Hierarchy {
+	metamodel 'modules/Nodes/Hierarchy/Hierarchy_Graph.ecore'
+	extends.optional Nodes
+	rules 'modules/Nodes/Hierarchy/Hierarchy_BFTraversal.henshin' {
+		Hierarchy_next extends Graph.next,
+		next_children
+	}
+}

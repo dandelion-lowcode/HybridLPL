@@ -1,0 +1,43 @@
+[project]
+name = "hybridlpl-evaluation"
+version = "0.1.0"
+description = "Evaluation of HybridLPL (RQ1 to RQ3 on datasets D1-D6)"
+requires-python = ">=3.15,<3.16"
+dependencies = [
+    "hybridlpl",
+    "pytest>=9.2.0",
+    "rich>=15.0.0",
+    "rich-argparse>=1.8.0",
+]
+
+# One command per evaluation step, run from this directory (see the root README.md).
+[project.scripts]
+corpus = "evaluation.corpus:main"
+rq1 = "evaluation.rq1_specification_reuse:main"
+rq2 = "evaluation.rq2:main"
+rq3 = "evaluation.rq3_scalability:main"
+
+[tool.uv]
+# The same overrides as the prototype (see ../hybridlpl/analyzer/pyproject.toml): Python 3.15 wheels of python-sat, and
+# the Z3 release the prototype uses instead of the one pinned by flamapy-z3.
+override-dependencies = ["python-sat>=1.9.dev27", "z3-solver>=5.5.0.0"]
+
+[tool.uv.sources]
+hybridlpl = { path = "../hybridlpl/analyzer", editable = true }
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "evaluation"
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+stubPath = "../hybridlpl/analyzer/typings"
+include = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"

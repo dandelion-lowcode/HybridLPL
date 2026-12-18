@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="CompLang_m_Encryption" nsURI="http://complang/1.0/m_Encryption" nsPrefix="comp_m_Encryption">
+  <eClassifiers xsi:type="ecore:EClass" name="EncryptedPort" eSuperTypes="base.ecore#//Port" />
+</ecore:EPackage>

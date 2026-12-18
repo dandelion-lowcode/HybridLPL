@@ -1,0 +1,8 @@
+Module Lambda {
+	extends.optional Transitions
+	metamodel 'modules/Transitions/Lambda/Lambda.ecore'
+	// constraints Lambda implies not Deterministic
+	rules 'modules/Transitions/Lambda/Lambda.henshin' {
+		lambda_move
+	}
+}

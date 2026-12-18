@@ -1,0 +1,227 @@
+{
+  "family_id": "guarded_workflows",
+  "derivation_method": "direct_symbolic_z3",
+  "active_obligations_count": 11,
+  "has_compatible": true,
+  "has_incompatible": true,
+  "has_unsupported": false,
+  "has_undetermined": false,
+  "derived_constraints": [
+    {
+      "uvl_constraint": "GraphicalVars | TextualVars",
+      "excluded_cube": "!GraphicalVars & !TextualVars",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "IdentifierNames | QuotedReferences",
+      "excluded_cube": "!IdentifierNames & !QuotedReferences",
+      "kind": "symbolic_prime_implicant"
+    },
+    {
+      "uvl_constraint": "GuardText",
+      "excluded_cube": "!GuardText",
+      "kind": "symbolic_prime_implicant"
+    }
+  ],
+  "obligations_provenance": [
+    {
+      "id": "cov_display_Activity_base",
+      "category": "coverage",
+      "formula": "GraphicalActivities",
+      "provenance": {
+        "originating_elements": [
+          "Activity"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Activity' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Activity_base",
+      "category": "construction_adequacy",
+      "formula": "GraphicalActivities",
+      "provenance": {
+        "originating_elements": [
+          "Activity"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Activity' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Activity_name_base",
+      "category": "coverage",
+      "formula": "GraphicalActivities",
+      "provenance": {
+        "originating_elements": [
+          "Activity.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Activity.name' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "cov_display_Variable_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalVars, TextualVars)",
+      "provenance": {
+        "originating_elements": [
+          "Variable"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Variable' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Variable_base",
+      "category": "construction_adequacy",
+      "formula": "Or(GraphicalVars, TextualVars)",
+      "provenance": {
+        "originating_elements": [
+          "Variable"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Variable' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Variable_name_base",
+      "category": "coverage",
+      "formula": "Or(GraphicalVars, TextualVars)",
+      "provenance": {
+        "originating_elements": [
+          "Variable.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Variable.name' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "cov_display_Guard_base",
+      "category": "coverage",
+      "formula": "GuardText",
+      "provenance": {
+        "originating_elements": [
+          "Guard"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "display_coverage",
+        "explanation": "Required class 'Guard' must have at least one graphical or attached textual display representation"
+      }
+    },
+    {
+      "id": "cov_construct_Guard_base",
+      "category": "construction_adequacy",
+      "formula": "GuardText",
+      "provenance": {
+        "originating_elements": [
+          "Guard"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, True)"
+        ],
+        "property": "initialization_adequacy",
+        "explanation": "Required class 'Guard' must have a single construction operation initializing all required features"
+      }
+    },
+    {
+      "id": "cov_attr_Guard_threshold_base",
+      "category": "coverage",
+      "formula": "GuardText",
+      "provenance": {
+        "originating_elements": [
+          "Guard.threshold"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True), True)"
+        ],
+        "property": "attribute_representation",
+        "explanation": "Required non-hidden attribute 'Guard.threshold' must have a display/textual representation"
+      }
+    },
+    {
+      "id": "addr_construct_Guard_varRef_name",
+      "category": "addressability",
+      "formula": "Or(And(GraphicalVars, Not(IdentifierNames)),\n   And(GraphicalVars, IdentifierNames),\n   TextualVars,\n   And(TextualVars, IdentifierNames),\n   And(TextualVars, Not(IdentifierNames)),\n   Not(GuardText))",
+      "provenance": {
+        "originating_elements": [
+          "Variable.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(And(True, True, And(GuardText, True, GuardText)),\n    GuardText)"
+        ],
+        "property": "target_constructibility",
+        "explanation": "Target 'Variable.name' must have at least one construction mechanism"
+      }
+    },
+    {
+      "id": "addr_site_Guard_varRef",
+      "category": "addressability",
+      "formula": "Or(Not(GuardText),\n   And(Or(Not(Or(And(GraphicalVars, Not(IdentifierNames)),\n                 And(TextualVars, Not(IdentifierNames)))),\n          And(GuardText, QuotedReferences)),\n       Or(Not(Or(And(GraphicalVars, IdentifierNames),\n                 TextualVars,\n                 And(TextualVars, IdentifierNames))),\n          And(GuardText, Not(QuotedReferences)),\n          And(GuardText, QuotedReferences))))",
+      "provenance": {
+        "originating_elements": [
+          "Guard.varRef",
+          "Variable.name"
+        ],
+        "relevant_modules": [
+          "base"
+        ],
+        "presence_conditions": [
+          "And(True, GuardText, And(GuardText, True, GuardText))"
+        ],
+        "property": "per_site_lexical_addressability",
+        "explanation": "Reference site 'Guard.varRef' must lexically accept all admissible names of 'Variable.name'"
+      }
+    }
+  ]
+}

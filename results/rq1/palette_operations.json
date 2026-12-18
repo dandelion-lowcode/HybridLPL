@@ -1,0 +1,102 @@
+[
+  {
+    "family": "sm_example",
+    "configuration": "cfg_9fcaec6d",
+    "operation": "palette State tool",
+    "prompts": [
+      "New State name:"
+    ],
+    "expected": "one State named Warming up",
+    "observed": "state_1 {\"name\":\"Warming up\"}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_9fcaec6d",
+    "operation": "palette State tool",
+    "prompts": [
+      "New State name:"
+    ],
+    "expected": "one State named Running",
+    "observed": "state_2 {\"name\":\"Running\"}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_9fcaec6d",
+    "operation": "palette Transition tool",
+    "prompts": [
+      "Transition.guard:"
+    ],
+    "expected": "Transition state_1 -> state_2; inputs asked: guard; attrs {\"guard\":\"temp > 20\"}",
+    "observed": "transition_3 refs {\"source\":\"state_1\",\"target\":\"state_2\"} attrs {\"guard\":\"temp > 20\"}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_9fcaec6d",
+    "operation": "textual projection of the palette Transition",
+    "prompts": [],
+    "expected": "text names \"Warming up\", \"Running\", \"temp > 20\"; no diagnostics",
+    "observed": "\"transition \\\"Warming up\\\" -> \\\"Running\\\"\\n    [\\\"temp > 20\\\"];\"; diagnostics []",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_9fcaec6d",
+    "operation": "palette Delete tool",
+    "prompts": [],
+    "expected": "state_4 removed, other objects kept",
+    "observed": "removed; objects state_1, state_2, transition_3",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_f47e4943",
+    "operation": "palette State tool",
+    "prompts": [
+      "New State name:"
+    ],
+    "expected": "one State named Warming up",
+    "observed": "state_1 {\"name\":\"Warming up\"}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_f47e4943",
+    "operation": "palette State tool",
+    "prompts": [
+      "New State name:"
+    ],
+    "expected": "one State named Running",
+    "observed": "state_2 {\"name\":\"Running\"}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_f47e4943",
+    "operation": "palette Transition tool",
+    "prompts": [],
+    "expected": "Transition state_1 -> state_2; inputs asked: none; attrs {}",
+    "observed": "transition_3 refs {\"source\":\"state_1\",\"target\":\"state_2\"} attrs {}",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_f47e4943",
+    "operation": "textual projection of the palette Transition",
+    "prompts": [],
+    "expected": "text names \"Warming up\", \"Running\"; no diagnostics",
+    "observed": "\"transition \\\"Warming up\\\" -> \\\"Running\\\";\"; diagnostics []",
+    "result": "PASS"
+  },
+  {
+    "family": "sm_example",
+    "configuration": "cfg_f47e4943",
+    "operation": "palette Delete tool",
+    "prompts": [],
+    "expected": "state_4 removed, other objects kept",
+    "observed": "removed; objects state_1, state_2, transition_3",
+    "result": "PASS"
+  }
+]

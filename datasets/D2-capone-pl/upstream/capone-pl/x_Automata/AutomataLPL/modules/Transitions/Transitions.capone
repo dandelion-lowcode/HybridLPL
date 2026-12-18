@@ -1,0 +1,7 @@
+Module Transitions {
+	extends.mandatory Automata
+	metamodel 'modules/Transitions/Transitions.ecore'
+/*	rules 'Automata_sim.henshin' {
+		move, init, accept, reject
+	}*/
+}

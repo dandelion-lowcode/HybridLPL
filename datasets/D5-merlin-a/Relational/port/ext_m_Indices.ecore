@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="rdpl_m_Indices" nsURI="http://AdaptiveRelationalDDBB/PL/m_Indices" nsPrefix="rdpl_m_Indices">
+  <eClassifiers xsi:type="ecore:EClass" name="Index">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="table" lowerBound="1" eType="ecore:EClass base.ecore#//Table" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="columns" ordered="false" lowerBound="1" upperBound="-1" eType="ecore:EClass base.ecore#//Column" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="SchemaExt_Indices">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="indices" ordered="false" upperBound="-1" eType="#//Index" containment="true" />
+  </eClassifiers>
+</ecore:EPackage>

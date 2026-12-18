@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<var:FeatureModel xmlns:xmi="http://www.omg.org/XMI" xmlns:var="https://hlpl.org/ecore/variability/1.0" id="fm_StateMachine" name="StateMachine" uvlPath="hybridlpl/analyzer/tests/families/statemachine/family.uvl" xmi:version="2.0">
+  <features id="feat_GraphicalStates" name="GraphicalStates"/>
+  <features id="feat_GraphicalTransitions" name="GraphicalTransitions"/>
+  <features id="feat_IdentifierNames" name="IdentifierNames"/>
+  <features id="feat_QuotedReferences" name="QuotedReferences"/>
+  <features id="feat_StateMachine" name="StateMachine" isRoot="true"/>
+  <features id="feat_TextualStates" name="TextualStates"/>
+  <features id="feat_TextualTransitions" name="TextualTransitions"/>
+  <groups id="grp_0" kind="OPTIONAL" parent="//@features.4" children="//@features.0"/>
+  <groups id="grp_1" kind="OPTIONAL" parent="//@features.4" children="//@features.5"/>
+  <groups id="grp_2" kind="OPTIONAL" parent="//@features.4" children="//@features.1"/>
+  <groups id="grp_3" kind="OPTIONAL" parent="//@features.4" children="//@features.6"/>
+  <groups id="grp_4" kind="OPTIONAL" parent="//@features.4" children="//@features.2"/>
+  <groups id="grp_5" kind="OPTIONAL" parent="//@features.4" children="//@features.3"/>
+</var:FeatureModel>

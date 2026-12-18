@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="metamodelling_m_InstancesNo" nsURI="http://metamodelling/amml/m_InstancesNo" nsPrefix="metamodelling_m_InstancesNo">
+  <eClassifiers xsi:type="ecore:EClass" name="ClassifiedElementExt_InstancesNo">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="instancesMin" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="0" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="instancesMax" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" defaultValueLiteral="-1" />
+  </eClassifiers>
+</ecore:EPackage>

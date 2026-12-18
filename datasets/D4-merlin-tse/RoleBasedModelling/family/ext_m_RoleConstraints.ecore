@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="crom_l1_m_RoleConstraints" nsURI="http://crom_l1/1.0/m_RoleConstraints" nsPrefix="crom_l1_m_RoleConstraints">
+  <eClassifiers xsi:type="ecore:EClass" name="RoleConstraint" eSuperTypes="ext_m_c3.ecore#//Constraint">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="first" lowerBound="1" eType="ecore:EClass base.ecore#//AbstractRole" />
+    <eStructuralFeatures xsi:type="ecore:EReference" name="second" lowerBound="1" eType="ecore:EClass base.ecore#//AbstractRole" />
+  </eClassifiers>
+</ecore:EPackage>

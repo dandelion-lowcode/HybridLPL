@@ -1,0 +1,8 @@
+Module Parallel {
+	metamodel 'modules/States/Hierarchy/Parallel/Parallel.ecore'
+	extends.alternative Hierarchy
+	rules 'modules/States/Hierarchy/Parallel/Hierarchy_Parallel.henshin' {
+		region extends Hierarchy.step_into,
+		region extends Hierarchy.step_out
+	}
+}

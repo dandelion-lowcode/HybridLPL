@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="crom_l1_m_IntraRelationshipConstraints" nsURI="http://crom_l1/1.0/m_IntraRelationshipConstraints" nsPrefix="crom_l1_m_IntraRelationshipConstraints">
+  <eClassifiers xsi:type="ecore:EClass" name="IntraRelationshipConstraint" eSuperTypes="ext_m_RelationshipConstraints.ecore#//RelationshipConstraint">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="relation" lowerBound="1" eType="ecore:EClass ext_m_OnRelationships.ecore#//Relationship" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="Cyclic" eSuperTypes="#//IntraRelationshipConstraint" />
+  <eClassifiers xsi:type="ecore:EClass" name="Total" eSuperTypes="#//IntraRelationshipConstraint" />
+  <eClassifiers xsi:type="ecore:EClass" name="Irreflexive" eSuperTypes="#//IntraRelationshipConstraint" />
+</ecore:EPackage>

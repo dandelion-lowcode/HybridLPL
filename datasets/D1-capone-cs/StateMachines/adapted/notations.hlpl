@@ -1,0 +1,283 @@
+// Capone-CS StateMachines, phase 2: hand-adapted notations (DATASET D11; provenance and mapping: ADAPTED.md).
+// Graphical: the published Capone-CS Sirius diagrams (sources/odesign/, EPL-2.0). Textual: the Langium
+// statemachine example (sources/statemachine.langium, MIT), adapted to the family's abstract syntax.
+
+// ---- design intentions that always apply (rules I1-I3) ----
+represent State
+represent Transition
+address Transition.from at every site
+address Transition.to at every site
+initialize State by at least one operation
+initialize Transition by at least one operation
+
+// ---- graphical: StateMachines.odesign (diagram StateMachinesDiagram of StateMachine) ----
+module gra_Base {
+  // nodeMappings StateNode (feature:states; dot; computed label 'State <index>'; conditional styles
+  // for isInitial / isFinal); the added key `name` is an editable label
+  node StateNode for State in StateMachine.states {
+    shape ellipse
+    label .name
+    label .isInitial
+    label .isFinal
+    endpoint
+  }
+  // tool StateCreation (CreateInstance State in `states`)
+  create StateNode { .name from input STRING }
+  edit StateNode.name from input STRING
+  delete StateNode
+  // edgeMappings TransitionElementEdge (element-based, feature:transitions, source finder self.from,
+  // target finder self.to; computed label 'T<index>')
+  edge TransitionElementEdge for Transition in StateMachine.transitions {
+    .from -> .to
+  }
+  // tool TransitionCreation (CreateInstance Transition in source.eContainer().transitions; from, to)
+  create TransitionElementEdge { .from -> .to }
+  delete TransitionElementEdge
+}
+
+// ---- graphical: modules/States/Hierarchy/Parallel/Parallel.odesign ----
+module gra_Parallel {
+  // containerMappings CompositeStateContainer (feature:states of the diagram; computed label
+  // 'Composite State <index>'); TransitionElementEdge gets it as source and target mapping
+  node CompositeStateContainer for CompositeState in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  // tool CompositeStateContainer (CreateInstance CompositeState in `states`)
+  create CompositeStateContainer { .name from input STRING }
+  edit CompositeStateContainer.name from input STRING
+  delete CompositeStateContainer
+  // subContainerMappings OrthogonalRegionContainer (feature:regions; computed label 'Region <index>')
+  node OrthogonalRegionContainer for OrthogonalRegion in CompositeState.regions {
+    shape rounded
+  }
+  // tool OrthogonalRegionCreation (CreateInstance OrthogonalRegion in `regions`)
+  create OrthogonalRegionContainer
+  delete OrthogonalRegionContainer
+  // OrthogonalRegionContainer reusedNodeMappings StateNode (precondition oclIsTypeOf(State)): the states
+  // of a region; StateCreation creates them in the region's `states`
+  node StateNode_in_OrthogonalRegion for State in OrthogonalRegion.states {
+    shape ellipse
+    label .name
+    label .isInitial
+    label .isFinal
+    endpoint
+  }
+  create StateNode_in_OrthogonalRegion { .name from input STRING }
+  edit StateNode_in_OrthogonalRegion.name from input STRING
+  delete StateNode_in_OrthogonalRegion
+}
+
+// ---- graphical: modules/States/Hierarchy/Sequential/Sequential.odesign ----
+module gra_Sequential {
+  // containerMappings CompositeStateContainer (feature:states of the diagram; computed label
+  // 'Composite State <index>'); TransitionElementEdge gets it as source and target mapping
+  node CompositeStateContainer for CompositeState in StateMachine.states {
+    shape rounded
+    label .name
+    endpoint
+  }
+  create CompositeStateContainer { .name from input STRING }
+  edit CompositeStateContainer.name from input STRING
+  delete CompositeStateContainer
+  // CompositeStateContainer reusedNodeMappings StateNode (precondition oclIsTypeOf(State)): the
+  // substates; StateCreation creates them in the composite state's `states`
+  node StateNode_in_CompositeState for State in CompositeState.states {
+    shape ellipse
+    label .name
+    label .isInitial
+    label .isFinal
+    endpoint
+  }
+  create StateNode_in_CompositeState { .name from input STRING }
+  edit StateNode_in_CompositeState.name from input STRING
+  delete StateNode_in_CompositeState
+}
+
+// ---- graphical: modules/States/StateEvents/StateEvents.odesign (StateNode label self.event) ----
+module gra_StateEvents {
+  node StateNode_StateEvents for State in StateMachine.states {
+    shape ellipse
+    label .event
+  }
+}
+
+module gra_Parallel_StateEvents {
+  node StateNode_in_OrthogonalRegion_StateEvents for State in OrthogonalRegion.states {
+    shape ellipse
+    label .event
+  }
+}
+
+module gra_Sequential_StateEvents {
+  node StateNode_in_CompositeState_StateEvents for State in CompositeState.states {
+    shape ellipse
+    label .event
+  }
+}
+
+// ---- graphical: modules/Transitions/*/*.odesign (TransitionElementEdge center labels and styles) ----
+// The modules override one center label: in the published products the label is Events' if Events is
+// selected, else Timed's, else Triggered's (activations below); Immediate's conditional style is kept.
+module gra_Events {
+  // center label self.event
+  edge TransitionElementEdge_Events for Transition in StateMachine.transitions {
+    .from -> .to
+    label .event
+  }
+}
+
+module gra_Timed {
+  // center label 'tm(' + self.time + ')'
+  edge TransitionElementEdge_Timed for Transition in StateMachine.transitions {
+    .from -> .to
+    label .time
+  }
+}
+
+module gra_Immediate {
+  // conditional style (dotted green line) when self.isImmediate
+  edge TransitionElementEdge_Immediate for Transition in StateMachine.transitions {
+    .from -> .to
+    label .isImmediate
+  }
+}
+
+module gra_Triggered {
+  // center label '[' + self.trigger + ']'
+  edge TransitionElementEdge_Triggered for Transition in StateMachine.transitions {
+    .from -> .to
+    label .trigger
+  }
+}
+
+// ---- textual: Langium statemachine example, adapted ----
+module txt_Base {
+  grammar "txt_Base.langium"
+  attach State to StateMachine.states
+}
+
+module txt_Hierarchy {
+  grammar "txt_Hierarchy.langium"
+  attach CompositeState to StateMachine.states
+}
+
+module txt_Sequential {
+  attach State to CompositeState.states
+  attach CompositeState to CompositeState.states
+}
+
+module txt_Parallel {
+  grammar "txt_Parallel.langium"
+  attach State to OrthogonalRegion.states
+  attach CompositeState to OrthogonalRegion.states
+}
+
+module txt_StateEvents {
+  grammar "txt_StateEvents.langium"
+  attach State_StateEvents to StateMachine.states
+}
+
+module txt_Hierarchy_StateEvents {
+  grammar "txt_Hierarchy_StateEvents.langium"
+  attach CompositeState_StateEvents to StateMachine.states
+}
+
+module txt_Sequential_StateEvents {
+  attach State_StateEvents to CompositeState.states
+  attach CompositeState_StateEvents to CompositeState.states
+}
+
+module txt_Parallel_StateEvents {
+  attach State_StateEvents to OrthogonalRegion.states
+  attach CompositeState_StateEvents to OrthogonalRegion.states
+}
+
+module txt_Events {
+  grammar "txt_Events.langium"
+}
+
+module txt_Timed {
+  grammar "txt_Timed.langium"
+}
+
+module txt_Immediate {
+  grammar "txt_Immediate.langium"
+}
+
+module txt_Triggered {
+  grammar "txt_Triggered.langium"
+}
+
+// ---- lexical notation modules ----
+module ids_Base {
+  lexical State.name is ID
+}
+
+module quo_Base {
+  replace terminal Transition.from with STRING
+  replace terminal Transition.to with STRING
+}
+
+module quo_Events {
+  replace terminal Transition_Events.from with STRING
+  replace terminal Transition_Events.to with STRING
+}
+
+module quo_Timed {
+  replace terminal Transition_Timed.from with STRING
+  replace terminal Transition_Timed.to with STRING
+}
+
+module quo_Immediate {
+  replace terminal Transition_Immediate.from with STRING
+  replace terminal Transition_Immediate.to with STRING
+}
+
+module quo_Triggered {
+  replace terminal Transition_Triggered.from with STRING
+  replace terminal Transition_Triggered.to with STRING
+}
+
+// ---- design intentions of domain modules (rules I1, I3) ----
+module int_Hierarchy {
+  represent CompositeState
+  initialize CompositeState by at least one operation
+}
+
+module int_Parallel {
+  represent OrthogonalRegion
+  initialize OrthogonalRegion by at least one operation
+}
+
+activate gra_Base when GraphicalCore
+activate gra_Parallel when GraphicalCore & Parallel
+activate gra_Sequential when GraphicalCore & Sequential
+activate gra_StateEvents when GraphicalCore & StateEvents
+activate gra_Parallel_StateEvents when GraphicalCore & Parallel & StateEvents
+activate gra_Sequential_StateEvents when GraphicalCore & Sequential & StateEvents
+activate gra_Events when GraphicalCore & Events
+activate gra_Timed when GraphicalCore & Timed & !Events
+activate gra_Immediate when GraphicalCore & Immediate
+activate gra_Triggered when GraphicalCore & Triggered & !Events & !Timed
+activate txt_Base when TextualCore
+activate txt_Hierarchy when TextualCore & Hierarchy
+activate txt_Sequential when TextualCore & Sequential
+activate txt_Parallel when TextualCore & Parallel
+activate txt_StateEvents when TextualCore & StateEvents
+activate txt_Hierarchy_StateEvents when TextualCore & Hierarchy & StateEvents
+activate txt_Sequential_StateEvents when TextualCore & Sequential & StateEvents
+activate txt_Parallel_StateEvents when TextualCore & Parallel & StateEvents
+activate txt_Events when TextualCore & Events
+activate txt_Timed when TextualCore & Timed
+activate txt_Immediate when TextualCore & Immediate
+activate txt_Triggered when TextualCore & Triggered
+activate ids_Base when IdentifierNames
+activate quo_Base when QuotedReferences
+activate quo_Events when QuotedReferences & Events
+activate quo_Timed when QuotedReferences & Timed
+activate quo_Immediate when QuotedReferences & Immediate
+activate quo_Triggered when QuotedReferences & Triggered
+activate int_Hierarchy when Hierarchy
+activate int_Parallel when Parallel

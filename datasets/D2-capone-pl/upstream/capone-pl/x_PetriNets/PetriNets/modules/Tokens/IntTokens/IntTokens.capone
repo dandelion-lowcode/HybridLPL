@@ -1,0 +1,8 @@
+Module IntTokens {
+	metamodel 'modules/Tokens/IntTokens/IntTokens.ecore'
+	extends.alternative Tokens
+	rules 'modules/Tokens/IntTokens/IntTokensSim.henshin' {
+		IntTokens_removing extends PetriNets.removing,
+		IntTokens_adding extends PetriNets.adding
+	}
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="statemachine_m_Events" nsURI="http://StateMachine.org/PL/m_Events" nsPrefix="smpl_m_Events">
+  <eClassifiers xsi:type="ecore:EClass" name="EventTransition" eSuperTypes="base.ecore#//AbstractTransition">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="event" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" defaultValueLiteral="" />
+  </eClassifiers>
+</ecore:EPackage>
