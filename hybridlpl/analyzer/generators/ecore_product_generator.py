@@ -626,11 +626,12 @@ def generate_editor_from_derived(
             json.dumps(lcfg, indent=2), encoding="utf-8"
         )
         if run_langium:
-            langium_cli = WORKBENCH / "node_modules" / ".bin" / "langium.exe"
+            bin_dir = WORKBENCH / "node_modules" / ".bin"
+            langium_cli = next((p for p in (bin_dir / "langium.exe", bin_dir / "langium") if p.exists()), None)
             cmd = (
                 [str(langium_cli), "generate"]
-                if langium_cli.exists()
-                else ["bunx", "langium", "generate"]
+                if langium_cli is not None
+                else ["bunx", "langium-cli", "generate"]
             )
             proc = subprocess.run(
                 cmd,

@@ -16,7 +16,7 @@ import re
 import shutil
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Union
 
 from models.paths import DATASETS, SOURCE_DIRS, published_dir, upstream_dir
@@ -1103,7 +1103,8 @@ def convert_capone(spec: FamilySpec) -> Family:
     by_name = {m.name: m for m in mods}
     pkg, base = read_ecore(d / top.metamodel)
     fam = Family(spec, fm, fm_path, pkg, base, [])
-    fam.sources = sorted({fm_path, *(m.path for m in mods), *(d / m.metamodel for m in mods)})
+    # Windows path order (case-insensitive) on every platform, as in the committed PROVENANCE.md files
+    fam.sources = sorted({fm_path, *(m.path for m in mods), *(d / m.metamodel for m in mods)}, key=PureWindowsPath)
     base = fam.base = remove_runtime_state(fam, top.metamodel, base)
     drop_container_opposites(fam, top.metamodel, base)
     record_dropped_constructs(fam, top.metamodel, base)
